@@ -1,0 +1,19 @@
+{
+  "news_date": "2026-12-27",
+  "articles": [
+    {
+      "id": "29f79c3b4b26",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Anahita and Apoorva are finding their place in the Carnatic music firmament",
+      "url": "https://www.thehindu.com/entertainment/music/anahita-apoorva-sisters-seamless-musical-dialogue/article71840203.ece"
+    },
+    {
+      "id": "f1fa903b3ab5",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "Amazon, Google, Infosys get most H-1B visa approvals in FY 2026: report",
+      "url": "https://www.thehindu.com/news/international/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report/article71861311.ece"
+    }
+  ]
+}

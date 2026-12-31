@@ -1,0 +1,15 @@
+# WHY uv: one tool creates the virtual environment, installs packages and locks
+# exact versions, so reviewers get the same setup we ran.
+[project]
+name = "crossword-engine"
+version = "0.1.0"
+description = "A news crossword creator that learns from how a player solves"
+readme = "README.md"
+requires-python = ">=3.10"
+# WHY only one dependency: everything else is in Python's standard library.
+dependencies = [
+    "trafilatura>=1.12,<3",
+]
+
+# WHY no [build-system] section: this is an app we run from the repo, not a
+# library we publish, so uv installs the dependencies and not the project itself.

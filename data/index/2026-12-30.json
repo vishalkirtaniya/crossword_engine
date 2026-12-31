@@ -1,0 +1,474 @@
+{
+  "news_date": "2026-12-30",
+  "articles": [
+    {
+      "id": "132eada3cef7",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Mysuru races for Wednesday cancelled",
+      "url": "https://www.thehindu.com/sport/races/mysuru-races-for-wednesday-cancelled/article71873349.ece"
+    },
+    {
+      "id": "69792dc29cd0",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Tamil Nadu fails to seize its moment after yet another group-stage exit in the Hazare Trophy",
+      "url": "https://www.thehindu.com/sport/cricket/tamil-nadu-fails-to-seize-its-moment-after-yet-another-group-stage-exit-in-the-hazare-trophy/article71872957.ece"
+    },
+    {
+      "id": "4950b0c4fabe",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Vijay Hazare Trophy: We have to adapt to the changing demands of the game, says Priyansh Arya",
+      "url": "https://www.thehindu.com/sport/cricket/priyansh-arya-interview-vijay-hazare-trophy-2026-adapting-to-changing-demands-of-cricket/article71872905.ece"
+    },
+    {
+      "id": "e7840d51692d",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Inability to convert key moments cost Delhi dear in the Vijay Hazare Trophy",
+      "url": "https://www.thehindu.com/sport/cricket/inability-to-convert-key-moments-cost-delhi-dear-in-the-vijay-hazare-trophy/article71872797.ece"
+    },
+    {
+      "id": "48908a124998",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Jasprit Bumrah expected to play at least first three Tests of BGT",
+      "url": "https://www.thehindu.com/sport/cricket/jasprit-bumrah-expected-to-play-at-least-first-three-tests-of-bgt/article71872657.ece"
+    },
+    {
+      "id": "0d404158a28a",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Mumbai track: Rosario pleases",
+      "url": "https://www.thehindu.com/sport/races/mumbai-track-rosario-pleases/article71872711.ece"
+    },
+    {
+      "id": "467327a4ebd4",
+      "topic": "sports",
+      "section": "sport",
+      "title": "It has been a rollercoaster ride for India in sport in 2026",
+      "url": "https://www.thehindu.com/sport/it-has-been-a-rollercoaster-ride-for-india-in-sport-in-2026/article71872548.ece"
+    },
+    {
+      "id": "7afd29e6fe2f",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Bengaluru track: Northern Winds, Zakynthos, Bright Thunder and Bonifacio excel",
+      "url": "https://www.thehindu.com/sport/races/bengaluru-track-northern-winds-zakynthos-bright-thunder-and-bonifacio-excel/article71872700.ece"
+    },
+    {
+      "id": "fe4c8cebd024",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Newsmakers of 2026",
+      "url": "https://www.thehindu.com/news/national/newsmakers-of-2026/article71864029.ece"
+    },
+    {
+      "id": "15efc11f8bcd",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Women’s cricket in 2026: Triumph, transition and trailblazing performances",
+      "url": "https://www.thehindu.com/sport/cricket/womens-cricket-in-2026-triumph-transition-and-trailblazing-performances/article71863842.ece"
+    },
+    {
+      "id": "50e2df6a4a2b",
+      "topic": "sports",
+      "section": "sport",
+      "title": "AUS vs NZ third Test: New Zealand denied historic series win against Australia due to rain",
+      "url": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-third-test-day-5-updates/article71871293.ece"
+    },
+    {
+      "id": "aeb8c5254c20",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Former Test umpire S.K. Bansal passes away",
+      "url": "https://www.thehindu.com/sport/cricket/former-test-umpire-sk-bansal-passes-away/article71871272.ece"
+    },
+    {
+      "id": "740063a7dbd4",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Steve Smith dismisses retirement speculations, says ‘It’s all news to me’",
+      "url": "https://www.thehindu.com/sport/cricket/steve-smith-dismisses-retirement-speculations-says-its-all-news-to-me/article71871364.ece"
+    },
+    {
+      "id": "61abb6246984",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Will the amended anti-doping law change India’s fight against doping? | Explained",
+      "url": "https://www.thehindu.com/news/national/will-the-amended-anti-doping-law-change-indias-fight-against-doping-explained/article71871202.ece"
+    },
+    {
+      "id": "db3c010dd88e",
+      "topic": "sports",
+      "section": "sport",
+      "title": "The twin towers of Indian cricket",
+      "url": "https://www.thehindu.com/sport/cricket/harmanpreet-and-smriti-the-twin-towers-of-indian-cricket/article71869127.ece"
+    },
+    {
+      "id": "4439345bd3bd",
+      "topic": "sports",
+      "section": "sport",
+      "title": "IND-W vs SA-W T20I: Kapp, Tryon star as South Africa level series with 29-run win",
+      "url": "https://www.thehindu.com/sport/cricket/ind-w-vs-sa-w-t20i-kapp-tryon-star-as-south-africa-level-series-with-29-run-win/article71870261.ece"
+    },
+    {
+      "id": "a2a157d2ea59",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Pranav gives India reason to cheer after near misses",
+      "url": "https://www.thehindu.com/sport/pranav-gives-india-reason-to-cheer-after-near-misses/article71870229.ece"
+    },
+    {
+      "id": "cb68cb3893c5",
+      "topic": "sports",
+      "section": "sport",
+      "title": "My goal is now to improve in classical format, says Pranav",
+      "url": "https://www.thehindu.com/sport/my-goal-is-now-to-improve-in-classical-format-says-pranav/article71870223.ece"
+    },
+    {
+      "id": "5626a9de5ec9",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Biopic will be made on Sharad Pawar, party reveals first look",
+      "url": "https://www.thehindu.com/entertainment/movies/ncp-sp-chief-sharad-pawars-official-biopic-announced-supriya-sule-unveils-first-look/article71872192.ece"
+    },
+    {
+      "id": "61b936a5acb7",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "In Madhvi Parekh’s work all creatures find a place on one canvas",
+      "url": "https://www.thehindu.com/entertainment/art/in-madhvi-parekhs-work-all-creatures-find-a-place-on-one-canvas/article71865590.ece"
+    },
+    {
+      "id": "ac5cf55e7737",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Infinite emotions find expression on canvas",
+      "url": "https://www.thehindu.com/entertainment/art/infinite-emotions-find-expression-on-canvas/article71868941.ece"
+    },
+    {
+      "id": "60cbb448477d",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Vivek Sadasivam’s Kambhoji alapana showcases his musical strengths",
+      "url": "https://www.thehindu.com/entertainment/music/vivek-sadasivams-kambhoji-alapana-showcases-his-musical-strengths/article71872944.ece"
+    },
+    {
+      "id": "1326afcf2d36",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Inside The Hill, Hyderabad’s new multi-level luxury and art destination",
+      "url": "https://www.thehindu.com/entertainment/art/inside-the-hill-hyderabads-new-multi-level-luxury-and-art-destination/article71851765.ece"
+    },
+    {
+      "id": "478609a549b1",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "‘Iruvam’: Varsha Bollamma's interactive horror allows users to participate in the thrill",
+      "url": "https://www.thehindu.com/entertainment/movies/iruvam-varsha-bollamma-interactive-horror-manmar-games-manoj-annadurai/article71868542.ece"
+    },
+    {
+      "id": "5c703deced92",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "‘Emily in Paris’ Season 6 review: Emily bids a sweet, shallow, stylish adieu",
+      "url": "https://www.thehindu.com/entertainment/movies/emily-in-paris-season-6-review/article71871980.ece"
+    },
+    {
+      "id": "449596e5e030",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "The summer of 1977 changed Hollywood forever, and Cliff Booth was there to see it",
+      "url": "https://www.thehindu.com/entertainment/movies/the-further-misadventures-of-cliff-booth-quentin-tarantino-david-fincher-summer-of-1977-hollywood/article71867657.ece"
+    },
+    {
+      "id": "1a7fea05b7c7",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Influences and imagination define Jayanthi Kumaresh’s veena artistry",
+      "url": "https://www.thehindu.com/entertainment/music/jayanthi-kumaresh-veena-concert-review-music-academy-rtp-nattakurinji/article71871992.ece"
+    },
+    {
+      "id": "6afa3ea4cf27",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "‘Fool Night’ series review: Wicked biopunk harvest bears some extraordinary fruit",
+      "url": "https://www.thehindu.com/entertainment/movies/fool-night-series-review-wicked-biopunk-harvest-bears-some-extraordinary-fruit/article71871759.ece"
+    },
+    {
+      "id": "ef17cc86442e",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Srivathsan explores new possibilities in Swati Tirunal’s celebrated ragamalika kriti",
+      "url": "https://www.thehindu.com/entertainment/music/srivathsan-ragam-tanam-pallavi-mudhra-concerts-2026/article71858939.ece"
+    },
+    {
+      "id": "ca7cf2f7767c",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Swaras lent vibrancy to N.J. Nandhini’s concert",
+      "url": "https://www.thehindu.com/entertainment/music/nj-nandini-concert-parthasarathy-swami-sabha-review/article71868590.ece"
+    },
+    {
+      "id": "eb33753815bd",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "‘Gladiators’ trailer: Ajith Kumar’s documentary on racing joins Pongal race",
+      "url": "https://www.thehindu.com/entertainment/movies/gladiators-trailer-ajith-kumar-racing-documentary-director-vijay-shalini-pongal-release/article71871622.ece"
+    },
+    {
+      "id": "799ed5917d74",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "13th Kalinga Literary Festival to bring together 400 writers from across the world in Bhubaneswar",
+      "url": "https://www.thehindu.com/news/national/odisha/13th-kalinga-literary-festival-to-bring-together-400-writers-from-india-and-across-the-world-in-bhubaneswar/article71871753.ece"
+    },
+    {
+      "id": "90eec258f1ab",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Bhavajan Kumar explores new possibilities within Bharatanatyam repertoire",
+      "url": "https://www.thehindu.com/entertainment/dance/bhavajan-kumar-explores-new-possibilities-within-bharatanatyam-repertoire/article71868310.ece"
+    },
+    {
+      "id": "f162fde392fe",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "C-Dramas of 2026: From ‘Pursuit of Jade’ to ‘The Early Spring’, the year India pressed play",
+      "url": "https://www.thehindu.com/entertainment/c-dramas-of-2026-top-c-dramas-the-pursuit-of-jade-the-early-spring-the-lament-of-autumn/article71871802.ece"
+    },
+    {
+      "id": "448625bf1495",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "The 15 Best International Films of 2026",
+      "url": "https://www.thehindu.com/entertainment/movies/the-15-best-international-films-of-2026/article71867624.ece"
+    },
+    {
+      "id": "a2389e54c06e",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
+      "url": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece"
+    },
+    {
+      "id": "fafed036ed11",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "CPI(M) to publicly censure T.I. Madhusoodanan over controversial Payyannur speech",
+      "url": "https://www.thehindu.com/news/national/kerala/cpim-to-publicly-censure-ti-madhusoodanan-over-controversial-payyannur-speech/article71871926.ece"
+    },
+    {
+      "id": "3ee0117254c3",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
+      "url": "https://www.thehindu.com/news/cities/Delhi/jnu-student-found-dead-with-head-injury-at-barak-hostel-police-probe-under-way/article71872087.ece"
+    },
+    {
+      "id": "1ef7d922a5bf",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
+      "url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece"
+    },
+    {
+      "id": "a0503c7718ce",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Over 100 women join night walk in Bengaluru’s Yelahanka to assess footpaths",
+      "url": "https://www.thehindu.com/news/national/karnataka/over-100-women-join-night-walk-in-bengalurus-yelahankato-assess-footpaths/article71873512.ece"
+    },
+    {
+      "id": "55be9f471533",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Process begins for release of last installment for Indiramma Houses beneficiaries",
+      "url": "https://www.thehindu.com/news/national/telangana/process-begins-for-release-of-last-installment-for-indiramma-houses-beneficiaries/article71873831.ece"
+    },
+    {
+      "id": "785142245eeb",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Ahead of NY eve, Telangana-SAFE teams uncover violations at Hyderabad bakeries",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/food-safety-teams-crack-down-on-hyderabad-bakeries/article71873612.ece"
+    },
+    {
+      "id": "232ac51f06da",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Hyderabad NY Eve restrictions | Hussain Sagar roads shut from 11 p.m. to 2 a.m.; flyovers to close on need-basis, PVNR Expressway open",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/traffic-restrictions-on-new-years-eve/article71873810.ece"
+    },
+    {
+      "id": "bdd657d1df20",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Labour shortage hits MSMEs in Tiruppur and Coimbatore",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/labour-shortage-hits-msmes-in-tiruppur-and-coimbatore/article71871764.ece"
+    },
+    {
+      "id": "14d1f008e0dc",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Tata Trusts dispute: Charity Commissioner asks SRTT to expand board to six, drop two perpetual members",
+      "url": "https://www.thehindu.com/business/Industry/tata-trusts-dispute-charity-commissioner-asks-srtt-to-expand-board-to-six-drop-two-perpetual-members/article71871403.ece"
+    },
+    {
+      "id": "0786f52acf56",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Indian economy, financial system remain exposed to geopolitical shocks, emerging cyber, AI-related risks: RBI’s Financial Stability Report",
+      "url": "https://www.thehindu.com/business/indian-economy-financial-system-remain-exposed-to-geopolitical-shocks-emerging-cyber-ai-related-risks-rbis-financial-stability-report/article71873781.ece"
+    },
+    {
+      "id": "ef6b3165b97d",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+      "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece"
+    },
+    {
+      "id": "3f397a43df0e",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "House panel flags India’s ‘absent’ capacity in key solar inputs, calls for new scheme",
+      "url": "https://www.thehindu.com/news/national/the-specific-concern-regarding-the-absence-of-domestic-manufacturing-capacity-in-polysilicon-and-the-limited-capacity-in-ingots-and-wafers-remains-unaddressed-the-panel-stated/article71871727.ece"
+    },
+    {
+      "id": "baa55d8f4488",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Govt. expenditure on solar energy development rises while wind and hydro spends fall",
+      "url": "https://www.thehindu.com/news/national/govt-expenditure-on-solar-energy-development-rises-while-wind-and-hydro-spends-fall/article71872752.ece"
+    },
+    {
+      "id": "adddd0c06460",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Yes Bank Board approves ₹53,180 crore investment by Japan’s SMBC",
+      "url": "https://www.thehindu.com/business/yes-bank-board-approves-53180-crore-investment-by-japans-smbc/article71873557.ece"
+    },
+    {
+      "id": "ce0396b3a26b",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "AI boom running increasingly on debt; RBI report calls out emerging financial stability risks",
+      "url": "https://www.thehindu.com/business/ai-boom-running-increasingly-on-debt-rbi-report-calls-out-emerging-financial-stability-risks/article71873015.ece"
+    },
+    {
+      "id": "4a79ae6c4e01",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
+      "url": "https://www.thehindu.com/business/Industry/gccs-drive-one-third-of-tech-jobs-as-indias-workforce-grows-43/article71872644.ece"
+    },
+    {
+      "id": "5dde00c1f560",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Markets reverse early gains, fall 0.8% ahead of U.S. Fed minutes",
+      "url": "https://www.thehindu.com/business/markets-fall-for-second-day-amid-bank-stock-sell-off-us-fed-rate-hike-fears-sensex-down-635-points/article71872502.ece"
+    },
+    {
+      "id": "433f4b426f8c",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Centre sets up panel to review National Mineral Policy",
+      "url": "https://www.thehindu.com/business/Economy/centre-sets-up-panel-to-review-national-mineral-policy/article71872364.ece"
+    },
+    {
+      "id": "2f8533063609",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Rupee falls 5 paise to close at 93.68 against U.S. dollar",
+      "url": "https://www.thehindu.com/business/Industry/rupee-falls-5-paise-to-close-at-9368-against-us-dollar/article71872495.ece"
+    },
+    {
+      "id": "4944d53a340d",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Cyberattacks on banks: How to ensure safety while banking online?",
+      "url": "https://www.thehindu.com/business/bank-fraud-cyber-attacks-how-to-be-safe-online/article71871986.ece"
+    },
+    {
+      "id": "31dd3f623d50",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Jio Financial Services reports cyber incident at payments bank unit",
+      "url": "https://www.thehindu.com/sci-tech/technology/jio-financial-services-reports-cyber-incident-at-payments-bank-unit/article71871925.ece"
+    },
+    {
+      "id": "86d150702cae",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Rubber, coffee exporters brace for EU deforestation rules",
+      "url": "https://www.thehindu.com/business/rubber-coffee-exporters-brace-for-eu-deforestation-rules/article71871856.ece"
+    },
+    {
+      "id": "b3bbb545713d",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Rupee dips 2 paise to 93.65 against U.S. dollar in early trade",
+      "url": "https://www.thehindu.com/business/markets/rupee-dips-2-paise-to-9365-against-us-dollar-in-early-trade/article71871326.ece"
+    },
+    {
+      "id": "2c30e497dfe7",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Stock markets rebound sharply in early trade amid easing crude oil prices, foreign fund inflows",
+      "url": "https://www.thehindu.com/business/Industry/stock-markets-rebound-sharply-in-early-trade-amid-easing-crude-oil-prices-foreign-fund-inflows/article71871329.ece"
+    },
+    {
+      "id": "eebc8a83bc01",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "U.S. regulator expands Tesla door handle probe to 3.7 million vehicles",
+      "url": "https://www.thehindu.com/sci-tech/technology/us-regulator-expands-tesla-door-handle-probe-to-37-million-vehicles/article71871211.ece"
+    },
+    {
+      "id": "c558e4803baf",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Fewer flights, costlier tickets: India’s aviation duopoly tightens as airlines battle rising costs",
+      "url": "https://www.thehindu.com/business/Industry/fewer-flights-costlier-tickets-indias-aviation-duopoly-tightens-as-airlines-battle-rising-costs/article71869308.ece"
+    },
+    {
+      "id": "eb97a5d99276",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "China’s push to bring robots into everyday life",
+      "url": "https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece"
+    },
+    {
+      "id": "1502a675260e",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "Google says hacker accessed code from two AI models",
+      "url": "https://www.thehindu.com/sci-tech/technology/google-says-hacker-accessed-code-from-two-ai-models/article71871462.ece"
+    },
+    {
+      "id": "4649e706264b",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centres",
+      "url": "https://www.thehindu.com/sci-tech/technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centres/article71871208.ece"
+    },
+    {
+      "id": "2a6874238aa0",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+      "url": "https://www.thehindu.com/sci-tech/technology/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/article71871183.ece"
+    },
+    {
+      "id": "135fd8abaad1",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "Leaders of top AI companies set to testify before U.S. Congress in February as security fears grow",
+      "url": "https://www.thehindu.com/sci-tech/technology/leaders-of-top-ai-companies-set-to-testify-before-us-congress-in-february-as-security-fears-grow/article71870155.ece"
+    }
+  ]
+}

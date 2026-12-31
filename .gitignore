@@ -1,0 +1,5 @@
+# WHY: full article text stays local; data/index (titles and links) is committed.
+data/news/
+__pycache__/
+*.tmp
+.venv/
