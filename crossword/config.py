@@ -4,6 +4,7 @@ WHY a separate file: sources and limits change more often than logic. Keeping th
 here means adding a feed never risks breaking the code. (Python rather than JSON
 so that each choice can carry a comment.)
 """
+
 from datetime import timedelta, timezone
 
 # WHY IST: "one day's news" needs one definition of a day. The publisher is Indian,
@@ -20,10 +21,26 @@ IST = timezone(timedelta(hours=5, minutes=30))
 FEEDS = [
     # (topic, section, feed url)
     ("sports", "sport", "https://www.thehindu.com/sport/feeder/default.rss"),
-    ("entertainment", "entertainment", "https://www.thehindu.com/entertainment/feeder/default.rss"),
-    ("current_affairs", "national", "https://www.thehindu.com/news/national/feeder/default.rss"),
-    ("current_affairs", "business", "https://www.thehindu.com/business/feeder/default.rss"),
-    ("current_affairs", "technology", "https://www.thehindu.com/sci-tech/technology/feeder/default.rss"),
+    (
+        "entertainment",
+        "entertainment",
+        "https://www.thehindu.com/entertainment/feeder/default.rss",
+    ),
+    (
+        "current_affairs",
+        "national",
+        "https://www.thehindu.com/news/national/feeder/default.rss",
+    ),
+    (
+        "current_affairs",
+        "business",
+        "https://www.thehindu.com/business/feeder/default.rss",
+    ),
+    (
+        "current_affairs",
+        "technology",
+        "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
+    ),
 ]
 
 SITE = "thehindu.com"  # used by the backfill search
@@ -34,8 +51,17 @@ MIN_TEXT_CHARS = 600
 
 # WHY skip these: live blogs keep changing after we save them, and gallery or video
 # pages have almost no text.
-SKIP_URL_PARTS = ("live-updates", "-live/", "/video/", "/videos/", "/gallery/", "/podcast",
-                  "quiz", "year-ender", "year-in-review")
+SKIP_URL_PARTS = (
+    "live-updates",
+    "-live/",
+    "/video/",
+    "/videos/",
+    "/gallery/",
+    "/podcast",
+    "quiz",
+    "year-ender",
+    "year-in-review",
+)
 SKIP_TITLE_PARTS = ("live updates", "live score", "watch:")
 
 # WHY 12 per topic: about 36 articles is enough to hide which 8 the puzzle used,

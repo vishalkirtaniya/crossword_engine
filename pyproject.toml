@@ -11,5 +11,10 @@ dependencies = [
     "trafilatura>=1.12,<3",
 ]
 
+[dependency-groups]
+dev = [
+    "black>=26.10.1",
+]
+
 # WHY no [build-system] section: this is an app we run from the repo, not a
 # library we publish, so uv installs the dependencies and not the project itself.

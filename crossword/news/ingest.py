@@ -4,6 +4,7 @@ WHY ingest is separate from the agents: RSS feeds drop old stories. Saving a
 snapshot means every later run reads the same news, even weeks afterwards.
 Run it several times a day; each run only adds what is new.
 """
+
 import hashlib
 import importlib.util
 import json
@@ -54,7 +55,9 @@ class Fetcher:
                 rules.parse(text.splitlines())
             except urllib.error.HTTPError as error:
                 # A missing file means no rules; a server error means we cannot tell.
-                rules.parse([] if 400 <= error.code < 500 else ["User-agent: *", "Disallow: /"])
+                rules.parse(
+                    [] if 400 <= error.code < 500 else ["User-agent: *", "Disallow: /"]
+                )
             self._robots[root] = rules
         return self._robots[root].can_fetch(config.USER_AGENT, url)
 
@@ -74,6 +77,7 @@ def extract(html):
     # WHY: trafilatura probes for SOCKS proxy support we don't use, and the
     # warning looks like a failure. Only this one message is hidden.
     import warnings
+
     warnings.filterwarnings("ignore", message="SOCKS support in urllib3")
     import trafilatura
 
@@ -119,7 +123,7 @@ class Store:
     """One JSON file per news day."""
 
     def __init__(self, data_dir=DATA_DIR):
-        self.news = Path(data_dir) / "news"    # full text: stays on your machine
+        self.news = Path(data_dir) / "news"  # full text: stays on your machine
         self.index = Path(data_dir) / "index"  # titles and links: safe to commit
 
     def load(self, date):
@@ -130,25 +134,39 @@ class Store:
 
     def has(self, date, url, title=""):
         # WHY compare titles too: the same story is often filed under two sections.
-        return any(a["url"] == url or (title and a["title"].lower() == title.lower())
-                   for a in self.load(date))
+        return any(
+            a["url"] == url or (title and a["title"].lower() == title.lower())
+            for a in self.load(date)
+        )
 
     def add(self, date, topic, section, title, url, text):
         if len(text) < config.MIN_TEXT_CHARS or self.has(date, url, title):
             return False
         articles = self.load(date)
-        articles.append({
-            # WHY an id made from the URL: it stays the same across runs and machines.
-            "id": hashlib.sha1(url.encode()).hexdigest()[:12],
-            "topic": topic, "section": section, "title": title, "url": url,
-            "published_date": date,  # same field name as the puzzle format
-            "text": text,
-        })
-        self._write(self.news / f"{date}.json", {"news_date": date, "articles": articles})
+        articles.append(
+            {
+                # WHY an id made from the URL: it stays the same across runs and machines.
+                "id": hashlib.sha1(url.encode()).hexdigest()[:12],
+                "topic": topic,
+                "section": section,
+                "title": title,
+                "url": url,
+                "published_date": date,  # same field name as the puzzle format
+                "text": text,
+            }
+        )
+        self._write(
+            self.news / f"{date}.json", {"news_date": date, "articles": articles}
+        )
         # WHY two files: publishing full articles in a public repo would be
         # republishing them, so only the index goes to git.
-        listing = [{k: a[k] for k in ("id", "topic", "section", "title", "url")} for a in articles]
-        self._write(self.index / f"{date}.json", {"news_date": date, "articles": listing})
+        listing = [
+            {k: a[k] for k in ("id", "topic", "section", "title", "url")}
+            for a in articles
+        ]
+        self._write(
+            self.index / f"{date}.json", {"news_date": date, "articles": listing}
+        )
         return True
 
     @staticmethod
@@ -156,7 +174,9 @@ class Store:
         # WHY write then rename: stopping the script mid-write cannot corrupt the day.
         path.parent.mkdir(parents=True, exist_ok=True)
         temp = path.with_suffix(".tmp")
-        temp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        temp.write_text(
+            json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
         temp.replace(path)
 
 
@@ -175,7 +195,9 @@ def ingest(store, get, extractor=extract):
     for topic, section, feed_url in config.FEEDS:
         try:
             items = list(parse_feed(get(feed_url)))
-        except Exception as error:  # WHY so broad: one broken feed must not stop the others.
+        except (
+            Exception
+        ) as error:  # WHY so broad: one broken feed must not stop the others.
             print(f"feed failed [{section}]: {error}", file=sys.stderr)
             continue
         feeds_read += 1
@@ -183,13 +205,21 @@ def ingest(store, get, extractor=extract):
         for number, (title, url, published) in enumerate(items, 1):
             # WHY print progress: a silent run looks frozen and invites Ctrl+C.
             if number % 10 == 0:
-                print(f"  {section} {number}/{len(items)}, added {added} so far", flush=True)
+                print(
+                    f"  {section} {number}/{len(items)}, added {added} so far",
+                    flush=True,
+                )
             listed = published.astimezone(config.IST).date()
             # WHY look back a few days: a story updated after midnight is listed
             # under today, but we save it under the day it was published.
-            recent = [(listed - timedelta(days=n)).isoformat() for n in range(MAX_DAYS_BACK + 1)]
+            recent = [
+                (listed - timedelta(days=n)).isoformat()
+                for n in range(MAX_DAYS_BACK + 1)
+            ]
             # WHY check before downloading: repeat runs stay fast and light on the site.
-            if not is_usable(title, url) or any(store.has(day, url, title) for day in recent):
+            if not is_usable(title, url) or any(
+                store.has(day, url, title) for day in recent
+            ):
                 continue
             try:
                 page = extractor(get(url))
