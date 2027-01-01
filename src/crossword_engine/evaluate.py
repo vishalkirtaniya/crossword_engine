@@ -44,6 +44,8 @@ def plays_for(version, n, day, root, store, creator, player) -> list[list[dict]]
 
 def run(root, store, creator, player) -> str:
     days = final.final_days(root, store)
+    if not days:  # WHY: otherwise it fails later with a confusing division by zero
+        raise SystemExit("No unused news days, so nothing to compare. Backfill first.")
     lines = [
         "# First against final creator",
         "",

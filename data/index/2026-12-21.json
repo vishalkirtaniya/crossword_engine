@@ -1,0 +1,425 @@
+{
+  "news_date": "2026-12-21",
+  "articles": [
+    {
+      "id": "008b5be1119a",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "How will the NCPCR’s proposed guidelines regulate children’s digital access? | Explained",
+      "url": "https://www.thehindu.com/sci-tech/technology/how-will-the-ncpcrs-proposed-guidelines-regulate-childrens-digital-access-explained/article71840361.ece"
+    },
+    {
+      "id": "00a4d838ae74",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Applications open for transfer counselling of non-teaching staff under Higher Education Department",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/applications-open-for-transfer-counselling-of-non-teaching-staff-under-higher-education-department/article71840943.ece"
+    },
+    {
+      "id": "0205dfd0b345",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "CLAT counselling put on hold, leaving Andhra Pradesh aspirants in limbo",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/clat-counselling-put-on-hold-leaving-andhra-pradesh-aspirants-in-limbo/article71842084.ece"
+    },
+    {
+      "id": "02a936300b29",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "AI in 2026: When agents went off script",
+      "url": "https://www.thehindu.com/sci-tech/technology/ai-in-2026-when-agents-went-off-script/article71830288.ece"
+    },
+    {
+      "id": "03ad6dbc7090",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "HRTC drivers withdraw strike after management assures to revoke suspension of four colleagues",
+      "url": "https://www.thehindu.com/news/national/himachal-pradesh/hrtc-drivers-withdraw-strike-after-management-assures-to-revoke-suspension-of-four-colleagues/article71840479.ece"
+    },
+    {
+      "id": "0811988c99e1",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Special train services during Christmas-New Year season",
+      "url": "https://www.thehindu.com/news/national/kerala/special-train-services-during-christmas-new-year-season/article71841700.ece"
+    },
+    {
+      "id": "0817c185ec86",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Karnataka gives statutory recognition to official State flag and emblem",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gives-statutory-recognition-to-official-state-flag-and-emblem/article71841004.ece"
+    },
+    {
+      "id": "09683beb504a",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "RAPT companies launched to strengthen the operational preparedness of police",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/rapt-companies-launched-to-strengthen-the-operational-preparedness-of-police/article71841901.ece"
+    },
+    {
+      "id": "0af6b6ea7714",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "Moto Watch Ultra Review: Solid start to Ultra genre, but with compromises",
+      "url": "https://www.thehindu.com/sci-tech/technology/gadgets/moto-watch-ultra-review-solid-start-to-ultra-genre-but-with-compromises/article71840518.ece"
+    },
+    {
+      "id": "0cee3971c841",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Two-day Islamic conference ‘Raah-e-Rahmat’ in Vijayawada on December 26-27",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/two-day-islamic-conference-raah-e-rahmat-in-vijayawada-on-december-26-27/article71842496.ece"
+    },
+    {
+      "id": "0dbdba3f898c",
+      "topic": "sports",
+      "section": "sport",
+      "title": "How technology transformed football at FIFA World Cup 2026",
+      "url": "https://www.thehindu.com/sport/football/how-technology-transformed-football-at-fifa-world-cup-2026/article71813213.ece"
+    },
+    {
+      "id": "0ee94388c4b6",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Imagination anchored in classicism at Carnatic vocalist Sandeep Narayan’s concert",
+      "url": "https://www.thehindu.com/entertainment/music/imagination-anchored-in-classicism-at-carnatic-vocalist-sandeep-narayans-concert/article71841123.ece"
+    },
+    {
+      "id": "106a8c0c2cd6",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Karnataka: Kodagu observes peaceful bandh over rising human-elephant conflict",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-kodagu-observes-peaceful-bandh-over-rising-human-elephant-conflict/article71841196.ece"
+    },
+    {
+      "id": "10b74742f938",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Menaka Guruswamy writes to Law Minister for independent review of CLAT 2027 question paper, disputed answer key",
+      "url": "https://www.thehindu.com/news/national/menaka-guruswamy-writes-to-law-minister-for-independent-review-of-clat-2027-question-paper-disputed-answer-key/article71841692.ece"
+    },
+    {
+      "id": "11ae034198d1",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Amara Raja Group honours 190 employees on 41st foundation day",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/amara-raja-group-honours-190-employees-on-41st-foundation-day/article71841163.ece"
+    },
+    {
+      "id": "11f4465b1fee",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Worker unions allege number of missing in Asansol coal mine disaster higher than official figures",
+      "url": "https://www.thehindu.com/news/national/west-bengal/worker-unions-allege-number-of-missing-in-asansol-coal-mine-disaster-higher-than-official-figures/article71841348.ece"
+    },
+    {
+      "id": "137cbdef1cef",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "No holiday on Christmas Eve for Members of Parliament",
+      "url": "https://www.thehindu.com/news/national/no-holiday-on-christmas-eve-for-members-of-parliament/article71841600.ece"
+    },
+    {
+      "id": "1397b3ae4772",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Keralam moots Odisha-inspired approach to ease resource crunch under FYUGP",
+      "url": "https://www.thehindu.com/news/national/kerala/keralam-mulls-odisha-inspired-approach-to-ease-resource-crunch-under-fyugp/article71840531.ece"
+    },
+    {
+      "id": "1475d6c7f0fb",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Revenue survey fails to find any govt. land in KCR farmhouse: BRS",
+      "url": "https://www.thehindu.com/news/national/telangana/revenue-survey-fails-to-find-any-govt-land-in-kcr-farmhouse-brs/article71840784.ece"
+    },
+    {
+      "id": "16ab0aed25cd",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Recent trade deals protect farmer interests and provide new opportunities, says Piyush Goyal",
+      "url": "https://www.thehindu.com/news/national/recent-trade-deals-protect-farmer-interests-and-provide-new-opportunities-says-piyush-goyal/article71841380.ece"
+    },
+    {
+      "id": "17d4708a209e",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Adani Group denies plans for new airline with IndiGo co-founder Rakesh Gangwal",
+      "url": "https://www.thehindu.com/business/Industry/adani-group-denies-plans-for-new-airline-with-indigo-co-founder-rakesh-gangwal/article71841332.ece"
+    },
+    {
+      "id": "212fe4959891",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defence",
+      "url": "https://www.thehindu.com/sci-tech/technology/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defence/article71839980.ece"
+    },
+    {
+      "id": "276215ce5589",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece"
+    },
+    {
+      "id": "295b2b6b94e0",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "OMCs lose ₹88,153 crore on petrol, diesel sales in eight months",
+      "url": "https://www.thehindu.com/business/Economy/omcs-lose-88153-crore-on-petrol-diesel-sales-in-eight-months/article71841604.ece"
+    },
+    {
+      "id": "2f1d3d3d6078",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "‘Only 14% of end-of-life Li-ion batteries enter formal recycling: Mercedes-Benz-TERI report",
+      "url": "https://www.thehindu.com/business/Industry/only-14-of-end-of-life-li-ion-batteries-enter-formal-recycling-mercedes-benz-teri-report/article71841696.ece"
+    },
+    {
+      "id": "31f58e5e188d",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Government seeks Lok Sabha nod to spend additional ₹1.1 lakh crore, mostly on subsidies",
+      "url": "https://www.thehindu.com/business/government-seeks-lok-sabha-nod-to-spend-additional-11-lakh-crore-mostly-on-subsidies/article71841146.ece"
+    },
+    {
+      "id": "33e590c374f8",
+      "topic": "sports",
+      "section": "sport",
+      "title": "AUS vs NZ second Test: New Zealand beats Australia by 77 runs for its first Test win in Australia since 2011",
+      "url": "https://www.thehindu.com/sport/cricket/aus-vs-nz-second-test-new-zealand-beats-australia-by-77-runs-for-its-first-test-win-in-australia-since-2011/article71840512.ece"
+    },
+    {
+      "id": "46105a32ef93",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Mumbai track: Lion Heart, Coffee At Eleven and Tropical Paradise show out",
+      "url": "https://www.thehindu.com/sport/races/mumbai-track-lion-heart-coffee-at-eleven-and-tropical-paradise-show-out/article71841200.ece"
+    },
+    {
+      "id": "4aeb5416ea37",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Shreyas plays down his omission from ODI XI",
+      "url": "https://www.thehindu.com/sport/cricket/shreyas-plays-down-his-omission-from-odi-xi/article71841246.ece"
+    },
+    {
+      "id": "4e9a96df8d4f",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Team looking to give youngsters a chance in T20 format: Sri Lanka captain Kusal Mendis",
+      "url": "https://www.thehindu.com/sport/team-looking-to-give-youngsters-a-chance-in-t20-format-sri-lanka-captain-kusal-mendis/article71841510.ece"
+    },
+    {
+      "id": "507ae690cd30",
+      "topic": "sports",
+      "section": "sport",
+      "title": "IND vs SL: Sooryavanshi’s chance to make it count as India and Lanka move over to T20Is",
+      "url": "https://www.thehindu.com/sport/cricket/ind-vs-sl-sooryavanshis-chance-to-make-it-count-as-india-and-lanka-move-over-to-t20is/article71841351.ece"
+    },
+    {
+      "id": "55ad9b34cf6a",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Kohli the chasing beast",
+      "url": "https://www.thehindu.com/sport/cricket/kohli-the-chasing-beast/article71838808.ece"
+    },
+    {
+      "id": "6302c03c7c42",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Bengaluru track: Mister Brown, Zobel and Positano please",
+      "url": "https://www.thehindu.com/sport/races/bengaluru-track-mister-brown-zobel-and-positano-please/article71841378.ece"
+    },
+    {
+      "id": "68bb9e1263b8",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "‘Unaccustomed Earth’ series review: Freida Pinto and Siddharth fail to generate heat",
+      "url": "https://www.thehindu.com/entertainment/movies/unaccustomed-earth-series-review-freida-pinto-siddharth-jhumpa-lahiri-netflix-adaptation/article71840993.ece"
+    },
+    {
+      "id": "6db6e1622110",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "PMUY LPG refills rise 6.5% to 49.21 crore in FY26",
+      "url": "https://www.thehindu.com/business/Economy/pmuy-lpg-refills-rise-65-to-4921-crore-in-fy26/article71841919.ece"
+    },
+    {
+      "id": "6ff3d4f22fdf",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Core sector growth falls to six-month low of 4.55% in November on waning base effect",
+      "url": "https://www.thehindu.com/business/Industry/core-sector-growth-falls-to-six-month-low-of-455-in-november-on-waning-base-effect/article71842238.ece"
+    },
+    {
+      "id": "70c118276cf4",
+      "topic": "sports",
+      "section": "sport",
+      "title": "ISL: Bengaluru looks for an improved defensive display against Punjab",
+      "url": "https://www.thehindu.com/sport/football/isl-bengaluru-looks-for-an-improved-defensive-display-against-punjab/article71841538.ece"
+    },
+    {
+      "id": "78d2d8e2405c",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "SEBI issues caution over unregulated real estate investment platforms",
+      "url": "https://www.thehindu.com/business/sebi-issues-caution-over-unregulated-real-estate-investment-platforms/article71841589.ece"
+    },
+    {
+      "id": "7cac770dd669",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Randeep Hooda to star in the Kannada actioner ‘Paraak’",
+      "url": "https://www.thehindu.com/entertainment/movies/randeep-hooda-to-star-in-the-kannada-actioner-paraak-sri-murali-halesh-kogundi/article71840738.ece"
+    },
+    {
+      "id": "7d85f6aa8261",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Rapper Yung DSA declared ‘Bigg Boss 20’ winner, defeats Qazi Touqeer",
+      "url": "https://www.thehindu.com/entertainment/movies/rapper-yung-dsa-declared-bigg-boss-20-winner-defeats-qazi-touqeer/article71840243.ece"
+    },
+    {
+      "id": "8d5c478782d2",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Young Carnatic vocalists Deepika and Nandhika presented a well-knit musical conversation",
+      "url": "https://www.thehindu.com/entertainment/music/young-carnatic-vocalists-deepika-and-nandhika-presented-a-well-knit-musical-conversation/article71840851.ece"
+    },
+    {
+      "id": "90f6296a4bf0",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Vijay Hazare Trophy: Nikin makes merry; Jurel stars for U.P.",
+      "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-nikin-makes-merry-jurel-stars-for-up/article71842176.ece"
+    },
+    {
+      "id": "9134a2a45dc3",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "Lava launches Shark 3 5G smartphone with Unisoc processor",
+      "url": "https://www.thehindu.com/sci-tech/technology/gadgets/lava-launches-shark-3-5g-smartphone-with-unisoc-processor/article71840400.ece"
+    },
+    {
+      "id": "92084353c2fc",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Car sale lingering liability: some relief",
+      "url": "https://www.thehindu.com/business/Economy/car-sale-lingering-liability-some-relief/article71837358.ece"
+    },
+    {
+      "id": "9866c3caed70",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Pernod Ricard India confidentially files draft papers with SEBI for proposed IPO",
+      "url": "https://www.thehindu.com/business/pernod-ricard-india-confidentially-files-draft-papers-with-sebi-for-proposed-ipo/article71840270.ece"
+    },
+    {
+      "id": "9c6cc5addc6c",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Player death",
+      "url": "https://www.thehindu.com/sport/football/article71841586.ece"
+    },
+    {
+      "id": "9da8081a151d",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Aman, Antim may take different route to Zagreb Ranking Series",
+      "url": "https://www.thehindu.com/sport/aman-antim-may-take-different-route-to-zagreb-ranking-series/article71840498.ece"
+    },
+    {
+      "id": "a1eaad52a5b1",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "The Lalgudi siblings’ violin concert celebrated a treasured musical inheritance",
+      "url": "https://www.thehindu.com/entertainment/music/the-lalgudi-siblings-violin-concert-celebrated-a-treasured-musical-inheritance/article71834272.ece"
+    },
+    {
+      "id": "a24778160660",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "‘Yeto Ka Naay’ teaser: Hombale Films-backed film explores Mumbai’s Marathi hip-hop culture",
+      "url": "https://www.thehindu.com/entertainment/movies/yeto-ka-naay-teaser-hombale-films-backed-film-explores-mumbais-marathi-hip-hop-culture/article71840829.ece"
+    },
+    {
+      "id": "ab3a6e1911af",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Hazare Trophy: Dhull dazzles in Delhi’s easy win over Chandigarh",
+      "url": "https://www.thehindu.com/sport/hazare-trophy-dhull-dazzles-in-delhis-easy-win-over-chandigarh/article71841221.ece"
+    },
+    {
+      "id": "ae42f96e180c",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "In Rajya Sabha, Raghav Chadha pushes for easy cancellations for online subscriptions",
+      "url": "https://www.thehindu.com/sci-tech/technology/in-rajya-sabha-raghav-chadha-pushes-for-easy-cancellations-for-online-subscriptions/article71841553.ece"
+    },
+    {
+      "id": "af994587493d",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Stock markets decline in early trade on rising crude oil prices",
+      "url": "https://www.thehindu.com/business/markets/stock-markets-decline-in-early-trade-on-rising-crude-oil-prices/article71840086.ece"
+    },
+    {
+      "id": "b401699197a9",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Vijay Hazare Trophy: Sai Sudharsan and Sachin make merry as Tamil Nadu thumps Andhra",
+      "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-2026-sai-sudharsan-sachin-tamil-nadu-beat-andhra/article71841703.ece"
+    },
+    {
+      "id": "b4de906e23f7",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Whatever form, gold is gold",
+      "url": "https://www.thehindu.com/business/Economy/whatever-form-gold-is-gold/article71837355.ece"
+    },
+    {
+      "id": "ba5f4071f622",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Winter Session of Parliament: Govt introduces three GST Bills to put into effect compliance, regulatory reforms",
+      "url": "https://www.thehindu.com/business/Economy/winter-session-of-parliament-nirmala-sitharaman-introduces-three-gst-amendment-bills-in-lok-sabha/article71840683.ece"
+    },
+    {
+      "id": "c1fdb47d5116",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "The changing relationship of the diaspora with the Chennai Music Season",
+      "url": "https://www.thehindu.com/entertainment/music/carnatic-music-us-diaspora-chennai-december-season/article71830992.ece"
+    },
+    {
+      "id": "c39676b09ab3",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Rupee falls 4 paise to close at 92.42 against U.S. dollar",
+      "url": "https://www.thehindu.com/business/markets/rupee-falls-4-paise-to-close-at-9242-against-us-dollar/article71840989.ece"
+    },
+    {
+      "id": "c5c7b4deb06c",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Milind on song as Hyderabad earns sensational win",
+      "url": "https://www.thehindu.com/sport/cricket/milind-on-song-as-hyderabad-earns-sensational-win/article71841805.ece"
+    },
+    {
+      "id": "c89e425ad83b",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Four projects approved under ₹37,500-crore coal gasification scheme",
+      "url": "https://www.thehindu.com/business/Economy/four-projects-approved-under-37500-crore-coal-gasification-scheme/article71842420.ece"
+    },
+    {
+      "id": "ff89c26bc583",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "ABB wins ₹271 crore order to supply advanced traction technologies for Indian Railways",
+      "url": "https://www.thehindu.com/business/Industry/abb-wins-271-crore-order-to-supply-advanced-traction-technologies-for-indian-railways/article71841285.ece"
+    }
+  ]
+}
