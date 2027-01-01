@@ -21,6 +21,8 @@ from crossword_engine.schemas import Strategy
 logger = logging.getLogger("crossword_engine.creator")
 ROOT = Path(__file__).resolve().parents[3]
 
+PROPOSE_ATTEMPTS = 2
+
 
 def load_strategy(path: Path) -> Strategy:
     return Strategy.model_validate_json(Path(path).read_text(encoding="utf-8"))
@@ -39,13 +41,8 @@ def assign_clues(words: list[dict], hard_share: float) -> None:
         word["clue"], word["clue_level"] = word[f"{level}_clue"], level
 
 
-@log_call
-def build_puzzle(
-    puzzle_id: str, date: str, pool: list[dict], strategy: Strategy, model
-):
-    """Return (puzzle, features). `features` is what the learning loop studies."""
-    candidates = propose(pool, strategy, model)
-
+def fit_grid(candidates: list[dict], strategy: Strategy):
+    """Build a grid, allowing more headline answers only if it has to."""
     built = None
     # WHY relax step by step: a slightly easier puzzle beats no puzzle in a run
     # that nobody is watching.
@@ -54,12 +51,30 @@ def build_puzzle(
             candidates,
             score=make_score(strategy),
             topic_limits=strategy.topic_limits,
-            accept=lambda chosen, new: not new["in_headline"]
-            or sum(w["in_headline"] for w in chosen) < limit,
+            accept=lambda chosen, new, limit=limit: (
+                not new["in_headline"] or sum(w["in_headline"] for w in chosen) < limit
+            ),
         )
         if built:
             if limit > strategy.max_headline_answers:
                 logger.warning("headline limit raised to %d to fit a grid", limit)
+            break
+    return built
+
+
+@log_call
+def build_puzzle(
+    puzzle_id: str, date: str, pool: list[dict], strategy: Strategy, model
+):
+    """Return (puzzle, features). `features` is what the learning loop studies."""
+    candidates, built = [], None
+    # WHY ask again: one bad batch of words must not stop an unattended run.
+    for _ in range(PROPOSE_ATTEMPTS):
+        known = {c["answer"] for c in candidates}
+        fresh = propose(pool, strategy, model)
+        candidates += [c for c in fresh if c["answer"] not in known]
+        built = fit_grid(candidates, strategy)
+        if built:
             break
     if not built:
         raise RuntimeError(f"{date}: no grid fits the {len(candidates)} candidates")

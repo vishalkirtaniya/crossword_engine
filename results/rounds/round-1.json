@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "##H####A#",
+    "##O####R#",
+    "AHMEDABAD",
+    "K#B##R#B#",
+    "K#AXIS#H#",
+    "A#L##E#I#",
+    "#GEMINI##",
+    "#####A###",
+    "###DELL##"
+  ],
+  "words": [
+    {
+      "answer": "HOMBALE",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hombale Films announces new Kannada film with Ganesh",
+        "url": "https://www.thehindu.com/entertainment/movies/hombale-films-announces-new-kannada-film-with-ganesh/article71865033.ece",
+        "published_date": "2026-12-28"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "clue": "Banner announcing a new Kannada film with Ganesh."
+    },
+    {
+      "answer": "ARABHI",
+      "topic": "entertainment",
+      "source": {
+        "title": "Nisha Rajagopalan highlighted the importance of proportion in a classical concert",
+        "url": "https://www.thehindu.com/entertainment/music/nisha-rajagopalan-highlighted-the-importance-of-proportion-in-a-classical-concert/article71858766.ece",
+        "published_date": "2026-12-28"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "clue": "Carnatic raga of Swati Tirunal’s ‘Pahi parvatha’."
+    },
+    {
+      "answer": "AHMEDABAD",
+      "topic": "sports",
+      "source": {
+        "title": "PVL: Senior pro Akhin back with a bang",
+        "url": "https://www.thehindu.com/sport/pvl-senior-pro-akhin-back-with-a-bang/article71865518.ece",
+        "published_date": "2026-12-28"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "clue": "Home of the volleyball blocker G.S. Akhin."
+    },
+    {
+      "answer": "AKKA",
+      "topic": "entertainment",
+      "source": {
+        "title": "Srekala Bharath reimagines the margam through a spiritual narrative",
+        "url": "https://www.thehindu.com/entertainment/dance/srekala-bharath-moksha-margam-bharatanatyam-review/article71864726.ece",
+        "published_date": "2026-12-28"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "clue": "12th-century saint devoted to Chenna Mallikarjuna."
+    },
+    {
+      "answer": "ARSENAL",
+      "topic": "sports",
+      "source": {
+        "title": "Arteta fumes at sloppy Arsenal after Palace draw",
+        "url": "https://www.thehindu.com/sport/football/arteta-fumes-at-sloppy-arsenal-after-palace-draw/article71866391.ece",
+        "published_date": "2026-12-28"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "clue": "Premier League club managed by Mikel Arteta."
+    },
+    {
+      "answer": "AXIS",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Axis Bank detects cybersecurity incident, shares slip 1%",
+        "url": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+        "published_date": "2026-12-28"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "clue": "Third-largest private bank in India."
+    },
+    {
+      "answer": "GEMINI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+        "url": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece",
+        "published_date": "2026-12-28"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "clue": "Google's AI brand whose models are being restricted from breaking encryption."
+    },
+    {
+      "answer": "DELL",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
+        "url": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece",
+        "published_date": "2026-12-28"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "clue": "Computer brand whose H800 servers were allegedly smuggled to China."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "3A",
+          "guess": "AHMEDABAD"
+        },
+        {
+          "word": "6A",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "SIVA"
+        },
+        {
+          "word": "2D",
+          "guess": "ARABHI"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "4D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "5A",
+          "guess": "AXIS"
+        },
+        {
+          "word": "4D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

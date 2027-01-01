@@ -1,0 +1,35 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "3D",
+      "guess": "BUNDES"
+    },
+    {
+      "word": "5D",
+      "guess": "DOHA"
+    },
+    {
+      "word": "8A",
+      "guess": "VERIMA"
+    },
+    {
+      "word": "7A",
+      "guess": "AMAZON"
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+}

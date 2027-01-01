@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#S#######",
+    "#W#M#####",
+    "JAWAN####",
+    "#S#N#B###",
+    "#INDIA###",
+    "#K#H#AXIS",
+    "WADA#W###",
+    "###N#R###",
+    "##TAMIL##"
+  ],
+  "words": [
+    {
+      "answer": "SWASIKA",
+      "topic": "entertainment",
+      "source": {
+        "title": "Actor Swasika: ‘My priority has been doing performance-oriented movies’",
+        "url": "https://www.thehindu.com/entertainment/movies/actor-swasika-interview-nooru-saami-karuppu-aakasamlo-oka-tara-irumudi-nikitha-makaali/article71867503.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "clue": "Actor praised for performance-oriented movies."
+    },
+    {
+      "answer": "MANDHANA",
+      "topic": "sports",
+      "source": {
+        "title": "Mandhana extends lead at top of ODI rankings, Shafali climbs in T20Is",
+        "url": "https://www.thehindu.com/sport/cricket/mandhana-extends-lead-at-top-of-odi-rankings-shafali-climbs-in-t20is/article71868295.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "clue": "India women's captain who scored 137 against South Africa."
+    },
+    {
+      "answer": "JAWAN",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘King’ co-editor Ruben on film runtimes, cutting Shah Rukh Khan’s trailer and his directorial plans",
+        "url": "https://www.thehindu.com/entertainment/movies/king-co-editor-ruben-on-film-runtimes-cutting-shah-rukh-khans-trailer-and-his-directorial-plans/article71867764.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "clue": "Shah Rukh Khan’s Atlee-directed action entertainer."
+    },
+    {
+      "answer": "BAAWRI",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Baawri’ trailer: Taapsee Pannu and Sakshi Tanwar are quirky cop-duo in murder mystery",
+        "url": "https://www.thehindu.com/entertainment/movies/baawri-trailer-taapsee-pannu-and-sakshi-tanwar-are-quirky-cop-duo-in-murder-mystery/article71867719.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "clue": "Prime Video film featuring a saas-bahu cop duo."
+    },
+    {
+      "answer": "INDIA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India is not prepared for comprehensive regulation of cryptos, finds Parliamentary Standing Committee",
+        "url": "https://www.thehindu.com/business/Economy/india-is-not-prepared-for-comprehensive-regulation-of-cryptos-finds-parliamentary-standing-committee/article71868849.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "clue": "Country not prepared for comprehensive crypto regulation, says panel."
+    },
+    {
+      "answer": "AXIS",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
+        "url": "https://www.thehindu.com/business/Economy/finmin-asks-public-sector-banks-to-step-up-cyber-vigilance-review-response-plans/article71866481.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "clue": "Private lender flagged in Finance Ministry cyber vigilance alert."
+    },
+    {
+      "answer": "WADA",
+      "topic": "sports",
+      "source": {
+        "title": "Amended anti-doping law criminalises supply of banned drugs, not athletes: Mansukh Mandaviya",
+        "url": "https://www.thehindu.com/news/national/amended-anti-doping-law-criminalises-supply-of-banned-drugs-not-athletes-mansukh-mandaviya/article71869377.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "clue": "Agency whose revised code takes effect January 1, 2027."
+    },
+    {
+      "answer": "TAMIL",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How is drought declared in India",
+        "url": "https://www.thehindu.com/sci-tech/energy-and-environment/drought-declaration-2026-tamil-nadu-gujarat-karnataka-explained/article71868234.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "clue": "State that declared drought in all 38 districts."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MANDHANA"
+        },
+        {
+          "word": "7A",
+          "guess": "WADA"
+        },
+        {
+          "word": "3A",
+          "guess": "RAJAA"
+        },
+        {
+          "word": "5A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "6A",
+          "guess": "ICIC"
+        },
+        {
+          "word": "8A",
+          "guess": "RAJAS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SWASIKA"
+        },
+        {
+          "word": "3A",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "4D",
+          "guess": "BAAWRI"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "AXIS"
+        },
+        {
+          "word": "5A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "7A",
+          "guess": "SECY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "RAJAA"
+        },
+        {
+          "word": "4D",
+          "guess": "BAAWRI"
+        },
+        {
+          "word": "1D",
+          "guess": "SWASIKA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

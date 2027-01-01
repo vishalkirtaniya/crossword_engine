@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-26",
+  "grid": [
+    "##K##I###",
+    "##I##P###",
+    "BENGAL#S#",
+    "##G#U##A#",
+    "#L##C##N#",
+    "#O##T##D#",
+    "#T#SINGH#",
+    "#U##O##Y#",
+    "#SRINAGAR"
+  ],
+  "words": [
+    {
+      "answer": "KING",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘King’: Siddharth Anand to remove Durga Puja scene from Shah Rukh Khan starrer",
+        "url": "https://www.thehindu.com/entertainment/movies/king-siddharth-anand-to-remove-durga-puja-scene-from-shah-rukh-khan-starrer/article71858789.ece",
+        "published_date": "2026-12-26"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "clue": "Shah Rukh Khan film with a removed Durga Puja scene."
+    },
+    {
+      "answer": "IPL",
+      "topic": "sports",
+      "source": {
+        "title": "Bengal’s Karan Lal is confident that his IPL breakthrough is right round the corner",
+        "url": "https://www.thehindu.com/sport/cricket/bengals-karan-lal-is-confident-that-his-ipl-breakthrough-is-right-round-the-corner/article71859526.ece",
+        "published_date": "2026-12-26"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "clue": "Twenty20 cricket league in India."
+    },
+    {
+      "answer": "BENGAL",
+      "topic": "sports",
+      "source": {
+        "title": "Bengal’s Karan Lal is confident that his IPL breakthrough is right round the corner",
+        "url": "https://www.thehindu.com/sport/cricket/bengals-karan-lal-is-confident-that-his-ipl-breakthrough-is-right-round-the-corner/article71859526.ece",
+        "published_date": "2026-12-26"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "clue": "Indian state whose cricketer Karan Lal hopes for an IPL breakthrough."
+    },
+    {
+      "answer": "AUCTION",
+      "topic": "sports",
+      "source": {
+        "title": "IPL 2026 Auction: How talent scouting is transforming player selection",
+        "url": "https://www.thehindu.com/sport/cricket/ipl-2026-auction-talent-scouting-player-selection/article71857357.ece",
+        "published_date": "2026-12-26"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "clue": "Event where IPL franchises buy players."
+    },
+    {
+      "answer": "SANDHYA",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dancer Sandhya Udupa unveils the unseen face of Kaikeyi",
+        "url": "https://www.thehindu.com/entertainment/dance/sandhya-udupa-unveils-the-unseen-face-of-kaikeyi/article71844771.ece",
+        "published_date": "2026-12-26"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "clue": "Dancer who presented Kaikeyi, As I See Her."
+    },
+    {
+      "answer": "LOTUS",
+      "topic": "entertainment",
+      "source": {
+        "title": "Column | A lotus blooms at the V&A",
+        "url": "https://www.thehindu.com/entertainment/art/victoria-and-albert-museum-kochi-ceiling-lotus-vampa-south-asia-gallery-devi-seetharam-ananth-ramaswamy/article71858319.ece",
+        "published_date": "2026-12-26"
+      },
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "clue": "Flower symbol featured in the V&A's South Asia Gallery."
+    },
+    {
+      "answer": "SINGH",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Manmohan Singh transformed India's economic destiny: Congress hails ex-PM on death anniversary",
+        "url": "https://www.thehindu.com/news/national/manmohan-singh-transformed-indias-economic-destiny-congress-hails-ex-pm-on-death-anniversary/article71858712.ece",
+        "published_date": "2026-12-26"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "clue": "Former Prime Minister whose death anniversary was marked by Congress."
+    },
+    {
+      "answer": "SRINAGAR",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Snowfall disrupts air traffic at Srinagar airport for second day; 40 flights cancelled",
+        "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/snowfall-disrupts-air-traffic-at-srinagar-airport-for-second-day-40-flights-cancelled/article71858403.ece",
+        "published_date": "2026-12-26"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "clue": "City whose international airport saw 40 flight cancellations after snowfall."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "TAMILN"
+        },
+        {
+          "word": "2D",
+          "guess": "IPL"
+        },
+        {
+          "word": "7A",
+          "guess": "MANMO"
+        },
+        {
+          "word": "8A",
+          "guess": "SRINAGAR"
+        },
+        {
+          "word": "4D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "1D",
+          "guess": "RARE"
+        },
+        {
+          "word": "6D",
+          "guess": "LOTUS"
+        },
+        {
+          "word": "5D",
+          "guess": "SANDHYA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KING"
+        },
+        {
+          "word": "6D",
+          "guess": "LOTUS"
+        },
+        {
+          "word": "5D",
+          "guess": "SANDHYA"
+        },
+        {
+          "word": "8A",
+          "guess": "SRINAGAR"
+        },
+        {
+          "word": "3A",
+          "guess": "PUNJAB"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "IPL"
+        },
+        {
+          "word": "4D",
+          "guess": "AUCTION"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "SRINAGAR"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "IPL"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "LOTUS"
+        },
+        {
+          "word": "4D",
+          "guess": "AUCTION"
+        },
+        {
+          "word": "1D",
+          "guess": "RAID"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

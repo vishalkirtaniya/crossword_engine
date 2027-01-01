@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "2A",
+      "guess": "KING"
+    },
+    {
+      "word": "1D",
+      "guess": "ANTHROPIC"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": "KERALA"
+    },
+    {
+      "word": "3A",
+      "guess": "WHATSAPP"
+    },
+    {
+      "word": "4D",
+      "guess": "TAMIL"
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

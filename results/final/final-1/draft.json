@@ -1,0 +1,165 @@
+{
+  "puzzle": {
+    "puzzle_id": "final-1",
+    "news_date": "2026-12-08",
+    "grid": [
+      "##H#####S",
+      "##Y#J###P",
+      "INDIA#N#I",
+      "##E#I#V#C",
+      "#PRESTIGE",
+      "##A#W#D#J",
+      "##B#ANIME",
+      "GOA#L#A#T",
+      "##D######"
+    ],
+    "words": [
+      {
+        "answer": "HYDERABAD",
+        "topic": "entertainment",
+        "source": {
+          "title": "A new Hyderabad musical draws on mythology to question social norms",
+          "url": "https://www.thehindu.com/entertainment/theatre/a-new-hyderabad-musical-draws-on-mythology-to-question-social-norms/article71772214.ece",
+          "published_date": "2026-12-08"
+        },
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 3,
+        "clue": "Indian city where the new musical Katyayani & Co is based."
+      },
+      {
+        "answer": "SPICEJET",
+        "topic": "current_affairs",
+        "source": {
+          "title": "SpiceJet given ‘some time’ to reorganise operations amid cash crunch: Union Minister Naidu",
+          "url": "https://www.thehindu.com/business/spicejet-given-some-time-to-reorganise-operations-amid-cash-crunch-union-minister-naidu/article71792785.ece",
+          "published_date": "2026-12-08"
+        },
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "clue": "Budget airline grounded for four days amid cash crunch."
+      },
+      {
+        "answer": "JAISWAL",
+        "topic": "sports",
+        "source": {
+          "title": "I want to enjoy myself, fight hard and find a way to come through: Jaiswal",
+          "url": "https://www.thehindu.com/sport/cricket/i-want-to-enjoy-myself-fight-hard-and-find-a-way-to-come-through-jaiswal/article71792121.ece",
+          "published_date": "2026-12-08"
+        },
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 5,
+        "clue": "India opener who equalled Sanjay Manjrekar’s consecutive Test venues record."
+      },
+      {
+        "answer": "INDIA",
+        "topic": "sports",
+        "source": {
+          "title": "India likely to host women’s World chess championship: CEO of FIDE Enterprises Emil Sutovsky",
+          "url": "https://www.thehindu.com/sport/india-likely-to-host-womens-world-chess-championship-ceo-of-fide-enterprises-emil-sutovsky/article71788798.ece",
+          "published_date": "2026-12-08"
+        },
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "clue": "Country likely to host the women’s World chess championship in April."
+      },
+      {
+        "answer": "NVIDIA",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
+          "url": "https://www.thehindu.com/sci-tech/technology/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows/article71789897.ece",
+          "published_date": "2026-12-08"
+        },
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 7,
+        "clue": "Chipmaker whose CEO Jensen Huang faces Congress questions."
+      },
+      {
+        "answer": "PRESTIGE",
+        "topic": "current_affairs",
+        "source": {
+          "title": "TTK Prestige bets ₹500 crore on expansion",
+          "url": "https://www.thehindu.com/business/Industry/ttk-prestige-bets-500-crore-on-expansion-targets-179-operating-margin/article71791955.ece",
+          "published_date": "2026-12-08"
+        },
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 2,
+        "clue": "Kitchenware brand investing ₹500 crore in expansion."
+      },
+      {
+        "answer": "ANIME",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘The Guy She Was Interested In Wasn’t a Guy at All’ trailer: Anime adaptation of Sumiko Arai’s “green yuri” manga sets January 2027 premiere",
+          "url": "https://www.thehindu.com/entertainment/movies/the-guy-she-was-interested-in-wasnt-a-guy-at-all-trailer-anime-adaptation-of-sumiko-arais-green-yuri-manga-sets-january-2027-premiere/article71790635.ece",
+          "published_date": "2026-12-08"
+        },
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 5,
+        "clue": "Japanese animated series premiering in January 2027."
+      },
+      {
+        "answer": "GOA",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Why, Vani?’: How a Telugu indie film sold out at IFFI Goa",
+          "url": "https://www.thehindu.com/entertainment/movies/why-vani-how-a-telugu-indie-film-sold-out-at-iffi-goa/article71790599.ece",
+          "published_date": "2026-12-08"
+        },
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 1,
+        "clue": "Indian state hosting IFFI where Why, Vani? premiered."
+      }
+    ]
+  },
+  "features": {
+    "1D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "2D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "3D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "4A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "5D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "6A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "7A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "8A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "7A",
+      "guess": "INDIA"
+    },
+    {
+      "word": "1D",
+      "guess": "NEEJAR"
+    },
+    {
+      "word": "2A",
+      "guess": "MELBOURNE"
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": ""
+    },
+    {
+      "word": "4D",
+      "guess": ""
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+}

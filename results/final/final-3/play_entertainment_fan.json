@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "1A",
+      "guess": "MURUGAN"
+    },
+    {
+      "word": "8A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": "RBI"
+    },
+    {
+      "word": "7D",
+      "guess": "FBI"
+    },
+    {
+      "word": "4D",
+      "guess": "DRAGON"
+    },
+    {
+      "word": "3A",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": "KALLIS"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+}

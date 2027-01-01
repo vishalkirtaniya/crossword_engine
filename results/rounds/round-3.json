@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##I#K####",
+    "BENGALURU",
+    "##D#R##U#",
+    "#PIANO#P#",
+    "##A#A##E#",
+    "####TIGER",
+    "##DUA####",
+    "####K####",
+    "WOLVAARDT"
+  ],
+  "words": [
+    {
+      "answer": "INDIA",
+      "topic": "sports",
+      "source": {
+        "title": "Ind vs SA T20I: Will regret not converting the start, says Smriti Mandhana",
+        "url": "https://www.thehindu.com/sport/cricket/ind-vs-sa-t20i-will-regret-not-converting-the-start-says-smriti-mandhana/article71874168.ece",
+        "published_date": "2026-12-31"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "clue": "Country whose women's cricket team lost T20I series to South Africa"
+    },
+    {
+      "answer": "KARNATAKA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Police-advocate face-off in Bengaluru comes three months after DGP urged to ensure respectful treatment of lawyers",
+        "url": "https://www.thehindu.com/news/national/karnataka/police-advocate-face-off-in-bengaluru-comes-three-months-after-dgp-urged-to-ensure-respectful-treatment-of-lawyers/article71876213.ece",
+        "published_date": "2026-12-31"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "clue": "Indian state where police and advocates clashed at K.R. Puram station."
+    },
+    {
+      "answer": "BENGALURU",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Police-advocate face-off in Bengaluru comes three months after DGP urged to ensure respectful treatment of lawyers",
+        "url": "https://www.thehindu.com/news/national/karnataka/police-advocate-face-off-in-bengaluru-comes-three-months-after-dgp-urged-to-ensure-respectful-treatment-of-lawyers/article71876213.ece",
+        "published_date": "2026-12-31"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "clue": "Karnataka capital where advocates clashed with police at a station."
+    },
+    {
+      "answer": "RUPEE",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rupee ends 2026 at 93.45/U.S. dollar; registers ninth annual drop",
+        "url": "https://www.thehindu.com/business/markets/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop/article71876355.ece",
+        "published_date": "2026-12-31"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "clue": "Indian currency that ended 2026 at 93.45 against the U.S. dollar."
+    },
+    {
+      "answer": "PIANO",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sahil Vasudeva brings an unconventional piano performance to Hyderabad",
+        "url": "https://www.thehindu.com/entertainment/music/sahil-vasudeva-brings-an-unconventional-piano-performance-to-hyderabad/article71867649.ece",
+        "published_date": "2026-12-31"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "clue": "Keyboard instrument with black and white keys."
+    },
+    {
+      "answer": "TIGER",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tiger cubs, Chimpanzees and more: Vandalur Zoo beckons",
+        "url": "https://www.thehindu.com/entertainment/tiger-cubs-chimpanzees-and-more-vandalur-zoo-beckons/article71858674.ece",
+        "published_date": "2026-12-31"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "clue": "Big cat with orange fur and black stripes."
+    },
+    {
+      "answer": "DUA",
+      "topic": "entertainment",
+      "source": {
+        "title": "Singer Anju Joseph on her journey, live shows and being candid about her mental health",
+        "url": "https://www.thehindu.com/entertainment/music/singer-anju-joseph-stage-shows-candid-mental-health-discussions/article71872345.ece",
+        "published_date": "2026-12-31"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "clue": "Pop star inspiring singer Anju Joseph."
+    },
+    {
+      "answer": "WOLVAARDT",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa crush India by 7 wickets to take women’s T20I series 2-1",
+        "url": "https://www.thehindu.com/sport/cricket/south-africa-crush-india-by-7-wickets-to-take-womens-t20i-series-2-1/article71874115.ece",
+        "published_date": "2026-12-31"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "clue": "South Africa women's cricket captain who scored 54"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "BANGALORE"
+        },
+        {
+          "word": "5A",
+          "guess": "PIANO"
+        },
+        {
+          "word": "6A",
+          "guess": "TIGER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "6A",
+          "guess": "TIGER"
+        },
+        {
+          "word": "1D",
+          "guess": "SRILA"
+        },
+        {
+          "word": "3A",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "5A",
+          "guess": "PIANO"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "2D",
+          "guess": "TAMILNADU"
+        },
+        {
+          "word": "3A",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "PIANO"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "TIGER"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

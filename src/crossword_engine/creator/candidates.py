@@ -55,11 +55,11 @@ Reply with JSON only:
 {{"candidates": [{{"article": 1, "answer": "...", "evidence": "...",
 "easy_clue": "...", "hard_clue": "..."}}]}}"""
 
-VERIFY_PROMPT = """You check crossword clues. For each item, say whether BOTH clues are supported
-by the evidence and fit the answer. Say false if another name or thing in the evidence
-fits a clue just as well, or if a clue is so vague that many unrelated words would fit it.
-A clue may add a very common fact (such as a country's capital). Do not accept other claims
-that the evidence does not show.
+VERIFY_PROMPT = """You check crossword clues. Each item gives an answer, its article's headline,
+a sentence of evidence and two clues. A clue may use the headline, the evidence and well-known
+general facts (such as a country's capital or what a company makes). Say false only if a clue
+states something that none of these support, if another name or thing fits it just as well, or
+if it is so vague that many unrelated words would fit it.
 Reply with JSON only: {"verdicts": [{"id": 0, "supported": true}]}"""
 
 
@@ -80,7 +80,9 @@ def problem(draft, articles: list[dict], used: set[str]) -> str | None:
     if not grounded(draft.answer, source):
         return "answer not in article"
     # WHY: a made-up "quote" is the clearest sign of a made-up clue.
-    if _words(draft.evidence) not in _words(source) or not grounded(draft.answer, draft.evidence):
+    if _words(draft.evidence) not in _words(source) or not grounded(
+        draft.answer, draft.evidence
+    ):
         return "evidence not in article"
     for clue in (draft.easy_clue, draft.hard_clue):
         if not clue or len(clue) > MAX_CLUE_CHARS or clue_leaks(clue, draft.answer):
@@ -110,7 +112,8 @@ def verify(candidates: list[dict], model) -> list[dict]:
     if not candidates:
         return []
     user = "\n\n".join(
-        f"id {i}\nanswer: {c['answer']}\nevidence: {c['evidence']}\n"
+        f"id {i}\nanswer: {c['answer']}\nheadline: {c['source']['title']}\n"
+        f"evidence: {c['evidence']}\n"
         f"easy: {c['easy_clue']}\nhard: {c['hard_clue']}"
         for i, c in enumerate(candidates)
     )
@@ -131,8 +134,7 @@ def propose(pool: list[dict], strategy: Strategy, model) -> list[dict]:
         articles = [
             a
             for a in pool
-            if a["topic"] == topic
-            and not ROUNDUP.search(a["title"])
+            if a["topic"] == topic and not ROUNDUP.search(a["title"])
             # WHY: racing reports are lists of horse names nobody can guess.
             and "/sport/races/" not in a["url"]
         ]

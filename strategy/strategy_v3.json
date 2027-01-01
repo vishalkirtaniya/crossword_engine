@@ -1,0 +1,54 @@
+{
+  "version": 3,
+  "hard_clue_share": 0.0,
+  "max_headline_answers": 7,
+  "topic_limits": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 3,
+    "other": 0
+  },
+  "clue_rules": [
+    "Prefer widely known answers over niche names, regional terms, or article-only trivia.",
+    "Write clues using general knowledge rather than details found only in the article.",
+    "Keep each clue under 12 words.",
+    "Name the event or person so the clue makes sense on its own.",
+    "Avoid clues that require domain-specific expertise unless the answer is universally familiar.",
+    "Ensure at least six of eight answers are solvable by each reader profile, and never use proper names that only one profile would know."
+  ],
+  "solve_counts": {
+    "own/easy/headline": [
+      8,
+      11
+    ],
+    "own/hard/body": [
+      2,
+      2
+    ],
+    "other/hard/headline": [
+      3,
+      6
+    ],
+    "other/easy/body": [
+      0,
+      14
+    ],
+    "own/hard/headline": [
+      3,
+      4
+    ],
+    "own/easy/body": [
+      3,
+      7
+    ],
+    "other/hard/body": [
+      0,
+      4
+    ],
+    "other/easy/headline": [
+      12,
+      21
+    ]
+  },
+  "reason": "Average solved 3.7. Readers solved only 3 to 4 of 8 words, missing article-specific cricket and state clues while guessing wrong regional alternatives, so the rules must stay focused on general knowledge and broad solvability."
+}

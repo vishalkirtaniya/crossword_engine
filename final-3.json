@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-11",
+  "grid": [
+    "##MURUGAN",
+    "####B####",
+    "#INDIA###",
+    "###R##J##",
+    "VEDANTA##",
+    "###G##N##",
+    "F##O##S##",
+    "BLANCHETT",
+    "I#####N##"
+  ],
+  "words": [
+    {
+      "answer": "MURUGAN",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mohan Santhanam presented a thematic concert titled ‘Tamizh Kadavul Murugan’ at Sri Parthasarathy Swami Sabha",
+        "url": "https://www.thehindu.com/entertainment/music/mohan-santhanam-tamizh-kadavul-murugan-concert-parthasarathy-sabha/article71786194.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "clue": "Hindu deity celebrated in Mohan Santhanam’s Tamil concert."
+    },
+    {
+      "answer": "RBI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Explained | Will the RBI MPC continue with more rate hikes?",
+        "url": "https://www.thehindu.com/business/Economy/explained-will-the-rbi-mpc-continue-with-more-rate-hikes/article71803545.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "clue": "India's central bank that recently raised interest rates."
+    },
+    {
+      "answer": "INDIA",
+      "topic": "sports",
+      "source": {
+        "title": "Men In Blue look to solve their World Cup puzzle",
+        "url": "https://www.thehindu.com/sport/cricket/men-in-blue-look-to-solve-their-world-cup-puzzle/article71801312.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "clue": "Country that swept Sri Lanka 3-0 in an ODI series in January 2023."
+    },
+    {
+      "answer": "DRAGON",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘How to Train Your Dragon 2’ trailer: Cate Blanchett returns as Hiccup’s mother Valka in live-action sequel",
+        "url": "https://www.thehindu.com/entertainment/movies/how-to-train-your-dragon-2-trailer-cate-blanchett-returns-as-hiccups-mother-valka-in-live-action-sequel/article71805392.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "clue": "Creature befriended by Hiccup in the fantasy franchise"
+    },
+    {
+      "answer": "JANSEN",
+      "topic": "sports",
+      "source": {
+        "title": "IPL auction: Kings seek additional auction purse following Jansen’s retirement",
+        "url": "https://www.thehindu.com/sport/cricket/ipl-auction-kings-seek-additional-auction-purse-following-jansens-retirement/article71803777.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "clue": "South African all-rounder who retired from the IPL."
+    },
+    {
+      "answer": "VEDANTA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vedanta Iron and Steel board approves amalgamation of ESL, Sesa Resources, Sesa Mining Corp",
+        "url": "https://www.thehindu.com/business/vedanta-iron-and-steel-board-approves-amalgamation-of-esl-sesa-resources-sesa-mining-corp/article71805524.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "clue": "Indian mining giant behind the steel subsidiary merger."
+    },
+    {
+      "answer": "FBI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ShinyHunters' FBI hack hit more than 100,000 people, including judges, White House staff, lawmaker says",
+        "url": "https://www.thehindu.com/sci-tech/technology/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/article71802611.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 1,
+      "clue": "U.S. federal agency hacked by ShinyHunters."
+    },
+    {
+      "answer": "BLANCHETT",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘How to Train Your Dragon 2’ trailer: Cate Blanchett returns as Hiccup’s mother Valka in live-action sequel",
+        "url": "https://www.thehindu.com/entertainment/movies/how-to-train-your-dragon-2-trailer-cate-blanchett-returns-as-hiccups-mother-valka-in-live-action-sequel/article71805392.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "clue": "Oscar-winning actress playing Hiccup’s mother Valka in the dragon sequel."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RBI"
+        },
+        {
+          "word": "5D",
+          "guess": "JANSEN"
+        },
+        {
+          "word": "3A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "7D",
+          "guess": "FBI"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "MURUGAN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "RBI"
+        },
+        {
+          "word": "7D",
+          "guess": "FBI"
+        },
+        {
+          "word": "4D",
+          "guess": "DRAGON"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "KALLIS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "RBI"
+        },
+        {
+          "word": "6A",
+          "guess": "VEDANTA"
+        },
+        {
+          "word": "7D",
+          "guess": "FBI"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "DRAGON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

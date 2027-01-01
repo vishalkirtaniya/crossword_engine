@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "8A",
+      "guess": "SRINAGAR"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": "IPL"
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    },
+    {
+      "word": "3A",
+      "guess": ""
+    },
+    {
+      "word": "6D",
+      "guess": "LOTUS"
+    },
+    {
+      "word": "4D",
+      "guess": "AUCTION"
+    },
+    {
+      "word": "1D",
+      "guess": "RAID"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+}

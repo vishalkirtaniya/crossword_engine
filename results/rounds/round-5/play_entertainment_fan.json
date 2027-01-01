@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "1D",
+      "guess": "KING"
+    },
+    {
+      "word": "6D",
+      "guess": "LOTUS"
+    },
+    {
+      "word": "5D",
+      "guess": "SANDHYA"
+    },
+    {
+      "word": "8A",
+      "guess": "SRINAGAR"
+    },
+    {
+      "word": "3A",
+      "guess": "PUNJAB"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": "IPL"
+    },
+    {
+      "word": "4D",
+      "guess": "AUCTION"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+}

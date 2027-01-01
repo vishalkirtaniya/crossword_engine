@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "1D",
+      "guess": "HYDERABAD"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "8A",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": "NVIDIA"
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": "INDIA"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

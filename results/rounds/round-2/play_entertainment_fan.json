@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "1D",
+      "guess": "SWASIKA"
+    },
+    {
+      "word": "3A",
+      "guess": "JAWAN"
+    },
+    {
+      "word": "4D",
+      "guess": "BAAWRI"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "5A",
+      "guess": "INDIA"
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "8A",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+}

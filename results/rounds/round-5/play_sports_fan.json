@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "3A",
+      "guess": "TAMILN"
+    },
+    {
+      "word": "2D",
+      "guess": "IPL"
+    },
+    {
+      "word": "7A",
+      "guess": "MANMO"
+    },
+    {
+      "word": "8A",
+      "guess": "SRINAGAR"
+    },
+    {
+      "word": "4D",
+      "guess": "AUCTION"
+    },
+    {
+      "word": "1D",
+      "guess": "RARE"
+    },
+    {
+      "word": "6D",
+      "guess": "LOTUS"
+    },
+    {
+      "word": "5D",
+      "guess": "SANDHYA"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

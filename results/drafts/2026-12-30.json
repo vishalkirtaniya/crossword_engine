@@ -2,33 +2,33 @@
   "puzzle_id": "draft-2026-12-30",
   "news_date": "2026-12-30",
   "grid": [
-    "##VEENA##",
-    "#S####D##",
-    "#E##C#E#B",
-    "INDIA#L#U",
-    "#S##N#A#M",
-    "FERRARI#R",
-    "#X##D#D#A",
-    "###PAREKH",
+    "#########",
+    "CES#F####",
+    "##Y#E#K##",
+    "##D#R#A#V",
+    "##N#RUPEE",
+    "#META#P#E",
+    "##Y#R###N",
+    "####INDIA",
     "#########"
   ],
   "words": [
     {
-      "answer": "VEENA",
-      "topic": "entertainment",
+      "answer": "CES",
+      "topic": "current_affairs",
       "source": {
-        "title": "Influences and imagination define Jayanthi Kumaresh’s veena artistry",
-        "url": "https://www.thehindu.com/entertainment/music/jayanthi-kumaresh-veena-concert-review-music-academy-rtp-nattakurinji/article71871992.ece",
+        "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+        "url": "https://www.thehindu.com/sci-tech/technology/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/article71871183.ece",
         "published_date": "2026-12-30"
       },
       "id": "1A",
       "direction": "across",
-      "row": 1,
-      "col": 3,
-      "clue": "Instrument played by Jayanthi Kumaresh at The Music Academy."
+      "row": 2,
+      "col": 1,
+      "clue": "Annual consumer electronics event tied to Nvidia’s leadership troubles."
     },
     {
-      "answer": "ADELAIDE",
+      "answer": "SYDNEY",
       "topic": "sports",
       "source": {
         "title": "AUS vs NZ third Test: New Zealand denied historic series win against Australia due to rain",
@@ -37,65 +37,9 @@
       },
       "id": "2D",
       "direction": "down",
-      "row": 1,
-      "col": 7,
-      "clue": "City where New Zealand won by 77 runs to lead the series."
-    },
-    {
-      "answer": "SENSEX",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Stock markets rebound sharply in early trade amid easing crude oil prices, foreign fund inflows",
-        "url": "https://www.thehindu.com/business/Industry/stock-markets-rebound-sharply-in-early-trade-amid-easing-crude-oil-prices-foreign-fund-inflows/article71871329.ece",
-        "published_date": "2026-12-30"
-      },
-      "id": "3D",
-      "direction": "down",
       "row": 2,
-      "col": 2,
-      "clue": "BSE benchmark that surged 565 points in early trade."
-    },
-    {
-      "answer": "CANADA",
-      "topic": "current_affairs",
-      "source": {
-        "title": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
-        "url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
-        "published_date": "2026-12-30"
-      },
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 5,
-      "clue": "Country whose $250 billion FDI deal lets India suspend tariff concessions"
-    },
-    {
-      "answer": "BUMRAH",
-      "topic": "sports",
-      "source": {
-        "title": "Jasprit Bumrah expected to play at least first three Tests of BGT",
-        "url": "https://www.thehindu.com/sport/cricket/jasprit-bumrah-expected-to-play-at-least-first-three-tests-of-bgt/article71872657.ece",
-        "published_date": "2026-12-30"
-      },
-      "id": "5D",
-      "direction": "down",
-      "row": 3,
-      "col": 9,
-      "clue": "Indian pacer expected to play first three Tests of Border-Gavaskar Trophy"
-    },
-    {
-      "answer": "INDIA",
-      "topic": "current_affairs",
-      "source": {
-        "title": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
-        "url": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
-        "published_date": "2026-12-30"
-      },
-      "id": "6A",
-      "direction": "across",
-      "row": 4,
-      "col": 1,
-      "clue": "Country that faces no penalty if it skips $500 billion in U.S. goods purchases."
+      "col": 3,
+      "clue": "Venue where New Zealand seeks its first series win in Australia since 1985"
     },
     {
       "answer": "FERRARI",
@@ -105,25 +49,81 @@
         "url": "https://www.thehindu.com/entertainment/art/inside-the-hill-hyderabads-new-multi-level-luxury-and-art-destination/article71851765.ece",
         "published_date": "2026-12-30"
       },
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "clue": "Italian luxury car brand displayed at Hyderabad’s The Hill art destination."
+    },
+    {
+      "answer": "KAPP",
+      "topic": "sports",
+      "source": {
+        "title": "IND-W vs SA-W T20I: Kapp, Tryon star as South Africa level series with 29-run win",
+        "url": "https://www.thehindu.com/sport/cricket/ind-w-vs-sa-w-t20i-kapp-tryon-star-as-south-africa-level-series-with-29-run-win/article71870261.ece",
+        "published_date": "2026-12-30"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "clue": "Scored 71 and took two wickets as South Africa levelled the series"
+    },
+    {
+      "answer": "VEENA",
+      "topic": "entertainment",
+      "source": {
+        "title": "Influences and imagination define Jayanthi Kumaresh’s veena artistry",
+        "url": "https://www.thehindu.com/entertainment/music/jayanthi-kumaresh-veena-concert-review-music-academy-rtp-nattakurinji/article71871992.ece",
+        "published_date": "2026-12-30"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "clue": "South Indian string instrument played by Jayanthi Kumaresh at The Music Academy."
+    },
+    {
+      "answer": "RUPEE",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rupee falls 5 paise to close at 93.68 against U.S. dollar",
+        "url": "https://www.thehindu.com/business/Industry/rupee-falls-5-paise-to-close-at-9368-against-us-dollar/article71872495.ece",
+        "published_date": "2026-12-30"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "clue": "Indian currency that fell to 93.68 against the U.S. dollar on December 30."
+    },
+    {
+      "answer": "META",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Leaders of top AI companies set to testify before U.S. Congress in February as security fears grow",
+        "url": "https://www.thehindu.com/sci-tech/technology/leaders-of-top-ai-companies-set-to-testify-before-us-congress-in-february-as-security-fears-grow/article71870155.ece",
+        "published_date": "2026-12-30"
+      },
       "id": "7A",
       "direction": "across",
       "row": 6,
-      "col": 1,
-      "clue": "Luxury car displayed at The Hill in Hyderabad."
+      "col": 2,
+      "clue": "Social media giant whose CEO faces AI security questions in February."
     },
     {
-      "answer": "PAREKH",
-      "topic": "entertainment",
+      "answer": "INDIA",
+      "topic": "sports",
       "source": {
-        "title": "In Madhvi Parekh’s work all creatures find a place on one canvas",
-        "url": "https://www.thehindu.com/entertainment/art/in-madhvi-parekhs-work-all-creatures-find-a-place-on-one-canvas/article71865590.ece",
+        "title": "IND-W vs SA-W T20I: Kapp, Tryon star as South Africa level series with 29-run win",
+        "url": "https://www.thehindu.com/sport/cricket/ind-w-vs-sa-w-t20i-kapp-tryon-star-as-south-africa-level-series-with-29-run-win/article71870261.ece",
         "published_date": "2026-12-30"
       },
       "id": "8A",
       "direction": "across",
       "row": 8,
-      "col": 4,
-      "clue": "Self-taught artist featured in When God First Made Animals."
+      "col": 5,
+      "clue": "Country that lost to South Africa in the second Women's T20I."
     }
   ]
 }

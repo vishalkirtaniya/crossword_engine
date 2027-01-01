@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "v0-day1",
+  "news_date": "2026-12-08",
+  "grid": [
+    "#######H#",
+    "##C#TOKYO",
+    "##H####D#",
+    "PRESTIGE#",
+    "A#N##N#R#",
+    "N#NVIDIA#",
+    "T#A##I#B#",
+    "#NIRVANA#",
+    "#######D#"
+  ],
+  "words": [
+    {
+      "answer": "HYDERABAD",
+      "topic": "entertainment",
+      "source": {
+        "title": "A new Hyderabad musical draws on mythology to question social norms",
+        "url": "https://www.thehindu.com/entertainment/theatre/a-new-hyderabad-musical-draws-on-mythology-to-question-social-norms/article71772214.ece",
+        "published_date": "2026-12-08"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "clue": "Indian city where the new musical is based."
+    },
+    {
+      "answer": "CHENNAI",
+      "topic": "sports",
+      "source": {
+        "title": "India likely to host women’s World chess championship: CEO of FIDE Enterprises Emil Sutovsky",
+        "url": "https://www.thehindu.com/sport/india-likely-to-host-womens-world-chess-championship-ceo-of-fide-enterprises-emil-sutovsky/article71788798.ece",
+        "published_date": "2026-12-08"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "clue": "Indian city named as a past World chess championship host"
+    },
+    {
+      "answer": "TOKYO",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Hirayasumi’ trailer: Netflix unveils first look at anime adaptation of Keigo Shinzo’s award-winning manga",
+        "url": "https://www.thehindu.com/entertainment/movies/hirayasumi-trailer-netflix-unveils-first-look-at-anime-adaptation-of-keigo-shinzos-award-winning-manga/article71790668.ece",
+        "published_date": "2026-12-08"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "clue": "Japanese capital where the anime cousins share a home."
+    },
+    {
+      "answer": "PRESTIGE",
+      "topic": "current_affairs",
+      "source": {
+        "title": "TTK Prestige bets ₹500 crore on expansion",
+        "url": "https://www.thehindu.com/business/Industry/ttk-prestige-bets-500-crore-on-expansion-targets-179-operating-margin/article71791955.ece",
+        "published_date": "2026-12-08"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "clue": "TTK company betting ₹500 crore on capacity growth."
+    },
+    {
+      "answer": "PANT",
+      "topic": "sports",
+      "source": {
+        "title": "Vijay Hazare Trophy: Aaryavir earns maiden senior Delhi call-up",
+        "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-aaryavir-earns-maiden-senior-delhi-call-up/article71791324.ece",
+        "published_date": "2026-12-08"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "clue": "India wicketkeeper who captains Delhi in the Vijay Hazare Trophy."
+    },
+    {
+      "answer": "INDIA",
+      "topic": "sports",
+      "source": {
+        "title": "Shame current players don’t play in front of big crowds: Waugh",
+        "url": "https://www.thehindu.com/sport/cricket/shame-current-players-dont-play-in-front-of-big-crowds-waugh/article71792379.ece",
+        "published_date": "2026-12-08"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "clue": "Country whose iconic venues once packed crowds for Test cricket."
+    },
+    {
+      "answer": "NVIDIA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
+        "url": "https://www.thehindu.com/sci-tech/technology/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows/article71789897.ece",
+        "published_date": "2026-12-08"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "clue": "Company whose CEO Jensen Huang faces Congress over China dealings."
+    },
+    {
+      "answer": "NIRVANA",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The Guy She Was Interested In Wasn’t a Guy at All’ trailer: Anime adaptation of Sumiko Arai’s “green yuri” manga sets January 2027 premiere",
+        "url": "https://www.thehindu.com/entertainment/movies/the-guy-she-was-interested-in-wasnt-a-guy-at-all-trailer-anime-adaptation-of-sumiko-arais-green-yuri-manga-sets-january-2027-premiere/article71790635.ece",
+        "published_date": "2026-12-08"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "clue": "Band named in the first paragraph of the anime trailer article."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "PANT"
+        },
+        {
+          "word": "2D",
+          "guess": "CHENNAI"
+        },
+        {
+          "word": "3A",
+          "guess": "TOKYO"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "TOKYO"
+        },
+        {
+          "word": "2D",
+          "guess": "CHENNAI"
+        },
+        {
+          "word": "1D",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "KAPT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "TTKPREST"
+        },
+        {
+          "word": "6A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "2D",
+          "guess": "CHENNAI"
+        },
+        {
+          "word": "3A",
+          "guess": "TOKYO"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "4D",
+          "guess": "KAPT"
+        },
+        {
+          "word": "1D",
+          "guess": "HYDERABAD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

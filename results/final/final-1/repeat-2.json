@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "3D",
+        "guess": ""
+      },
+      {
+        "word": "4A",
+        "guess": "INDIA"
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      },
+      {
+        "word": "5D",
+        "guess": "NVIDIA"
+      },
+      {
+        "word": "7A",
+        "guess": ""
+      },
+      {
+        "word": "6A",
+        "guess": ""
+      },
+      {
+        "word": "8A",
+        "guess": "GOA"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 3
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "1D",
+        "guess": "HYDERABAD"
+      },
+      {
+        "word": "7A",
+        "guess": ""
+      },
+      {
+        "word": "8A",
+        "guess": "GOA"
+      },
+      {
+        "word": "6A",
+        "guess": ""
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      },
+      {
+        "word": "5D",
+        "guess": "NVIDIA"
+      },
+      {
+        "word": "4A",
+        "guess": "INDIA"
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 4
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "6A",
+        "guess": "TTKPRSTG"
+      },
+      {
+        "word": "2D",
+        "guess": "SPICEJET"
+      },
+      {
+        "word": "5D",
+        "guess": "NVIDIA"
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      },
+      {
+        "word": "4A",
+        "guess": ""
+      },
+      {
+        "word": "1D",
+        "guess": "HYDERABAD"
+      },
+      {
+        "word": "8A",
+        "guess": "APA"
+      },
+      {
+        "word": "7A",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 3
+  }
+]

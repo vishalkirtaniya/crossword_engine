@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "3D",
+      "guess": "SIVA"
+    },
+    {
+      "word": "2D",
+      "guess": "ARABHI"
+    },
+    {
+      "word": "3A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": "GEMINI"
+    },
+    {
+      "word": "4D",
+      "guess": "ARSENAL"
+    },
+    {
+      "word": "5A",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}
