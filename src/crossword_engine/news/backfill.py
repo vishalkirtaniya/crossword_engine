@@ -1,4 +1,4 @@
-"""Fetch news for a past day.   Usage: uv run python -m crossword.news.backfill 2026-12-28 [more dates]
+"""Fetch news for a past day.   Usage: uv run python -m crossword_engine.news.backfill 2026-12-28 [more dates]
 
 WHY this exists: feeds only hold recent stories, and we need 8 different days.
 WHY it is only the backup: GDELT often rate-limits and only returns what it has
@@ -6,7 +6,6 @@ indexed, so a day saved by ingest.py is better.
 """
 
 import json
-import logging
 import sys
 import time
 import urllib.error
@@ -14,9 +13,9 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlencode, urlsplit
 
-from crossword import config
-from crossword.logs import log_call, setup
-from crossword.news.ingest import (
+from crossword_engine.news import feeds as config
+from crossword_engine.logging_utils import log_call, setup_logging
+from crossword_engine.news.ingest import (
     Fetcher,
     Store,
     clean_url,
@@ -29,7 +28,7 @@ API = "https://api.gdeltproject.org/api/v2/doc/doc"
 PER_SECTION = 15  # WHY a cap: more than the pool needs, without hundreds of downloads.
 
 
-@log_call()
+@log_call
 def search(start, end):
     """Ask GDELT which pages of our publisher it saw between two times."""
     query = urlencode(
@@ -68,7 +67,7 @@ def section_of(url):
     return None
 
 
-@log_call()
+@log_call
 def backfill(date, store, get, searcher=search, extractor=extract):
     start = (
         datetime.fromisoformat(date).replace(tzinfo=config.IST).astimezone(timezone.utc)
@@ -111,7 +110,7 @@ if __name__ == "__main__":
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     require_trafilatura()
-    setup()
+    setup_logging()
     fetcher, store = Fetcher(), Store()
     for day in sys.argv[1:]:
         print(day, "added", backfill(day, store, fetcher.get))

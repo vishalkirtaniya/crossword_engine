@@ -1,6 +1,6 @@
 """Play one puzzle as each persona.
 
-Try it: uv run --env-file .env python -m crossword.player.solver sample_puzzle.json --date 2026-12-30
+Try it: uv run --env-file .env python -m crossword_engine.player.solver sample_puzzle.json --date 2026-12-30
 Add --dry-run to see prompt sizes without calling the LLM.
 
 WHY code runs the game and the LLM only guesses: scoring, revealing letters and
@@ -11,12 +11,15 @@ import argparse
 import hashlib
 import json
 import logging
-import re
 
-from crossword import llm
-from crossword.logs import log, log_call, setup
-from crossword.news.ingest import Store, load_pool
-from crossword.player.personas import PERSONAS, SYSTEM_PROMPT
+from crossword_engine.logging_utils import log_call, setup_logging
+from crossword_engine.models import get_chat_model, model_name_for
+from crossword_engine.news.ingest import Store, load_pool
+from crossword_engine.player.personas import PERSONAS, SYSTEM_PROMPT
+from crossword_engine.schemas import Attempt, MoveDraft, Play
+from crossword_engine.structured import invoke_structured
+
+logger = logging.getLogger("crossword_engine.player")
 
 
 def reading_material(pool, topic):
@@ -45,21 +48,9 @@ def clue_line(word, revealed):
     return f"{word['id']} ({len(word['answer'])} letters) [{pattern}] {word['clue']}"
 
 
-@log_call(logging.DEBUG)
-def parse_reply(reply, open_ids):
-    match = re.search(r"\{.*?\}", reply, re.DOTALL)
-    try:
-        data = json.loads(match.group(0))
-        word = str(data["word"]).upper().strip()
-        guess = re.sub(r"[^A-Z]", "", str(data.get("guess") or "").upper())
-    except (AttributeError, ValueError, KeyError, TypeError):
-        return None
-    return (word, guess) if word in open_ids else None
-
-
-@log_call()
-def play(puzzle, pool, persona, ask):
-    """`ask(system, user)` returns the model's reply. Tests pass a fake one."""
+@log_call
+def play(puzzle: dict, pool: list[dict], persona: tuple, model) -> dict:
+    """`model` is any LangChain chat model. Tests pass a fake one."""
     name, topic, limit = persona
     # WHY material first: it never changes during a game, so providers can cache it.
     material = reading_material(pool, topic)
@@ -75,39 +66,37 @@ def play(puzzle, pool, persona, ask):
             + "\n\nYOUR EARLIER ATTEMPTS\n"
             + ("\n".join(history) or "none")
         )
-        for _ in range(3):
-            move = parse_reply(ask(SYSTEM_PROMPT, user), open_words)
-            if move:
-                break
-            log.warning("%s: unusable reply, asking again", name)
-        else:
-            # WHY stop instead of counting a miss: a formatting fault is our bug,
-            # and logging it as a miss would mislead the learning loop.
-            raise RuntimeError(f"{name}: no usable reply after 3 tries")
-
-        word_id, guess = move
-        word = open_words.pop(word_id)  # WHY: one attempt per word.
-        attempts.append({"word": word_id, "guess": guess})
-        if guess == word["answer"]:
+        # WHY no fallback: if no valid reply comes, the run stops. Counting a
+        # formatting fault as a miss would mislead the learning loop.
+        move = invoke_structured(
+            model,
+            SYSTEM_PROMPT,
+            user,
+            MoveDraft,
+            check=lambda m: (
+                []
+                if m.word in open_words
+                else [f"word must be one of: {', '.join(open_words)}"]
+            ),
+        )
+        word = open_words.pop(move.word)  # WHY: one attempt per word.
+        attempts.append(Attempt(word=move.word, guess=move.guess))
+        if move.guess == word["answer"]:
             solved, streak = solved + 1, 0
-            revealed.update(zip(cells(word), guess))
-            history.append(f"{word_id}: {guess} (correct)")
+            revealed.update(zip(cells(word), move.guess))
+            history.append(f"{move.word}: {move.guess} (correct)")
         else:
             streak += 1
-            history.append(f"{word_id}: {guess or 'no answer'} (wrong)")
-        # WHY log each move: this is where you see how a persona actually plays.
-        log.info("%s: %s | miss streak %d/%d", name, history[-1], streak, limit)
+            history.append(f"{move.word}: {move.guess or 'no answer'} (wrong)")
+        logger.info("%s: %s | miss streak %d/%d", name, history[-1], streak, limit)
 
-    return {
-        "persona": name,
-        "attempts": attempts,
-        "gave_up": streak >= limit,
-        "words_solved": solved,
-    }
+    return Play(
+        persona=name, attempts=attempts, gave_up=streak >= limit, words_solved=solved
+    ).model_dump(mode="json")
 
 
-def play_all(puzzle, pool, ask):
-    return [play(puzzle, pool, persona, ask) for persona in PERSONAS]
+def play_all(puzzle, pool, model):
+    return [play(puzzle, pool, persona, model) for persona in PERSONAS]
 
 
 def fingerprint(model):
@@ -116,7 +105,7 @@ def fingerprint(model):
 
 
 def main():
-    setup()
+    setup_logging()
     parser = argparse.ArgumentParser()
     parser.add_argument("puzzle")
     parser.add_argument("--date", help="news day to read (default: the puzzle's)")
@@ -135,10 +124,9 @@ def main():
             )
         return
 
-    model = llm.setting("PLAYER_MODEL")
-    plays = play_all(puzzle, pool, lambda system, user: llm.chat(system, user, model))
+    plays = play_all(puzzle, pool, get_chat_model("player"))
     print(json.dumps(plays, indent=2))
-    print("player fingerprint:", fingerprint(model))
+    print("player fingerprint:", fingerprint(model_name_for("player")))
 
 
 if __name__ == "__main__":

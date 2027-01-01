@@ -1,6 +1,6 @@
 """Fit 8 candidate words into one connected 9x9 crossword.
 
-Demo: uv run python -m crossword.creator.grid
+Demo: uv run python -m crossword_engine.creator.grid
 
 WHY beam search: trying every combination of 8 from about 40 words is too slow,
 and placing one word at a time greedily often hits a dead end. A beam keeps the
@@ -8,8 +8,8 @@ best few hundred partial grids alive. It uses no randomness, so the same words
 always give the same puzzle.
 """
 
-from crossword.creator.checks import answer_ok
-from crossword.logs import log_call, setup
+from crossword_engine.creator.checks import answer_ok
+from crossword_engine.logging_utils import log_call, setup_logging
 
 SIZE, WORDS = 9, 8
 BEAM_WIDTH = 200
@@ -94,7 +94,7 @@ def total_score(words):
 
 
 # WHY only build: can_place runs hundreds of thousands of times and would flood the log.
-@log_call()
+@log_call
 def build(
     candidates, score=total_score, topic_limits=TOPIC_LIMITS, beam_width=BEAM_WIDTH
 ):
@@ -171,7 +171,7 @@ def to_puzzle(placed):
 
 
 if __name__ == "__main__":
-    setup()
+    setup_logging()
     demo = {
         "sports": "WICKET MEDAL CRICKET STADIUM CAPTAIN TENNIS",
         "entertainment": "TRAILER ALBUM ACTOR SINGER CINEMA CONCERT",

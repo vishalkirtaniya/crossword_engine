@@ -3,9 +3,10 @@
 import re
 import unittest
 
-from crossword.creator import checks, grid
-from crossword.player import solver
-from crossword.player.personas import PERSONAS
+from crossword_engine.creator import checks, grid
+from crossword_engine.player import solver
+from crossword_engine.player.personas import PERSONAS
+from crossword_engine.structured import StructuredOutputError
 from tests.test_grid import candidates
 
 POOL = [
@@ -25,14 +26,18 @@ class PlayerTests(unittest.TestCase):
         cls.answers = {w["id"]: w["answer"] for w in cls.puzzle["words"]}
 
     def fake(self, correct, seen=None):
-        def ask(system, user):
-            if seen is not None:
-                seen.append(user)
-            word = re.search(r"^(\d+[AD]) \(", user, re.MULTILINE).group(1)
-            answer = self.answers[word].lower() if correct else ""
-            return f'Sure: {{"word": "{word}", "guess": "{answer}"}}'
+        test = self
 
-        return ask
+        class FakeChat:  # same method name as a LangChain chat model
+            def invoke(self, messages):
+                user = messages[1].content
+                if seen is not None:
+                    seen.append(user)
+                word = re.search(r"^(\d+[AD]) \(", user, re.MULTILINE).group(1)
+                answer = test.answers[word].lower() if correct else ""
+                return f'Sure: {{"word": "{word}", "guess": "{answer}"}}'
+
+        return FakeChat()
 
     def test_perfect_player_solves_all_and_reveals_letters(self):
         seen = []
@@ -58,8 +63,12 @@ class PlayerTests(unittest.TestCase):
             self.assertFalse([a for a in self.answers.values() if a in prompt])
 
     def test_unreadable_replies_stop_the_run(self):
-        with self.assertRaises(RuntimeError):
-            solver.play(self.puzzle, POOL, PERSONAS[0], lambda s, u: "no idea")
+        class Silent:
+            def invoke(self, messages):
+                return ""
+
+        with self.assertRaises(StructuredOutputError):
+            solver.play(self.puzzle, POOL, PERSONAS[0], Silent())
 
 
 if __name__ == "__main__":

@@ -8,8 +8,8 @@ import tempfile
 import unittest
 from unittest import mock
 
-from crossword import config
-from crossword.news import backfill, ingest
+from crossword_engine.news import feeds as config
+from crossword_engine.news import backfill, ingest
 
 
 def rss(items):

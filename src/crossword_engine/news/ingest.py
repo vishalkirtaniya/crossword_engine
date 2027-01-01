@@ -1,4 +1,4 @@
-"""Save today's news to disk.   Usage: uv run python -m crossword.news.ingest
+"""Save today's news to disk.   Usage: uv run python -m crossword_engine.news.ingest
 
 WHY ingest is separate from the agents: RSS feeds drop old stories. Saving a
 snapshot means every later run reads the same news, even weeks afterwards.
@@ -8,7 +8,6 @@ Run it several times a day; each run only adds what is new.
 import hashlib
 import importlib.util
 import json
-import logging
 import sys
 import time
 import urllib.error
@@ -20,12 +19,12 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
-from crossword import config
-from crossword.logs import log_call, setup
+from crossword_engine.news import feeds as config
+from crossword_engine.logging_utils import log_call, setup_logging
 
 # WHY 3: enough for late updates and weekend lag, too few to let old features in.
 MAX_DAYS_BACK = 3
-DATA_DIR = Path(__file__).resolve().parents[2] / "data"
+DATA_DIR = Path(__file__).resolve().parents[3] / "data"
 
 
 class Fetcher:
@@ -63,14 +62,12 @@ class Fetcher:
             self._robots[root] = rules
         return self._robots[root].can_fetch(config.USER_AGENT, url)
 
-    @log_call(logging.DEBUG)
     def get(self, url):
         if not self._allowed(url):
             raise PermissionError(f"robots.txt disallows {url}")
         return self._download(url)
 
 
-@log_call(logging.DEBUG)
 def extract(html):
     """Return the readable article from a web page.
 
@@ -143,7 +140,6 @@ class Store:
             for a in self.load(date)
         )
 
-    @log_call(logging.DEBUG)
     def add(self, date, topic, section, title, url, text):
         if len(text) < config.MIN_TEXT_CHARS or self.has(date, url, title):
             return False
@@ -191,7 +187,7 @@ def require_trafilatura():
         sys.exit("trafilatura is missing. Start the command with: uv run python -m ...")
 
 
-@log_call()
+@log_call
 def ingest(store, get, extractor=extract):
     """Read every feed and save new articles. Returns (added, feeds_read).
 
@@ -241,7 +237,7 @@ def ingest(store, get, extractor=extract):
     return added, feeds_read
 
 
-@log_call()
+@log_call
 def load_pool(store, date, per_topic=config.POOL_PER_TOPIC):
     """The day's articles that both agents will see.
 
@@ -271,7 +267,7 @@ def load_pool(store, date, per_topic=config.POOL_PER_TOPIC):
 
 
 def main():
-    setup()
+    setup_logging()
     require_trafilatura()
     store = Store()
     added, feeds_read = ingest(store, Fetcher().get)

@@ -2,7 +2,7 @@
 
 import unittest
 
-from crossword.creator import checks, grid
+from crossword_engine.creator import checks, grid
 
 WORDS = {
     "sports": "WICKET MEDAL CRICKET STADIUM CAPTAIN TENNIS",
