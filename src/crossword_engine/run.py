@@ -13,10 +13,15 @@ from crossword_engine.news.ingest import Store
 def main():
     setup_logging()
     done = harness.run(
-        ROOT, Store(), get_chat_model("creator", temperature=0.4), get_chat_model("player")
+        ROOT,
+        Store(),
+        get_chat_model("creator", temperature=0.4),
+        get_chat_model("player"),
     )
     if done < harness.ROUNDS:
-        print(f"{done} of {harness.ROUNDS} rounds done. Ingest more days, then run this again.")
+        print(
+            f"{done} of {harness.ROUNDS} rounds done. Ingest more days, then run this again."
+        )
     else:
         print("All rounds done. See results/improvement_log.md")
 

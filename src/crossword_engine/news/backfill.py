@@ -1,20 +1,17 @@
-"""Fetch news for a past day.   Usage: uv run python -m crossword_engine.news.backfill 2026-12-28 [more dates]
+"""Fetch news for past days.   Usage: uv run python -m crossword_engine.news.backfill 2026-12-23 [more dates]
 
-WHY this exists: feeds only hold recent stories, and we need 8 different days.
-WHY it is only the backup: GDELT often rate-limits and only returns what it has
-indexed, so a day saved by ingest.py is better.
+WHY the publisher's sitemap: feeds only hold recent stories, and we need 8
+different days. The Hindu publishes one list of article links for each day, so
+no third-party search service (or its rate limit) is involved.
 """
 
-import json
+import hashlib
+import re
 import sys
-import time
-import urllib.error
-import urllib.request
-from datetime import datetime, timedelta, timezone
-from urllib.parse import urlencode, urlsplit
+from urllib.parse import urlsplit
 
-from crossword_engine.news import feeds as config
 from crossword_engine.logging_utils import log_call, setup_logging
+from crossword_engine.news import feeds as config
 from crossword_engine.news.ingest import (
     Fetcher,
     Store,
@@ -24,37 +21,28 @@ from crossword_engine.news.ingest import (
     require_trafilatura,
 )
 
-API = "https://api.gdeltproject.org/api/v2/doc/doc"
+INDEX = "https://www.thehindu.com/sitemap/archive.xml"
 PER_SECTION = 15  # WHY a cap: more than the pool needs, without hundreds of downloads.
 
 
-@log_call
-def search(start, end):
-    """Ask GDELT which pages of our publisher it saw between two times."""
-    query = urlencode(
-        {
-            "query": f"domain:{config.SITE}",
-            "mode": "artlist",
-            "format": "json",
-            "maxrecords": 75,
-            "startdatetime": start.strftime("%Y%m%d%H%M%S"),
-            "enddatetime": end.strftime("%Y%m%d%H%M%S"),
-        }
+def locations(xml: bytes) -> list[str]:
+    text = xml.decode("utf-8", "replace")
+    found = re.findall(
+        r"<loc>\s*(?:<!\[CDATA\[)?\s*(.*?)\s*(?:\]\]>)?\s*</loc>", text, re.DOTALL
     )
-    for wait in (6, 12, 24):
-        # WHY wait before each call: GDELT allows roughly one request every 5 seconds.
-        time.sleep(wait)
-        try:
-            request = urllib.request.Request(
-                f"{API}?{query}", headers={"User-Agent": config.USER_AGENT}
-            )
-            with urllib.request.urlopen(request, timeout=30) as response:
-                return [
-                    a["url"] for a in json.loads(response.read()).get("articles", [])
-                ]
-        except (urllib.error.URLError, ValueError, TimeoutError) as error:
-            print(f"search retry: {error}", file=sys.stderr)
-    return []
+    return [url.replace("&amp;", "&") for url in found]
+
+
+def day_urls(date: str, index: list[str], get) -> list[str]:
+    """Every article link listed for one day."""
+    # WHY match by name: files look like .../all/20261231_1.xml, and a busy day may have more.
+    marker = f"/{date.replace('-', '')}_"
+    urls = [url for part in index if marker in part for url in locations(get(part))]
+    # WHY sort by hash: a repeatable, mixed sample instead of one time of day.
+    return sorted(
+        dict.fromkeys(clean_url(u) for u in urls),
+        key=lambda u: hashlib.sha1(u.encode()).hexdigest(),
+    )
 
 
 def section_of(url):
@@ -68,22 +56,15 @@ def section_of(url):
 
 
 @log_call
-def backfill(date, store, get, searcher=search, extractor=extract):
-    start = (
-        datetime.fromisoformat(date).replace(tzinfo=config.IST).astimezone(timezone.utc)
-    )
-    urls = []
-    # WHY 6-hour windows: one request returns at most 75 links.
-    # WHY five of them: GDELT can notice a story hours after it was published.
-    for i in range(5):
-        urls += searcher(
-            start + timedelta(hours=6 * i), start + timedelta(hours=6 * (i + 1))
-        )
+def backfill(date, store, get, index, extractor=extract):
+    # WHY count what is already saved: a rerun then stops at the cap instead of adding more.
+    counts = {}
+    for article in store.load(date):
+        label = (article["topic"], article["section"])
+        counts[label] = counts.get(label, 0) + 1
 
-    counts, added = {}, 0
-    for url in dict.fromkeys(
-        clean_url(u) for u in urls
-    ):  # removes repeats, keeps order
+    added = 0
+    for url in day_urls(date, index, get):
         label = section_of(url)
         if not label or counts.get(label, 0) >= PER_SECTION or store.has(date, url):
             continue
@@ -92,8 +73,7 @@ def backfill(date, store, get, searcher=search, extractor=extract):
         except Exception as error:
             print(f"skipped {url}: {error}", file=sys.stderr)
             continue
-        # WHY trust the page's date, not GDELT's: GDELT records when it saw the page,
-        # and the assignment requires the story to be from news_date.
+        # WHY check the page's date: the assignment requires the story to be from news_date.
         if (
             page["date"] != date
             or not page["title"]
@@ -103,14 +83,29 @@ def backfill(date, store, get, searcher=search, extractor=extract):
         if store.add(date, label[0], label[1], page["title"], url, page["text"]):
             counts[label] = counts.get(label, 0) + 1
             added += 1
+            if added % 10 == 0:
+                print(f"  {date}: {added} added so far", flush=True)
     return added
 
 
-if __name__ == "__main__":
+def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     require_trafilatura()
     setup_logging()
     fetcher, store = Fetcher(), Store()
+    index = locations(fetcher.get(INDEX))
     for day in sys.argv[1:]:
-        print(day, "added", backfill(day, store, fetcher.get))
+        added = backfill(day, store, fetcher.get, index)
+        topics = [a["topic"] for a in store.load(day)]
+        print(
+            day,
+            "added",
+            added,
+            {t: topics.count(t) for t in sorted(set(topics))},
+            flush=True,
+        )
+
+
+if __name__ == "__main__":
+    main()

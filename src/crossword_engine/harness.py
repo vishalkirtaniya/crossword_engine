@@ -35,7 +35,9 @@ def write_json(path: Path, data) -> None:
 
 def player_fingerprint() -> str:
     """Hash of the player's code, model and endpoint."""
-    parts = [inspect.getsource(m) for m in (solver, personas, structured, models, config)]
+    parts = [
+        inspect.getsource(m) for m in (solver, personas, structured, models, config)
+    ]
     parts += [inspect.getsource(MoveDraft), models.model_name_for("player")]
     parts.append(config.settings.LLM_BASE_URL)
     return hashlib.sha256("\n".join(parts).encode()).hexdigest()[:12]
@@ -48,7 +50,9 @@ def usable_days(store) -> list[str]:
     for path in sorted(store.news.glob("*.json")):
         day = path.stem
         topics = [a["topic"] for a in store.load(day)]
-        enough = all(topics.count(t) >= MIN_PER_TOPIC for t in personas.INTERESTS.values())
+        enough = all(
+            topics.count(t) >= MIN_PER_TOPIC for t in personas.INTERESTS.values()
+        )
         if day < today and day not in PRACTICE_DAYS and enough:
             days.append(day)
     return days
@@ -57,9 +61,15 @@ def usable_days(store) -> list[str]:
 def plan_rounds(root: Path, store) -> list[str]:
     """Fix which day each round uses. A day, once planned, never moves."""
     path = root / "results" / "plan.json"
-    plan = read_json(path) if path.exists() else {"days": [], "player": player_fingerprint()}
+    plan = (
+        read_json(path)
+        if path.exists()
+        else {"days": [], "player": player_fingerprint()}
+    )
     if plan["player"] != player_fingerprint():
-        raise RuntimeError("the player changed since round 1; restore it or restart all rounds")
+        raise RuntimeError(
+            "the player changed since round 1; restore it or restart all rounds"
+        )
     # WHY any unused day: a backfilled older day is as good for learning as a newer one.
     unused = [d for d in usable_days(store) if d not in plan["days"]]
     plan["days"] += unused[: ROUNDS - len(plan["days"])]
@@ -123,7 +133,9 @@ def write_log(root: Path) -> None:
             if old[key] != new[key]:
                 lines.append(f"- Changed {key}: {old[key]} -> {new[key]}")
         lines += [f"- Reason: {new['reason']}", ""]
-    (root / "results" / "improvement_log.md").write_text("\n".join(lines), encoding="utf-8")
+    (root / "results" / "improvement_log.md").write_text(
+        "\n".join(lines), encoding="utf-8"
+    )
 
 
 def run(root: Path, store, creator, player) -> int:

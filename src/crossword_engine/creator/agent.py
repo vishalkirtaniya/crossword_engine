@@ -30,7 +30,9 @@ def assign_clues(words: list[dict], hard_share: float) -> None:
     """Give exactly the strategy's share of the chosen words their hard clue."""
     # WHY after the grid: choosing per candidate gave 7 hard clues of 8 at a share of 0.5.
     # WHY order by hash, not random: the same words always get the same levels.
-    order = sorted(words, key=lambda w: hashlib.sha256(w["answer"].encode()).hexdigest())
+    order = sorted(
+        words, key=lambda w: hashlib.sha256(w["answer"].encode()).hexdigest()
+    )
     hard = round(hard_share * len(order))
     for position, word in enumerate(order):
         level = "hard" if position < hard else "easy"

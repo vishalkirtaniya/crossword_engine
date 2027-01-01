@@ -29,11 +29,18 @@ def report(strategy: Strategy, puzzle: dict, features: dict, counts: dict) -> st
             if a["word"] == w["id"]
         }
         words.append(
-            {"clue": w["clue"], "answer": w["answer"], **features[w["id"]], "guesses": guesses}
+            {
+                "clue": w["clue"],
+                "answer": w["answer"],
+                **features[w["id"]],
+                "guesses": guesses,
+            }
         )
     return json.dumps(
         {
-            "current_settings": strategy.model_dump(include=set(StrategyUpdate.model_fields)),
+            "current_settings": strategy.model_dump(
+                include=set(StrategyUpdate.model_fields)
+            ),
             "solved": {p["persona"]: p["words_solved"] for p in puzzle["plays"]},
             "gave_up": {p["persona"]: p["gave_up"] for p in puzzle["plays"]},
             "all_rounds_solved_and_tried": counts,

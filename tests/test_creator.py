@@ -66,7 +66,9 @@ class CreatorTests(unittest.TestCase):
 
     def test_hard_share_is_exact(self):
         for share, expected in ((0.0, 0), (0.5, 4), (1.0, 8)):
-            words = [{"answer": a, "easy_clue": "e", "hard_clue": "h"} for a in "ABCDEFGH"]
+            words = [
+                {"answer": a, "easy_clue": "e", "hard_clue": "h"} for a in "ABCDEFGH"
+            ]
             agent.assign_clues(words, share)
             self.assertEqual(sum(w["clue_level"] == "hard" for w in words), expected)
 

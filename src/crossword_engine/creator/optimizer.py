@@ -4,7 +4,9 @@ from crossword_engine.learning.analyze import cell
 from crossword_engine.player.personas import INTERESTS
 
 TARGET = 5.5
-PRIOR_WEIGHT = 4  # WHY: the first guess counts like 4 attempts, so one result cannot swing it
+PRIOR_WEIGHT = (
+    4  # WHY: the first guess counts like 4 attempts, so one result cannot swing it
+)
 
 
 def solve_rate(counts: dict, own: bool, level: str, in_headline: bool) -> float:
@@ -23,9 +25,13 @@ def make_score(strategy):
         for topic in INTERESTS.values():
             rates = [
                 strategy.hard_clue_share
-                * solve_rate(strategy.solve_counts, w["topic"] == topic, "hard", w["in_headline"])
+                * solve_rate(
+                    strategy.solve_counts, w["topic"] == topic, "hard", w["in_headline"]
+                )
                 + (1 - strategy.hard_clue_share)
-                * solve_rate(strategy.solve_counts, w["topic"] == topic, "easy", w["in_headline"])
+                * solve_rate(
+                    strategy.solve_counts, w["topic"] == topic, "easy", w["in_headline"]
+                )
                 for w in words
             ]
             # WHY scale to 8: partly built grids can then be compared the same way.

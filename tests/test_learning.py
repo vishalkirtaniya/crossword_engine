@@ -17,7 +17,12 @@ class Creator(FakeCreator):
     def invoke(self, messages):
         if messages[0].content.startswith("You improve"):
             return json.dumps(
-                {"hard_clue_share": 0, "max_headline_answers": 8, "clue_rules": [], "reason": "r"}
+                {
+                    "hard_clue_share": 0,
+                    "max_headline_answers": 8,
+                    "clue_rules": [],
+                    "reason": "r",
+                }
             )
         return super().invoke(messages)
 
@@ -42,17 +47,27 @@ class HarnessTests(unittest.TestCase):
             for day in range(1, 7):
                 date = f"2026-11-0{day}"
                 articles = [
-                    {**a, "published_date": date, "section": "s", "id": f"{n}{a['topic']}",
-                     "text": a["text"] if n == 0 else "filler", "title": f"{a['title']} {n}"}
+                    {
+                        **a,
+                        "published_date": date,
+                        "section": "s",
+                        "id": f"{n}{a['topic']}",
+                        "text": a["text"] if n == 0 else "filler",
+                        "title": f"{a['title']} {n}",
+                    }
                     for a in POOL
                     for n in range(6)
                 ]
-                (store.news / f"{date}.json").write_text(json.dumps({"articles": articles}))
+                (store.news / f"{date}.json").write_text(
+                    json.dumps({"articles": articles})
+                )
 
             self.assertEqual(harness.run(root, store, Creator(), Blank()), 5)
             last = harness.read_json(root / "strategy" / "strategy_v5.json")
             # each round: 3 + 4 + 6 blank attempts
-            self.assertEqual(sum(tried for _, tried in last["solve_counts"].values()), 65)
+            self.assertEqual(
+                sum(tried for _, tried in last["solve_counts"].values()), 65
+            )
             self.assertEqual(last["hard_clue_share"], 0)
             plan = root / "results" / "plan.json"
             saved = harness.read_json(plan)

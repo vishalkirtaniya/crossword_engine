@@ -107,19 +107,25 @@ class IngestTests(unittest.TestCase):
             ingest.load_pool(self.store, "2026-12-30")
 
     def test_backfill_keeps_only_the_requested_day(self):
-        urls = [
-            "https://www.thehindu.com/sport/new",
-            "https://www.thehindu.com/sport/old",
-            "https://www.thehindu.com/opinion/x",
+        base = "https://www.thehindu.com"
+        index = [
+            f"{base}/sitemap/archive/all/20261230_1.xml",
+            f"{base}/sitemap/x/20261229_1.xml",
         ]
-        added = backfill.backfill(
-            "2026-12-30",
-            self.store,
-            lambda url: url,
-            lambda start, end: urls,
-            lambda url: page(url, date="2026-12-29" if "old" in url else "2026-12-30"),
-        )
+        links = [f"{base}/sport/new", f"{base}/sport/old", f"{base}/opinion/x"]
+        xml = "".join(f"<url><loc>{u}</loc></url>" for u in links).encode()
+        fetched = []
+
+        def get(url):
+            fetched.append(url)
+            return xml if url.endswith(".xml") else url
+
+        def extractor(url):
+            return page(url, date="2026-12-29" if "old" in url else "2026-12-30")
+
+        added = backfill.backfill("2026-12-30", self.store, get, index, extractor)
         self.assertEqual(added, 1)
+        self.assertNotIn(index[1], fetched)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": "KOCHI"
+    },
+    {
+      "word": "8A",
+      "guess": "GAJUWAKA"
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": "HARYANA"
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}
