@@ -1,0 +1,165 @@
+{
+  "puzzle": {
+    "puzzle_id": "live-test-1",
+    "news_date": "2026-12-31",
+    "grid": [
+      "#H#######",
+      "#Y##NIFTY",
+      "#DUA###E#",
+      "#E#####S#",
+      "#R#E###L#",
+      "MANDHANA#",
+      "#B#E#C###",
+      "KARNATAKA",
+      "#D#######"
+    ],
+    "words": [
+      {
+        "answer": "HYDERABAD",
+        "topic": "entertainment",
+        "source": {
+          "title": "Sahil Vasudeva brings an unconventional piano performance to Hyderabad",
+          "url": "https://www.thehindu.com/entertainment/music/sahil-vasudeva-brings-an-unconventional-piano-performance-to-hyderabad/article71867649.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "clue": "City where Sahil Vasudeva performs his Piano Reimagined concert."
+      },
+      {
+        "answer": "NIFTY",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Stock markets rebound in early trade on buying in banks",
+          "url": "https://www.thehindu.com/business/markets/stock-markets-rebound-in-early-trade-on-buying-in-banks/article71875350.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "2A",
+        "direction": "across",
+        "row": 2,
+        "col": 5,
+        "clue": "India's 50-share stock index that rebounded in early trade."
+      },
+      {
+        "answer": "TESLA",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
+          "url": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 8,
+        "clue": "Elon Musk's electric-car company that signed an Anthropic usage deal."
+      },
+      {
+        "answer": "DUA",
+        "topic": "entertainment",
+        "source": {
+          "title": "Singer Anju Joseph on her journey, live shows and being candid about her mental health",
+          "url": "https://www.thehindu.com/entertainment/music/singer-anju-joseph-stage-shows-candid-mental-health-discussions/article71872345.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 2,
+        "clue": "Artist whose name is shared by Anju Joseph as a performance inspiration."
+      },
+      {
+        "answer": "EDEN",
+        "topic": "sports",
+        "source": {
+          "title": "India vs. Zimbabwe ODIs: Final hurrah at home for RoKo?",
+          "url": "https://www.thehindu.com/sport/cricket/final-hurrah-at-home-for-roko/article71874109.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "5D",
+        "direction": "down",
+        "row": 5,
+        "col": 4,
+        "clue": "Storied Gardens where Zimbabwe plays India after 23 years"
+      },
+      {
+        "answer": "MANDHANA",
+        "topic": "sports",
+        "source": {
+          "title": "Ind vs SA T20I: Will regret not converting the start, says Smriti Mandhana",
+          "url": "https://www.thehindu.com/sport/cricket/ind-vs-sa-t20i-will-regret-not-converting-the-start-says-smriti-mandhana/article71874168.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "clue": "Said she would regret not converting her start into a match-winning knock"
+      },
+      {
+        "answer": "ACT",
+        "topic": "sports",
+        "source": {
+          "title": "When federations comply with the Act, most of the problems will be resolved: NSB chairman Chaturvedi",
+          "url": "https://www.thehindu.com/sport/when-federations-comply-with-the-act-most-of-the-problems-will-be-resolved-nsb-chairman-chaturvedi/article71874152.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "7D",
+        "direction": "down",
+        "row": 6,
+        "col": 6,
+        "clue": "New legislation sports federations must comply with"
+      },
+      {
+        "answer": "KARNATAKA",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Karnataka will move Supreme Court again over drought relief: Deputy CM G. Parameshwara",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-will-move-supreme-court-again-over-drought-relief-deputy-cm-g-parameshwara/article71876218.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 1,
+        "clue": "State comparing its drought aid share with Maharashtra's."
+      }
+    ]
+  },
+  "features": {
+    "1D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "2A": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "3D": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "4A": {
+      "in_headline": false,
+      "clue_level": "hard"
+    },
+    "5D": {
+      "in_headline": false,
+      "clue_level": "hard"
+    },
+    "6A": {
+      "in_headline": true,
+      "clue_level": "hard"
+    },
+    "7D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "8A": {
+      "in_headline": true,
+      "clue_level": "hard"
+    }
+  }
+}

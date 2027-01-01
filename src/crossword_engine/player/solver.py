@@ -75,7 +75,7 @@ def clue_line(word, revealed):
 
 
 @log_call
-def play(puzzle: dict, pool: list[dict], persona: tuple, model) -> dict:
+def play(puzzle: dict, pool: list[dict], persona: tuple, model, on_event=None) -> dict:
     """`model` is any LangChain chat model. Tests pass a fake one."""
     name, topic, limit = persona
     # WHY material first: it never changes during a game, so providers can cache it.
@@ -106,6 +106,16 @@ def play(puzzle: dict, pool: list[dict], persona: tuple, model) -> dict:
         # WHY blank it: an answer that cannot be written down is no answer.
         guess = move.guess if fits(move.guess, word, revealed) else ""
         attempts.append(Attempt(word=move.word, guess=guess))
+        if on_event:
+            on_event(
+                {
+                    "persona": name,
+                    "word": move.word,
+                    "guess": guess,
+                    "correct": guess == word["answer"],
+                    "words_solved": solved + (1 if guess == word["answer"] else 0),
+                }
+            )
         if guess == word["answer"]:
             solved, streak = solved + 1, 0
             revealed.update(zip(cells(word), guess))
@@ -120,8 +130,8 @@ def play(puzzle: dict, pool: list[dict], persona: tuple, model) -> dict:
     ).model_dump(mode="json")
 
 
-def play_all(puzzle, pool, model):
-    return [play(puzzle, pool, persona, model) for persona in PERSONAS]
+def play_all(puzzle, pool, model, on_event=None):
+    return [play(puzzle, pool, persona, model, on_event) for persona in PERSONAS]
 
 
 def fingerprint(model):

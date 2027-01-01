@@ -10,6 +10,8 @@ dependencies = [
     "pydantic>=2.12",         # validates every LLM reply
     "python-dotenv>=1.2",
     "trafilatura>=1.12,<3",
+    "fastapi",
+    "uvicorn[standard]",
 ]
 
 [dependency-groups]

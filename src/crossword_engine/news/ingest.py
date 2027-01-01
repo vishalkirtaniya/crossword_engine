@@ -14,13 +14,13 @@ import urllib.error
 import urllib.request
 import urllib.robotparser
 import xml.etree.ElementTree as ET
-from datetime import date as Date, timedelta
+from datetime import timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
-from crossword_engine.news import feeds as config
 from crossword_engine.logging_utils import log_call, setup_logging
+from crossword_engine.news import feeds as config
 
 # WHY 3: enough for late updates and weekend lag, too few to let old features in.
 MAX_DAYS_BACK = 3

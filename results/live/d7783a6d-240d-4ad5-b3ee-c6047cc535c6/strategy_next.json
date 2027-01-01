@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "hard_clue_share": 0.25,
+  "max_headline_answers": 5,
+  "topic_limits": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 3,
+    "other": 0
+  },
+  "clue_rules": [
+    "Prefer answers that appear in headlines or are widely known outside one niche.",
+    "Write clues using general knowledge rather than article-specific details.",
+    "Avoid proper nouns unless they are broadly recognizable to all readers.",
+    "Keep clues under 12 words and self-contained.",
+    "Ensure each answer is solvable by at least two of the three reader profiles.",
+    "Test clues against all three profiles before finalizing."
+  ],
+  "solve_counts": {
+    "own/easy/headline": [
+      2,
+      3
+    ],
+    "own/hard/body": [
+      1,
+      3
+    ],
+    "other/hard/headline": [
+      0,
+      2
+    ],
+    "other/easy/body": [
+      1,
+      2
+    ],
+    "other/easy/headline": [
+      2,
+      5
+    ],
+    "other/hard/body": [
+      0,
+      6
+    ],
+    "own/hard/headline": [
+      1,
+      1
+    ],
+    "own/easy/body": [
+      1,
+      1
+    ]
+  },
+  "reason": "Average solved 2.7. Readers missed niche or article-only answers such as RBI, Brantford, and Wolvaardt, while easily solving headline or general-knowledge answers like India, Japan, and Bengaluru."
+}

@@ -1,0 +1,35 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": "INDIA"
+    },
+    {
+      "word": "8A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": "SITAR"
+    },
+    {
+      "word": "7A",
+      "guess": "JAPAN"
+    },
+    {
+      "word": "5A",
+      "guess": ""
+    },
+    {
+      "word": "4D",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": "UCO"
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+}

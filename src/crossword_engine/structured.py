@@ -1,7 +1,8 @@
 """Ask a model for JSON that matches a Pydantic schema, and retry with the errors."""
 
 import logging
-from typing import Callable, TypeVar
+from collections.abc import Callable
+from typing import TypeVar
 
 from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
 from pydantic import BaseModel, ValidationError

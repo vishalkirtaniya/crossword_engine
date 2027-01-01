@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "6A",
+      "guess": "PIANO"
+    },
+    {
+      "word": "4D",
+      "guess": "BRANTFORD"
+    },
+    {
+      "word": "1D",
+      "guess": "SBI"
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": "INDIA"
+    },
+    {
+      "word": "7A",
+      "guess": "JAPAN"
+    },
+    {
+      "word": "8A",
+      "guess": ""
+    },
+    {
+      "word": "5A",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+}
