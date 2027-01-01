@@ -22,6 +22,32 @@ from crossword_engine.structured import invoke_structured
 logger = logging.getLogger("crossword_engine.player")
 
 
+def fits(guess, word, revealed):
+    """Could this guess be written into the boxes?"""
+    squares = cells(word)
+    return len(guess) == len(squares) and all(
+        revealed.get(cell, letter) == letter for cell, letter in zip(squares, guess)
+    )
+
+
+def move_problems(move, open_words, revealed, warned):
+    if move.word not in open_words:
+        return [f"word must be one of: {', '.join(open_words)}"]
+    # WHY only one warning: a person notices an answer does not fit and rethinks,
+    # but if they still cannot fit one, that is a miss and not a crash.
+    if (
+        move.guess
+        and not warned
+        and not fits(move.guess, open_words[move.word], revealed)
+    ):
+        warned.append(move.word)
+        return [
+            f"your guess does not fit. {clue_line(open_words[move.word], revealed)}. "
+            "Give an answer that fits, or an empty guess"
+        ]
+    return []
+
+
 def reading_material(pool, topic):
     # WHY the whole pool: seeing only the 8 source articles would give the puzzle away.
     full = [f"## {a['title']}\n{a['text']}" for a in pool if a["topic"] == topic]
@@ -68,26 +94,25 @@ def play(puzzle: dict, pool: list[dict], persona: tuple, model) -> dict:
         )
         # WHY no fallback: if no valid reply comes, the run stops. Counting a
         # formatting fault as a miss would mislead the learning loop.
+        warned = []
         move = invoke_structured(
             model,
             SYSTEM_PROMPT,
             user,
             MoveDraft,
-            check=lambda m: (
-                []
-                if m.word in open_words
-                else [f"word must be one of: {', '.join(open_words)}"]
-            ),
+            check=lambda m: move_problems(m, open_words, revealed, warned),
         )
         word = open_words.pop(move.word)  # WHY: one attempt per word.
-        attempts.append(Attempt(word=move.word, guess=move.guess))
-        if move.guess == word["answer"]:
+        # WHY blank it: an answer that cannot be written down is no answer.
+        guess = move.guess if fits(move.guess, word, revealed) else ""
+        attempts.append(Attempt(word=move.word, guess=guess))
+        if guess == word["answer"]:
             solved, streak = solved + 1, 0
-            revealed.update(zip(cells(word), move.guess))
-            history.append(f"{move.word}: {move.guess} (correct)")
+            revealed.update(zip(cells(word), guess))
+            history.append(f"{move.word}: {guess} (correct)")
         else:
             streak += 1
-            history.append(f"{move.word}: {move.guess or 'no answer'} (wrong)")
+            history.append(f"{move.word}: {guess or 'no answer'} (wrong)")
         logger.info("%s: %s | miss streak %d/%d", name, history[-1], streak, limit)
 
     return Play(

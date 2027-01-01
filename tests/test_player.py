@@ -62,6 +62,21 @@ class PlayerTests(unittest.TestCase):
         for prompt in seen:
             self.assertFalse([a for a in self.answers.values() if a in prompt])
 
+    def test_guess_that_does_not_fit_is_retried_then_left_blank(self):
+        calls = []
+
+        class TooLong:
+            def invoke(self, messages):
+                calls.append(messages)
+                word = re.search(
+                    r"^(\d+[AD]) \(", messages[1].content, re.MULTILINE
+                ).group(1)
+                return f'{{"word": "{word}", "guess": "ABCDEFGHIJKL"}}'
+
+        result = solver.play(self.puzzle, POOL, PERSONAS[0], TooLong())
+        self.assertEqual([a["guess"] for a in result["attempts"]], ["", "", ""])
+        self.assertEqual(len(calls), 6)  # one extra try for each of the three clues
+
     def test_unreadable_replies_stop_the_run(self):
         class Silent:
             def invoke(self, messages):
