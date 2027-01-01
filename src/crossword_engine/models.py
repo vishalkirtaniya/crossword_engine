@@ -38,7 +38,8 @@ class CallLogger(BaseCallbackHandler):
 
 
 def model_name_for(role: str) -> str:
-    return os.getenv(f"{role.upper()}_MODEL") or settings.DEFAULT_MODEL
+    # WHY MODEL_<ROLE>: for example MODEL_CREATOR, as written in .env.
+    return os.getenv(f"MODEL_{role.upper()}") or settings.DEFAULT_MODEL
 
 
 def _extra_body(role: str) -> dict:
@@ -54,6 +55,8 @@ def _extra_body(role: str) -> dict:
 def get_chat_model(role: str, temperature: float = 0.0) -> BaseChatModel:
     from langchain_openai import ChatOpenAI
 
+    # WHY log it: a misspelt setting silently falls back to the default model.
+    logger.info("%s model: %s", role, model_name_for(role))
     return ChatOpenAI(
         model=model_name_for(role),
         base_url=settings.LLM_BASE_URL,

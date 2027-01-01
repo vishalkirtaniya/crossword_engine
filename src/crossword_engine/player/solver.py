@@ -42,7 +42,7 @@ def move_problems(move, open_words, revealed, warned):
     ):
         warned.append(move.word)
         return [
-            f"your guess does not fit. {clue_line(open_words[move.word], revealed)}. "
+            f"your guess {move.guess} does not fit. {clue_line(open_words[move.word], revealed)}. "
             "Give an answer that fits, or an empty guess"
         ]
     return []

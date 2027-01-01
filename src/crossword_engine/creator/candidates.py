@@ -30,6 +30,8 @@ DULL = {
     "WEDNESDAY",
     "THURSDAY",
 }
+# WHY: year-end roundups are dated today but retell old events.
+ROUNDUP = re.compile(r"\bin 20\d\d\b|year[- ]end|look(ing)? back|rewind", re.IGNORECASE)
 
 PROPOSE_PROMPT = """You set crossword clues from today's news.
 From the numbered articles, suggest 14 answers. Each answer is ONE word of 3 to 9 letters that
@@ -37,13 +39,17 @@ appears in its article: a name, place or concrete noun that a reader would enjoy
 For each give: the article number, a sentence copied word for word from that article that
 contains the answer, an easy clue and a hard clue. Both clues must be true according to that
 article, must stand alone, and must not contain the answer.
+Each clue must point to one answer only. If someone or something else in the article also
+fits, say what sets the answer apart.
+Never use stories about death, violence or abuse.
 {rules}
 Reply with JSON only:
 {{"candidates": [{{"article": 1, "answer": "...", "evidence": "...",
 "easy_clue": "...", "hard_clue": "..."}}]}}"""
 
 VERIFY_PROMPT = """You check crossword clues. For each item, say whether BOTH clues are supported
-by the evidence and fit the answer. Do not use outside knowledge to fill gaps.
+by the evidence and fit the answer. Say false if another name or thing in the evidence
+fits a clue just as well. Do not use outside knowledge to fill gaps.
 Reply with JSON only: {"verdicts": [{"id": 0, "supported": true}]}"""
 
 
@@ -74,14 +80,15 @@ def problem(draft, articles: list[dict], used: set[str]) -> str | None:
     return None
 
 
-def _candidate(draft, article: dict) -> dict:
+def _candidate(draft, article: dict, headlines: str) -> dict:
     return {
         "answer": draft.answer,
         "topic": article["topic"],  # WHY from the article: the creator cannot relabel
         "easy_clue": draft.easy_clue,
         "hard_clue": draft.hard_clue,
         "evidence": draft.evidence,
-        "in_headline": grounded(draft.answer, article["title"]),
+        # WHY every headline: the player sees them all, not only the source's.
+        "in_headline": grounded(draft.answer, headlines),
         "source": {
             "title": article["title"],
             "url": article["url"],
@@ -110,9 +117,14 @@ def propose(pool: list[dict], strategy: Strategy, model) -> list[dict]:
     rules = "\n".join(f"- {rule}" for rule in strategy.clue_rules)
     system = PROPOSE_PROMPT.format(rules=rules)
     found, used = [], set()
+    headlines = "\n".join(a["title"] for a in pool)
     # WHY one topic at a time: smaller prompts, and no topic gets crowded out.
     for topic in sorted({a["topic"] for a in pool}):
-        articles = [a for a in pool if a["topic"] == topic]
+        articles = [
+            a for a in pool if a["topic"] == topic and not ROUNDUP.search(a["title"])
+        ]
+        if not articles:
+            continue
         listing = "\n\n".join(
             f"ARTICLE {n}: {a['title']}\n{a['text'][:MAX_ARTICLE_CHARS]}"
             for n, a in enumerate(articles, 1)
@@ -128,7 +140,7 @@ def propose(pool: list[dict], strategy: Strategy, model) -> list[dict]:
                     rejected[why] = rejected.get(why, 0) + 1
                     continue
                 used.add(draft.answer)
-                fresh.append(_candidate(draft, articles[draft.article - 1]))
+                fresh.append(_candidate(draft, articles[draft.article - 1], headlines))
             checked = verify(fresh, model)
             good += checked
             logger.info(

@@ -1,0 +1,11 @@
+{
+  "version": 0,
+  "hard_clue_share": 0.0,
+  "max_headline_answers": 8,
+  "topic_limits": {"sports": 3, "entertainment": 3, "current_affairs": 3, "other": 0},
+  "clue_rules": [
+    "Keep each clue under 12 words.",
+    "Name the event or person so the clue makes sense on its own.",
+    "Pick well-known answers and make every clue direct."
+  ]
+}

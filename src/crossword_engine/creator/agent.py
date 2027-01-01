@@ -25,12 +25,15 @@ def load_strategy(path: Path) -> Strategy:
     return Strategy.model_validate_json(Path(path).read_text(encoding="utf-8"))
 
 
-def choose_clue(candidate: dict, hard_share: float) -> dict:
-    # WHY a hash, not random: the same inputs give the same puzzle, and each
-    # puzzle gets a mix of levels for the learning loop to compare.
-    draw = int(hashlib.sha256(candidate["answer"].encode()).hexdigest(), 16) % 100
-    level = "hard" if draw < hard_share * 100 else "easy"
-    return {**candidate, "clue": candidate[f"{level}_clue"], "clue_level": level}
+def assign_clues(words: list[dict], hard_share: float) -> None:
+    """Give exactly the strategy's share of the chosen words their hard clue."""
+    # WHY after the grid: choosing per candidate gave 7 hard clues of 8 at a share of 0.5.
+    # WHY order by hash, not random: the same words always get the same levels.
+    order = sorted(words, key=lambda w: hashlib.sha256(w["answer"].encode()).hexdigest())
+    hard = round(hard_share * len(order))
+    for position, word in enumerate(order):
+        level = "hard" if position < hard else "easy"
+        word["clue"], word["clue_level"] = word[f"{level}_clue"], level
 
 
 @log_call
@@ -38,9 +41,7 @@ def build_puzzle(
     puzzle_id: str, date: str, pool: list[dict], strategy: Strategy, model
 ):
     """Return (puzzle, features). `features` is what the learning loop studies."""
-    candidates = [
-        choose_clue(c, strategy.hard_clue_share) for c in propose(pool, strategy, model)
-    ]
+    candidates = propose(pool, strategy, model)
 
     built = None
     # WHY relax step by step: a slightly easier puzzle beats no puzzle in a run
@@ -59,6 +60,7 @@ def build_puzzle(
     if not built:
         raise RuntimeError(f"{date}: no grid fits the {len(candidates)} candidates")
 
+    assign_clues(built["words"], strategy.hard_clue_share)
     features = {}
     for word in built["words"]:
         features[word["id"]] = {k: word.pop(k) for k in ("in_headline", "clue_level")}
