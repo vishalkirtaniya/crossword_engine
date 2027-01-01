@@ -2,38 +2,38 @@
   "persona": "sports_fan",
   "attempts": [
     {
-      "word": "1D",
-      "guess": ""
-    },
-    {
       "word": "3D",
-      "guess": ""
-    },
-    {
-      "word": "7A",
-      "guess": "CUTTACK"
+      "guess": "GUJARAT"
     },
     {
       "word": "2D",
-      "guess": "MARKETS"
+      "guess": "CHRISTMAS"
+    },
+    {
+      "word": "7A",
+      "guess": "META"
+    },
+    {
+      "word": "4D",
+      "guess": "PAKISTAN"
+    },
+    {
+      "word": "8A",
+      "guess": "SUN"
     },
     {
       "word": "6A",
-      "guess": "THERMAL"
-    },
-    {
-      "word": "1A",
-      "guess": ""
+      "guess": "ASSASSIN"
     },
     {
       "word": "5A",
-      "guess": "SARA"
+      "guess": ""
     },
     {
-      "word": "4A",
-      "guess": ""
+      "word": "1A",
+      "guess": "SPACE"
     }
   ],
-  "gave_up": true,
-  "words_solved": 2
+  "gave_up": false,
+  "words_solved": 7
 }

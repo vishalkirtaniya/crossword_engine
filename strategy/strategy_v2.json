@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "hard_clue_share": 0.5,
-  "max_headline_answers": 4,
+  "hard_clue_share": 0.0,
+  "max_headline_answers": 6,
   "topic_limits": {
     "sports": 3,
     "entertainment": 3,
@@ -9,42 +9,46 @@
     "other": 0
   },
   "clue_rules": [
+    "Prefer answers that appear in the headline or are widely known general knowledge rather than niche article details.",
+    "Write clues using broad descriptors instead of proper names so any reader can infer the answer without outside trivia.",
     "Keep each clue under 12 words.",
-    "Name the event or person so the clue makes sense on its own."
+    "Avoid answers that require knowing a specific person, team, or production house mentioned only in the story.",
+    "Test clues across reader types so at least five of eight answers are solved by each.",
+    "Exclude answers that fewer than three readers can solve from pilot testing."
   ],
   "solve_counts": {
-    "own/easy/body": [
+    "other/easy/body": [
+      4,
+      10
+    ],
+    "own/hard/headline": [
+      4,
+      4
+    ],
+    "other/hard/headline": [
+      2,
+      8
+    ],
+    "own/easy/headline": [
       3,
-      6
+      5
+    ],
+    "own/hard/body": [
+      1,
+      2
+    ],
+    "own/easy/body": [
+      5,
+      5
     ],
     "other/hard/body": [
       0,
       4
     ],
-    "own/easy/headline": [
-      2,
-      2
-    ],
-    "other/easy/body": [
-      3,
-      10
-    ],
-    "other/hard/headline": [
-      1,
-      11
-    ],
-    "own/hard/headline": [
-      5,
-      6
-    ],
-    "own/hard/body": [
-      0,
-      2
-    ],
     "other/easy/headline": [
-      0,
-      3
+      5,
+      10
     ]
   },
-  "reason": "Scores were 4, 2, and 3, all below target but above 1-2, so the puzzle is slightly too hard; keep settings unchanged and monitor next round before adjusting."
+  "reason": "Average solved 4.3. Readers missed niche answers such as BAAWRI, VASANTHI, LANGER, and YORKER, while broad answers like BANK, MINING, PETITION, and TRAILER were solved by all three, so an additional rule filters out low-cross-reader answers before final selection."
 }

@@ -3,86 +3,58 @@
     "puzzle_id": "round-3",
     "news_date": "2026-12-31",
     "grid": [
-      "####K####",
-      "B###O####",
-      "APHELION#",
-      "N###K###J",
-      "KARNATAKA",
-      "####T#N#P",
-      "###ZARIYA",
-      "######M#N",
-      "###RUPEE#"
+      "#S##PIANO",
+      "#O##R#N##",
+      "SUBSIDIES",
+      "#T##D#M#E",
+      "CHINESE#N",
+      "O#######S",
+      "I#######E",
+      "R#######X",
+      "#########"
     ],
     "words": [
       {
-        "answer": "KOLKATA",
+        "answer": "SOUTH",
         "topic": "sports",
         "source": {
-          "title": "India vs. Zimbabwe ODIs: Final hurrah at home for RoKo?",
-          "url": "https://www.thehindu.com/sport/cricket/final-hurrah-at-home-for-roko/article71874109.ece",
+          "title": "Ind vs SA T20I: Will regret not converting the start, says Smriti Mandhana",
+          "url": "https://www.thehindu.com/sport/cricket/ind-vs-sa-t20i-will-regret-not-converting-the-start-says-smriti-mandhana/article71874168.ece",
           "published_date": "2026-12-31"
         },
         "id": "1D",
         "direction": "down",
         "row": 1,
-        "col": 5,
-        "clue": "City hosting India vs Zimbabwe ODIs at Eden Gardens."
+        "col": 2,
+        "clue": "African nation that won cricket series"
       },
       {
-        "answer": "BANK",
-        "topic": "current_affairs",
+        "answer": "PIANO",
+        "topic": "entertainment",
         "source": {
-          "title": "Stock markets rebound in early trade on buying in banks",
-          "url": "https://www.thehindu.com/business/markets/stock-markets-rebound-in-early-trade-on-buying-in-banks/article71875350.ece",
+          "title": "Sahil Vasudeva brings an unconventional piano performance to Hyderabad",
+          "url": "https://www.thehindu.com/entertainment/music/sahil-vasudeva-brings-an-unconventional-piano-performance-to-hyderabad/article71867649.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "2A",
+        "direction": "across",
+        "row": 1,
+        "col": 5,
+        "clue": "Keyboard instrument reimagined by Sahil Vasudeva in Hyderabad."
+      },
+      {
+        "answer": "PRIDE",
+        "topic": "sports",
+        "source": {
+          "title": "Montalvo, Zuccaro, Pride’s Prince and The Milenium Force show out",
+          "url": "https://www.thehindu.com/sport/races/montalvo-zuccaro-prides-prince-and-the-milenium-force-show-out/article71876580.ece",
           "published_date": "2026-12-31"
         },
         "id": "2D",
         "direction": "down",
-        "row": 2,
-        "col": 1,
-        "clue": "Sector whose balance sheets were called resilient by the RBI."
-      },
-      {
-        "answer": "APHELION",
-        "topic": "sports",
-        "source": {
-          "title": "Bengaluru track: Ruler Of Hearts, Zariya and The Archer impress",
-          "url": "https://www.thehindu.com/sport/races/bengaluru-track-ruler-of-hearts-zariya-and-the-archer-impress/article71876567.ece",
-          "published_date": "2026-12-31"
-        },
-        "id": "3A",
-        "direction": "across",
-        "row": 3,
-        "col": 1,
-        "clue": "Horse ridden by R. Pradeep that completed 600m in 40 seconds."
-      },
-      {
-        "answer": "JAPAN",
-        "topic": "entertainment",
-        "source": {
-          "title": "The Best Anime of 2026",
-          "url": "https://www.thehindu.com/entertainment/movies/the-best-anime-of-2026-apothecary-diaries-jujutsu-kaisen-witch-hat-atelier-steel-ball-run-nippon-sangoku/article71867648.ece",
-          "published_date": "2026-12-31"
-        },
-        "id": "4D",
-        "direction": "down",
-        "row": 4,
-        "col": 9,
-        "clue": "Destination of the writer’s anime-inspired trip in 2026."
-      },
-      {
-        "answer": "KARNATAKA",
-        "topic": "current_affairs",
-        "source": {
-          "title": "Police-advocate face-off in Bengaluru comes three months after DGP urged to ensure respectful treatment of lawyers",
-          "url": "https://www.thehindu.com/news/national/karnataka/police-advocate-face-off-in-bengaluru-comes-three-months-after-dgp-urged-to-ensure-respectful-treatment-of-lawyers/article71876213.ece",
-          "published_date": "2026-12-31"
-        },
-        "id": "5A",
-        "direction": "across",
-        "row": 5,
-        "col": 1,
-        "clue": "State where police and advocates clashed in Bengaluru."
+        "row": 1,
+        "col": 5,
+        "clue": "Horse name suggesting self-respect"
       },
       {
         "answer": "ANIME",
@@ -92,73 +64,101 @@
           "url": "https://www.thehindu.com/entertainment/movies/the-best-anime-of-2026-apothecary-diaries-jujutsu-kaisen-witch-hat-atelier-steel-ball-run-nippon-sangoku/article71867648.ece",
           "published_date": "2026-12-31"
         },
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "clue": "Japanese animation celebrated in The Hindu’s best-of list."
+      },
+      {
+        "answer": "SUBSIDIES",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Protect micro enterprises in T.N. with subsidies and incentives: industry associations",
+          "url": "https://www.thehindu.com/news/cities/Coimbatore/protect-micro-enterprises-in-tn-with-subsidies-and-incentives-industry-associations/article71876939.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "clue": "Government financial aid to support industries"
+      },
+      {
+        "answer": "SENSEX",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Stock markets rebound in early trade on buying in banks",
+          "url": "https://www.thehindu.com/business/markets/stock-markets-rebound-in-early-trade-on-buying-in-banks/article71875350.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 9,
+        "clue": "30-share BSE benchmark index"
+      },
+      {
+        "answer": "CHINESE",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+          "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 1,
+        "clue": "Nationality of cars banned from US sale"
+      },
+      {
+        "answer": "COIR",
+        "topic": "entertainment",
+        "source": {
+          "title": "A multi-media art exhibition in Thiruvananthapuram, where structures are shelters and cages",
+          "url": "https://www.thehindu.com/entertainment/art/a-art-exhibition-in-thiruvananthapuram-egg-nest-house-country-universe/article71872145.ece",
+          "published_date": "2026-12-31"
+        },
         "id": "6D",
         "direction": "down",
         "row": 5,
-        "col": 7,
-        "clue": "Japanese animation form celebrated in The Hindu’s 2026 best list."
-      },
-      {
-        "answer": "ZARIYA",
-        "topic": "sports",
-        "source": {
-          "title": "Bengaluru track: Ruler Of Hearts, Zariya and The Archer impress",
-          "url": "https://www.thehindu.com/sport/races/bengaluru-track-ruler-of-hearts-zariya-and-the-archer-impress/article71876567.ece",
-          "published_date": "2026-12-31"
-        },
-        "id": "7A",
-        "direction": "across",
-        "row": 7,
-        "col": 4,
-        "clue": "Horse named by P. Trevor that finished five lengths ahead of Knightsbridge."
-      },
-      {
-        "answer": "RUPEE",
-        "topic": "current_affairs",
-        "source": {
-          "title": "Rupee falls 14 paise to 93.85 against U.S. dollar",
-          "url": "https://www.thehindu.com/business/markets/rupee-falls-14-paise-to-9385-against-us-dollar/article71875291.ece",
-          "published_date": "2026-12-31"
-        },
-        "id": "8A",
-        "direction": "across",
-        "row": 9,
-        "col": 4,
-        "clue": "Indian currency that fell 14 paise to 93.85."
+        "col": 1,
+        "clue": "Fibre used in Linda Del Rosso’s rotating heart installation."
       }
     ]
   },
   "features": {
     "1D": {
-      "in_headline": false,
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "2A": {
+      "in_headline": true,
       "clue_level": "easy"
     },
     "2D": {
-      "in_headline": false,
-      "clue_level": "hard"
+      "in_headline": true,
+      "clue_level": "easy"
     },
-    "3A": {
-      "in_headline": false,
-      "clue_level": "hard"
+    "3D": {
+      "in_headline": true,
+      "clue_level": "easy"
     },
-    "4D": {
-      "in_headline": false,
-      "clue_level": "hard"
+    "4A": {
+      "in_headline": true,
+      "clue_level": "easy"
     },
-    "5A": {
+    "5D": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "6A": {
       "in_headline": true,
       "clue_level": "easy"
     },
     "6D": {
-      "in_headline": true,
-      "clue_level": "easy"
-    },
-    "7A": {
-      "in_headline": true,
-      "clue_level": "hard"
-    },
-    "8A": {
-      "in_headline": true,
+      "in_headline": false,
       "clue_level": "easy"
     }
   }

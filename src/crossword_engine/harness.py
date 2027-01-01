@@ -77,16 +77,11 @@ def plan_rounds(root: Path, store) -> list[str]:
     return plan["days"]
 
 
-def run_round(n: int, day: str, root: Path, store, creator, player) -> None:
-    rounds = root / "results" / "rounds"
-    work, final = rounds / f"round-{n}", rounds / f"round-{n}.json"
-    next_strategy = root / "strategy" / f"strategy_v{n}.json"
-    if final.exists() and next_strategy.exists():
-        logger.info("round %d already done", n)
-        return
-    strategy = load_strategy(root / "strategy" / f"strategy_v{n - 1}.json")
-
-    # WHY save the ids: a later ingest must not change what this round's player reads.
+def make_and_play(
+    puzzle_id, day, work: Path, store, strategy, creator, player, out: Path
+):
+    """Create one puzzle, play it as all personas and save it. Each step resumes."""
+    # WHY save the ids: a later ingest must not change what the player reads.
     if (work / "pool.json").exists():
         saved = {a["id"]: a for a in store.load(day)}
         pool = [saved[i] for i in read_json(work / "pool.json")]
@@ -95,7 +90,7 @@ def run_round(n: int, day: str, root: Path, store, creator, player) -> None:
         write_json(work / "pool.json", [a["id"] for a in pool])
 
     if not (work / "draft.json").exists():
-        puzzle, features = build_puzzle(f"round-{n}", day, pool, strategy, creator)
+        puzzle, features = build_puzzle(puzzle_id, day, pool, strategy, creator)
         write_json(work / "draft.json", {"puzzle": puzzle, "features": features})
     draft = read_json(work / "draft.json")
 
@@ -109,10 +104,31 @@ def run_round(n: int, day: str, root: Path, store, creator, player) -> None:
     puzzle = {**draft["puzzle"], "plays": plays}
     errors = check(puzzle)
     if errors:
-        raise RuntimeError(f"round {n} fails the checker: {errors}")
-    write_json(final, puzzle)
+        raise RuntimeError(f"{puzzle_id} fails the checker: {errors}")
+    write_json(out, puzzle)
+    return puzzle, draft["features"]
+
+
+def run_round(n: int, day: str, root: Path, store, creator, player) -> None:
+    rounds = root / "results" / "rounds"
+    final = rounds / f"round-{n}.json"
+    next_strategy = root / "strategy" / f"strategy_v{n}.json"
+    if final.exists() and next_strategy.exists():
+        logger.info("round %d already done", n)
+        return
+    strategy = load_strategy(root / "strategy" / f"strategy_v{n - 1}.json")
+    puzzle, features = make_and_play(
+        f"round-{n}",
+        day,
+        rounds / f"round-{n}",
+        store,
+        strategy,
+        creator,
+        player,
+        final,
+    )
     # WHY last: this file marks the round as complete.
-    updated = reflect(strategy, puzzle, draft["features"], creator)
+    updated = reflect(strategy, puzzle, features, creator)
     write_json(next_strategy, updated.model_dump(mode="json"))
 
 

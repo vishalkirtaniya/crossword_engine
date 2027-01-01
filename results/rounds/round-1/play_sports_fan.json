@@ -3,33 +3,37 @@
   "attempts": [
     {
       "word": "3D",
+      "guess": "AMSTERDAM"
+    },
+    {
+      "word": "4D",
+      "guess": "PRANAV"
+    },
+    {
+      "word": "2D",
       "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "1A",
+      "guess": "AHMEDABAD"
+    },
+    {
+      "word": "7A",
+      "guess": "META"
+    },
+    {
+      "word": "5D",
+      "guess": "METROP"
     },
     {
       "word": "8A",
       "guess": ""
-    },
-    {
-      "word": "7A",
-      "guess": "SHREYAS"
-    },
-    {
-      "word": "5D",
-      "guess": "LARSEN"
-    },
-    {
-      "word": "6A",
-      "guess": "ESSO"
-    },
-    {
-      "word": "4A",
-      "guess": "POST"
-    },
-    {
-      "word": "1D",
-      "guess": ""
     }
   ],
-  "gave_up": true,
-  "words_solved": 2
+  "gave_up": false,
+  "words_solved": 4
 }

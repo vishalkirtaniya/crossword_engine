@@ -3,17 +3,31 @@
     "puzzle_id": "round-1",
     "news_date": "2026-12-28",
     "grid": [
-      "###H#####",
-      "#G#O#####",
-      "#A#M#K###",
-      "#N#BLOG#L",
-      "META#L##A",
-      "#S#L#K##R",
-      "SHREYAS#S",
-      "#####T##E",
-      "SIVARAMAN"
+      "AHMEDABAD",
+      "#O###M###",
+      "#M#P#S###",
+      "#B#R#T##M",
+      "PALACE##U",
+      "#L#N#R##M",
+      "META#D##B",
+      "###V#AKKA",
+      "#####M##I"
     ],
     "words": [
+      {
+        "answer": "AHMEDABAD",
+        "topic": "sports",
+        "source": {
+          "title": "PVL: Senior pro Akhin back with a bang",
+          "url": "https://www.thehindu.com/sport/pvl-senior-pro-akhin-back-with-a-bang/article71865518.ece",
+          "published_date": "2026-12-28"
+        },
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "clue": "Home of the PVL team whose captain is A. Muthusamy."
+      },
       {
         "answer": "HOMBALE",
         "topic": "entertainment",
@@ -22,67 +36,67 @@
           "url": "https://www.thehindu.com/entertainment/movies/hombale-films-announces-new-kannada-film-with-ganesh/article71865033.ece",
           "published_date": "2026-12-28"
         },
-        "id": "1D",
-        "direction": "down",
-        "row": 1,
-        "col": 4,
-        "clue": "Production house announcing Kannada film with Santhosh Ananddram"
-      },
-      {
-        "answer": "GANESH",
-        "topic": "entertainment",
-        "source": {
-          "title": "Hombale Films announces new Kannada film with Ganesh",
-          "url": "https://www.thehindu.com/entertainment/movies/hombale-films-announces-new-kannada-film-with-ganesh/article71865033.ece",
-          "published_date": "2026-12-28"
-        },
         "id": "2D",
         "direction": "down",
-        "row": 2,
+        "row": 1,
         "col": 2,
-        "clue": "He was last seen in the romantic musical Brindavihari, directed by Srinivas Raju."
+        "clue": "Production house announcing Ganesh's new Kannada film."
       },
       {
-        "answer": "KOLKATA",
-        "topic": "sports",
+        "answer": "AMSTERDAM",
+        "topic": "current_affairs",
         "source": {
-          "title": "I am focusing on the processes as it is my responsibility to deliver: Nehal Wadhera",
-          "url": "https://www.thehindu.com/sport/cricket/i-am-focusing-on-the-processes-as-it-is-my-responsibility-to-deliver-nehal-wadhera/article71865368.ece",
+          "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+          "url": "https://www.thehindu.com/sci-tech/technology/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/article71864387.ece",
           "published_date": "2026-12-28"
         },
         "id": "3D",
         "direction": "down",
-        "row": 3,
+        "row": 1,
         "col": 6,
-        "clue": "City whose IPL team signed Nehal Wadhera"
+        "clue": "Dutch city whose court banned Meta glasses sales"
       },
       {
-        "answer": "BLOG",
-        "topic": "current_affairs",
+        "answer": "PRANAV",
+        "topic": "sports",
         "source": {
-          "title": "Google rolls out Gemini safeguards to curb cryptography risks",
-          "url": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece",
+          "title": "World rapid chess championship: Undefeated Pranav crowned champion",
+          "url": "https://www.thehindu.com/sport/world-rapid-chess-championship-pranav-crowned-champion/article71866364.ece",
           "published_date": "2026-12-28"
         },
-        "id": "4A",
-        "direction": "across",
-        "row": 4,
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
         "col": 4,
-        "clue": "Online post where Google DeepMind announced Gemini safeguards"
+        "clue": "20-year-old who finished undefeated ahead of Carlsen."
       },
       {
-        "answer": "LARSEN",
-        "topic": "current_affairs",
+        "answer": "MUMBAI",
+        "topic": "entertainment",
         "source": {
-          "title": "L&T, NVIDIA join hands to build gigawatt-scale AI factory in India",
-          "url": "https://www.thehindu.com/business/Industry/lt-nvidia-join-hands-to-build-gigawatt-scale-ai-factory-in-india/article71865398.ece",
+          "title": "Shashank Arora: ‘Cinema is not a means of sustenance for me’",
+          "url": "https://www.thehindu.com/entertainment/movies/shashank-arora-oscars-2027-getar-hero-superboys-of-malegaon-titli-dibakar-banerjee-tees/article71864728.ece",
           "published_date": "2026-12-28"
         },
         "id": "5D",
         "direction": "down",
         "row": 4,
         "col": 9,
-        "clue": "Indian engineering giant partnering with NVIDIA on AI factory"
+        "clue": "Metropolis where Getar Hero's cowboy searches."
+      },
+      {
+        "answer": "PALACE",
+        "topic": "sports",
+        "source": {
+          "title": "Arteta fumes at sloppy Arsenal after Palace draw",
+          "url": "https://www.thehindu.com/sport/football/arteta-fumes-at-sloppy-arsenal-after-palace-draw/article71866391.ece",
+          "published_date": "2026-12-28"
+        },
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 1,
+        "clue": "Team that rescued a draw against Arsenal at Selhurst Park."
       },
       {
         "answer": "META",
@@ -92,45 +106,31 @@
           "url": "https://www.thehindu.com/sci-tech/technology/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/article71864387.ece",
           "published_date": "2026-12-28"
         },
-        "id": "6A",
-        "direction": "across",
-        "row": 5,
-        "col": 1,
-        "clue": "Firm whose Ray-Bans are banned in the Netherlands"
-      },
-      {
-        "answer": "SHREYAS",
-        "topic": "sports",
-        "source": {
-          "title": "IND vs SL ODIs: No need to control Sooryavanshi and complicate things, says Shreyas",
-          "url": "https://www.thehindu.com/sport/cricket/ind-vs-sl-odis-no-need-to-control-sooryavanshi-and-complicate-things-says-shreyas/article71865210.ece",
-          "published_date": "2026-12-28"
-        },
         "id": "7A",
         "direction": "across",
         "row": 7,
         "col": 1,
-        "clue": "India captain who backed Vaibhav Sooryavanshi"
+        "clue": "Facebook's parent firm faces Dutch sales ban"
       },
       {
-        "answer": "SIVARAMAN",
+        "answer": "AKKA",
         "topic": "entertainment",
         "source": {
-          "title": "Many interesting moments at Carnatic vocalist Ashwath Narayanan’s concert",
-          "url": "https://www.thehindu.com/entertainment/music/many-interesting-moments-at-carnatic-vocalist-ashwath-narayanans-concert/article71862602.ece",
+          "title": "Srekala Bharath reimagines the margam through a spiritual narrative",
+          "url": "https://www.thehindu.com/entertainment/dance/srekala-bharath-moksha-margam-bharatanatyam-review/article71864726.ece",
           "published_date": "2026-12-28"
         },
         "id": "8A",
         "direction": "across",
-        "row": 9,
-        "col": 1,
-        "clue": "Accompanist marking 75th consecutive Music Academy season"
+        "row": 8,
+        "col": 6,
+        "clue": "Saint with flowing black hair in Moksha Margam."
       }
     ]
   },
   "features": {
-    "1D": {
-      "in_headline": true,
+    "1A": {
+      "in_headline": false,
       "clue_level": "hard"
     },
     "2D": {
@@ -141,9 +141,9 @@
       "in_headline": false,
       "clue_level": "easy"
     },
-    "4A": {
-      "in_headline": false,
-      "clue_level": "easy"
+    "4D": {
+      "in_headline": true,
+      "clue_level": "hard"
     },
     "5D": {
       "in_headline": false,
@@ -151,15 +151,15 @@
     },
     "6A": {
       "in_headline": true,
-      "clue_level": "hard"
+      "clue_level": "easy"
     },
     "7A": {
       "in_headline": true,
-      "clue_level": "easy"
+      "clue_level": "hard"
     },
     "8A": {
       "in_headline": false,
-      "clue_level": "hard"
+      "clue_level": "easy"
     }
   }
 }

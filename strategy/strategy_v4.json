@@ -1,7 +1,7 @@
 {
   "version": 4,
-  "hard_clue_share": 0.5,
-  "max_headline_answers": 4,
+  "hard_clue_share": 0.0,
+  "max_headline_answers": 7,
   "topic_limits": {
     "sports": 3,
     "entertainment": 3,
@@ -9,42 +9,46 @@
     "other": 0
   },
   "clue_rules": [
+    "Prefer answers that appear in the headline or are widely known general knowledge rather than niche article details.",
+    "Write clues using broad descriptors instead of proper names so any reader can infer the answer without outside trivia.",
     "Keep each clue under 12 words.",
-    "Name the event or person so the clue makes sense on its own."
+    "Avoid answers that require knowing a specific person, team, or production house mentioned only in the story.",
+    "Test clues across reader types so at least five of eight answers are solved by each.",
+    "Exclude answers that fewer than four readers can solve from pilot testing."
   ],
   "solve_counts": {
-    "own/easy/body": [
-      5,
-      8
-    ],
-    "other/hard/body": [
-      3,
-      16
-    ],
-    "own/easy/headline": [
-      7,
-      8
-    ],
     "other/easy/body": [
-      5,
-      14
-    ],
-    "other/hard/headline": [
-      1,
-      15
+      15,
+      29
     ],
     "own/hard/headline": [
-      6,
+      4,
+      4
+    ],
+    "other/hard/headline": [
+      2,
       8
+    ],
+    "own/easy/headline": [
+      6,
+      11
     ],
     "own/hard/body": [
-      5,
-      8
+      1,
+      2
+    ],
+    "own/easy/body": [
+      14,
+      15
+    ],
+    "other/hard/body": [
+      0,
+      4
     ],
     "other/easy/headline": [
-      8,
-      15
+      7,
+      19
     ]
   },
-  "reason": "Scores were 2, 4, and 2, all below target, so the puzzle was too hard; no specific setting change is clearly supported, so keep settings unchanged."
+  "reason": "Average solved 5.7. The current affairs reader solved only four answers and all readers missed the obscure country clue, so raising the pilot minimum from three to four solvers will filter out niche answers before publication."
 }

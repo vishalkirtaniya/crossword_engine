@@ -2,128 +2,128 @@
   "puzzle_id": "round-2",
   "news_date": "2026-12-29",
   "grid": [
-    "##N####M#",
-    "AXAR###E#",
-    "X#V####L#",
-    "I#O#G##B#",
-    "SURGE##O#",
-    "##I#M##U#",
-    "#TAMIL#R#",
-    "####N##N#",
-    "##BRIDGE#"
+    "###BANK##",
+    "#L#A###M#",
+    "VASANTHI#",
+    "#N#W#R#N#",
+    "#G#R#A#I#",
+    "PETITION#",
+    "#R###L#G#",
+    "#####E###",
+    "###YORKER"
   ],
   "words": [
     {
-      "answer": "NAVORIA",
-      "topic": "entertainment",
-      "source": {
-        "title": "The many worlds of Chimbudeven: On ‘Navoria’ and reviving forgotten genres",
-        "url": "https://www.thehindu.com/entertainment/movies/chimbudeven-interview-navoria-vemal-clint-eastwood-irumbukkottai-murattu-singam-imsai-arasan-24am-pulikesi/article71866312.ece",
-        "published_date": "2026-12-29"
-      },
-      "id": "1D",
-      "direction": "down",
-      "row": 1,
-      "col": 3,
-      "clue": "Chimbudeven’s upcoming fantasy action-comedy releasing January 1, 2027."
-    },
-    {
-      "answer": "MELBOURNE",
-      "topic": "sports",
-      "source": {
-        "title": "Australia stages a 2nd-innings comeback vs New Zealand in the 3rd Test at the MCG",
-        "url": "https://www.thehindu.com/sport/cricket/australia-stages-a-2nd-innings-comeback-vs-new-zealand-in-the-3rd-test-at-the-mcg/article71867945.ece",
-        "published_date": "2026-12-29"
-      },
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 8,
-      "clue": "Australian city hosting the third Test at the MCG."
-    },
-    {
-      "answer": "AXAR",
-      "topic": "sports",
-      "source": {
-        "title": "Team India showcases its firepower in whitewash",
-        "url": "https://www.thehindu.com/sport/cricket/team-india-showcases-its-firepower-in-whitewash/article71866048.ece",
-        "published_date": "2026-12-29"
-      },
-      "id": "3A",
-      "direction": "across",
-      "row": 2,
-      "col": 1,
-      "clue": "India spinner joint-leading wicket-taker in the Sri Lanka T20I series."
-    },
-    {
-      "answer": "AXIS",
+      "answer": "BANK",
       "topic": "current_affairs",
       "source": {
         "title": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
         "url": "https://www.thehindu.com/business/Economy/finmin-asks-public-sector-banks-to-step-up-cyber-vigilance-review-response-plans/article71866481.ece",
         "published_date": "2026-12-29"
       },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "clue": "Financial institution that accepts deposits"
+    },
+    {
+      "answer": "BAAWRI",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Baawri’ trailer: Taapsee Pannu and Sakshi Tanwar are quirky cop-duo in murder mystery",
+        "url": "https://www.thehindu.com/entertainment/movies/baawri-trailer-taapsee-pannu-and-sakshi-tanwar-are-quirky-cop-duo-in-murder-mystery/article71867719.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "clue": "Film featuring a saas-bahu cop duo in rural Rajasthan."
+    },
+    {
+      "answer": "LANGER",
+      "topic": "sports",
+      "source": {
+        "title": "Hazare Trophy: Maharashtra’s Arshin Kulkarni turns to LSG coach Justin Langer’s words of wisdom whenever he is in a spot of bother",
+        "url": "https://www.thehindu.com/sport/cricket/hazare-trophy-maharashtras-arshin-kulkarni-turns-to-lsg-coach-justin-langers-words-of-wisdom-whenever-he-is-in-a-spot-of-bother/article71869338.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "clue": "Australian coach whose batting advice Arshin follows"
+    },
+    {
+      "answer": "MINING",
+      "topic": "current_affairs",
+      "source": {
+        "title": "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
+        "url": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
+        "published_date": "2026-12-29"
+      },
       "id": "3D",
       "direction": "down",
       "row": 2,
-      "col": 1,
-      "clue": "Private lender named in cyber attack list."
+      "col": 8,
+      "clue": "Extraction of minerals from earth"
     },
     {
-      "answer": "GEMINI",
-      "topic": "current_affairs",
+      "answer": "VASANTHI",
+      "topic": "entertainment",
       "source": {
-        "title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
-        "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece",
+        "title": "Actor Swasika: ‘My priority has been doing performance-oriented movies’",
+        "url": "https://www.thehindu.com/entertainment/movies/actor-swasika-interview-nooru-saami-karuppu-aakasamlo-oka-tara-irumudi-nikitha-makaali/article71867503.ece",
         "published_date": "2026-12-29"
       },
-      "id": "4D",
-      "direction": "down",
-      "row": 4,
-      "col": 5,
-      "clue": "AI models named Hydrogen and Carbon in cloud breach."
-    },
-    {
-      "answer": "SURGE",
-      "topic": "sports",
-      "source": {
-        "title": "Bengaluru track: Surge Phoenix, Surge Quantum, Born To Rise, Kiss Of Grey and Emphatic shine",
-        "url": "https://www.thehindu.com/sport/races/bengaluru-track-surge-phoenix-surge-quantum-born-to-rise-kiss-of-grey-and-emphatic-shine/article71868673.ece",
-        "published_date": "2026-12-29"
-      },
-      "id": "5A",
+      "id": "4A",
       "direction": "across",
-      "row": 5,
+      "row": 3,
       "col": 1,
-      "clue": "Word beginning the names of two horses that shone during Tuesday morning exercise."
+      "clue": "Film for which Swasika won Kerala State Film Award."
     },
     {
-      "answer": "TAMIL",
+      "answer": "TRAILER",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘King’ trailer removed from Shah Rukh Khan’s social media and Red Chillies’ YouTube",
+        "url": "https://www.thehindu.com/entertainment/movies/king-trailer-removed-from-shah-rukh-khans-social-media-and-red-chillies-youtube/article71867834.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "clue": "Preview of a film shown before release"
+    },
+    {
+      "answer": "PETITION",
       "topic": "current_affairs",
       "source": {
-        "title": "How is drought declared in India",
-        "url": "https://www.thehindu.com/sci-tech/energy-and-environment/drought-declaration-2026-tamil-nadu-gujarat-karnataka-explained/article71868234.ece",
+        "title": "TVK MLAs submit petition to Speaker against Udhayanidhi Stalin",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tvk-congress-mlas-submit-petition-to-speaker-against-udhayanidhi-stalin/article71866455.ece",
         "published_date": "2026-12-29"
       },
       "id": "6A",
       "direction": "across",
-      "row": 7,
-      "col": 2,
-      "clue": "State facing 29% northeast monsoon rainfall shortfall."
+      "row": 6,
+      "col": 1,
+      "clue": "Formal written request to an authority"
     },
     {
-      "answer": "BRIDGE",
-      "topic": "entertainment",
+      "answer": "YORKER",
+      "topic": "sports",
       "source": {
-        "title": "What gives the veena its distinctive tone?",
-        "url": "https://www.thehindu.com/entertainment/music/veena-making-craftsmanship-science-behind-its-sound/article71864170.ece",
+        "title": "Manvanth Kumar adds more weapons to his repertoire",
+        "url": "https://www.thehindu.com/sport/cricket/manvanth-kumar-adds-more-weapons-to-his-repertoire/article71870032.ece",
         "published_date": "2026-12-29"
       },
       "id": "7A",
       "direction": "across",
       "row": 9,
-      "col": 3,
-      "clue": "Veena part through which string vibration enters the resonator."
+      "col": 4,
+      "clue": "Delivery Manvanth says he has improved and now controls"
     }
   ],
   "plays": [
@@ -131,39 +131,39 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3A",
-          "guess": "AXAR"
-        },
-        {
           "word": "2D",
-          "guess": "MELBOURNE"
-        },
-        {
-          "word": "5A",
-          "guess": "SURGE"
-        },
-        {
-          "word": "3D",
-          "guess": ""
+          "guess": "LANGER"
         },
         {
           "word": "7A",
-          "guess": ""
+          "guess": "DELIVR"
+        },
+        {
+          "word": "1A",
+          "guess": "BANK"
+        },
+        {
+          "word": "3D",
+          "guess": "MINING"
         },
         {
           "word": "6A",
-          "guess": "TAMIL"
+          "guess": "PETITION"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
         },
         {
           "word": "1D",
-          "guess": ""
-        },
-        {
-          "word": "4D",
-          "guess": ""
+          "guess": "BABBBI"
         }
       ],
-      "gave_up": false,
+      "gave_up": true,
       "words_solved": 4
     },
     {
@@ -171,74 +171,74 @@
       "attempts": [
         {
           "word": "1D",
-          "guess": "NAVORIA"
+          "guess": "BAAWRI"
+        },
+        {
+          "word": "1A",
+          "guess": "BANK"
+        },
+        {
+          "word": "3D",
+          "guess": "MINING"
+        },
+        {
+          "word": "4A",
+          "guess": "VASANTHI"
         },
         {
           "word": "7A",
           "guess": ""
         },
         {
-          "word": "3A",
-          "guess": ""
-        },
-        {
-          "word": "3D",
-          "guess": "HDFC"
-        },
-        {
-          "word": "2D",
-          "guess": "MELBOURNE"
-        },
-        {
-          "word": "5A",
-          "guess": ""
+          "word": "5D",
+          "guess": "TRAILER"
         },
         {
           "word": "6A",
-          "guess": ""
+          "guess": "PETITION"
         },
         {
-          "word": "4D",
-          "guess": "HYDROC"
+          "word": "2D",
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 2
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
+          "word": "1A",
+          "guess": "BANK"
+        },
+        {
           "word": "3D",
-          "guess": ""
-        },
-        {
-          "word": "4D",
-          "guess": "GEMINI"
-        },
-        {
-          "word": "6A",
-          "guess": "TAMIL"
+          "guess": "MINING"
         },
         {
           "word": "7A",
           "guess": ""
         },
         {
-          "word": "3A",
-          "guess": "SPIN"
-        },
-        {
-          "word": "2D",
-          "guess": "MELBOURNE"
+          "word": "6A",
+          "guess": ""
         },
         {
           "word": "1D",
           "guess": ""
         },
         {
-          "word": "5A",
-          "guess": "HORSE"
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "COACHA"
+        },
+        {
+          "word": "5D",
+          "guess": "TRAILER"
         }
       ],
       "gave_up": false,

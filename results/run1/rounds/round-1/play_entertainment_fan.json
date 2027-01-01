@@ -1,0 +1,27 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "1D",
+      "guess": "HOMBALE"
+    },
+    {
+      "word": "8A",
+      "guess": "UMAYPURAM"
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 1
+}

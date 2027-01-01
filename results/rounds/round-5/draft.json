@@ -3,100 +3,86 @@
     "puzzle_id": "round-5",
     "news_date": "2026-12-26",
     "grid": [
-      "#G#######",
-      "#I##K#M##",
-      "HARYANA#D",
-      "#C##B#L#H",
-      "KOLKATA#E",
-      "#M##L#V#N",
-      "KOCHI#I#U",
-      "######K#K",
-      "#GAJUWAKA"
+      "#SHIPPING",
+      "#C###A##O",
+      "KARNATAKA",
+      "#R###H#O#",
+      "#####I#C#",
+      "#####R#H#",
+      "##MOHALI#",
+      "#####N###",
+      "#HOGWARTS"
     ],
     "words": [
       {
-        "answer": "GIACOMO",
-        "topic": "sports",
+        "answer": "SHIPPING",
+        "topic": "current_affairs",
         "source": {
-          "title": "Mumbai track: The Milenium Force, Giacomo and Holy Emperor show out",
-          "url": "https://www.thehindu.com/sport/races/the-milenium-force-giacomo-and-holy-emperor-show-out/article71858994.ece",
+          "title": "From seafarers to shipyards: India’s maritime wake up call",
+          "url": "https://www.thehindu.com/business/Industry/from-seafarers-to-shipyards-indias-maritime-wake-up-call/article71857062.ece",
+          "published_date": "2026-12-26"
+        },
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2,
+        "clue": "Movement of goods by sea across oceans."
+      },
+      {
+        "answer": "SCAR",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Harry Potter and the Philosopher’s Stone’ premiere review: A charming but somewhat needless adaptation",
+          "url": "https://www.thehindu.com/entertainment/movies/harry-potterand-the-philosophers-stonepremiere-review-a-charming-but-somewhat-needless-adaptation/article71858668.ece",
           "published_date": "2026-12-26"
         },
         "id": "1D",
         "direction": "down",
         "row": 1,
         "col": 2,
-        "clue": "Horse that responded well in Mumbai track exercise."
+        "clue": "Lightning-shaped mark on the wizard’s forehead"
       },
       {
-        "answer": "KABALI",
+        "answer": "PATHIRANA",
         "topic": "sports",
         "source": {
-          "title": "Bengaluru track: Astraeus, Ranquelino, Blue Picasso, Majestic Legacy and Kabali shine",
-          "url": "https://www.thehindu.com/sport/races/astraeus-ranquelino-blue-picasso-majestic-legacy-and-kabali-shine/article71858996.ece",
+          "title": "IPL 2026 Auction: How talent scouting is transforming player selection",
+          "url": "https://www.thehindu.com/sport/cricket/ipl-2026-auction-talent-scouting-player-selection/article71857357.ece",
           "published_date": "2026-12-26"
         },
         "id": "2D",
         "direction": "down",
-        "row": 2,
-        "col": 5,
-        "clue": "Horse in fine shape over 600m on outer sand at Bengaluru."
+        "row": 1,
+        "col": 6,
+        "clue": "Costliest purchase in IPL history"
       },
       {
-        "answer": "MALAVIKA",
-        "topic": "entertainment",
+        "answer": "GOA",
+        "topic": "sports",
         "source": {
-          "title": "Dancer Sandhya Udupa unveils the unseen face of Kaikeyi",
-          "url": "https://www.thehindu.com/entertainment/dance/sandhya-udupa-unveils-the-unseen-face-of-kaikeyi/article71844771.ece",
+          "title": "IPL 2026 Auction: How talent scouting is transforming player selection",
+          "url": "https://www.thehindu.com/sport/cricket/ipl-2026-auction-talent-scouting-player-selection/article71857357.ece",
           "published_date": "2026-12-26"
         },
         "id": "3D",
         "direction": "down",
-        "row": 2,
-        "col": 7,
-        "clue": "Dance guru whose name appears alongside Sandhya in the Kaikeyi article."
+        "row": 1,
+        "col": 9,
+        "clue": "State where the IPL mini-auction was held"
       },
       {
-        "answer": "HARYANA",
-        "topic": "current_affairs",
+        "answer": "KARNATAKA",
+        "topic": "sports",
         "source": {
-          "title": "Congress takes organisation beyond block level in Haryana for the first time",
-          "url": "https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece",
+          "title": "Shreyanka Patil hits 31 runs in an over, sets world record in women’s List A cricket",
+          "url": "https://www.thehindu.com/sport/cricket/shreyanka-patil-hits-31-runs-in-an-over-sets-world-record-in-womens-list-a-cricket/article71858475.ece",
           "published_date": "2026-12-26"
         },
         "id": "4A",
         "direction": "across",
         "row": 3,
         "col": 1,
-        "clue": "Rao Narender Singh leads the Pradesh Congress Committee in this state."
-      },
-      {
-        "answer": "DHENUKA",
-        "topic": "entertainment",
-        "source": {
-          "title": "An interesting mix of ragas and kritis marked Vasudha Ravi's concert at Mudhra's 2026 Margazhi festival",
-          "url": "https://www.thehindu.com/entertainment/music/vasudha-ravi-mudhra-concert-review-dhenuka-raga-elaboration/article71848689.ece",
-          "published_date": "2026-12-26"
-        },
-        "id": "5D",
-        "direction": "down",
-        "row": 3,
-        "col": 9,
-        "clue": "Raga differing from Thodi only in kakalinishada swara, per the concert review."
-      },
-      {
-        "answer": "KOLKATA",
-        "topic": "entertainment",
-        "source": {
-          "title": "‘King’: Siddharth Anand to remove Durga Puja scene from Shah Rukh Khan starrer",
-          "url": "https://www.thehindu.com/entertainment/movies/king-siddharth-anand-to-remove-durga-puja-scene-from-shah-rukh-khan-starrer/article71858789.ece",
-          "published_date": "2026-12-26"
-        },
-        "id": "6A",
-        "direction": "across",
-        "row": 5,
-        "col": 1,
-        "clue": "Indian city where the Durga Puja Pandal scene in King was set."
+        "clue": "State Shreyanka Patil represents in domestic cricket"
       },
       {
         "answer": "KOCHI",
@@ -106,58 +92,72 @@
           "url": "https://www.thehindu.com/news/national/kerala/kumbh-mela-viral-stars-partner-arrested-in-keralam-jumps-from-apartment-window-to-evade-arrest/article71858976.ece",
           "published_date": "2026-12-26"
         },
-        "id": "7A",
-        "direction": "across",
-        "row": 7,
-        "col": 1,
-        "clue": "Aluva is located near this city where the arrest occurred."
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 8,
+        "clue": "Major Kerala city near Aluva where an arrest took place."
       },
       {
-        "answer": "GAJUWAKA",
+        "answer": "MOHALI",
         "topic": "current_affairs",
         "source": {
-          "title": "CMRF emerged as a lifeline to economically disadvantaged families, says Palla Srinivasa Rao",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/cmrf-emerged-as-a-lifeline-to-economically-disadvantaged-families-says-palla-srinivasa-rao/article71859171.ece",
+          "title": "CBI conducts searches at 13 locations in alleged corruption case involving Punjab CM’s aide",
+          "url": "https://www.thehindu.com/news/national/punjab/cbi-conducts-searches-at-13-locations-in-alleged-corruption-case-involving-punjab-cms-aide/article71859264.ece",
           "published_date": "2026-12-26"
         },
-        "id": "8A",
+        "id": "6A",
+        "direction": "across",
+        "row": 7,
+        "col": 3,
+        "clue": "Punjab city where a commercial plotted colony licence was allegedly granted irregularly."
+      },
+      {
+        "answer": "HOGWARTS",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Harry Potter and the Philosopher’s Stone’ premiere review: A charming but somewhat needless adaptation",
+          "url": "https://www.thehindu.com/entertainment/movies/harry-potterand-the-philosophers-stonepremiere-review-a-charming-but-somewhat-needless-adaptation/article71858668.ece",
+          "published_date": "2026-12-26"
+        },
+        "id": "7A",
         "direction": "across",
         "row": 9,
         "col": 2,
-        "clue": "Constituency of TDP State president Palla Srinivasa Rao."
+        "clue": "School of Witchcraft and Wizardry"
       }
     ]
   },
   "features": {
+    "1A": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
     "1D": {
-      "in_headline": true,
+      "in_headline": false,
       "clue_level": "easy"
     },
     "2D": {
-      "in_headline": true,
+      "in_headline": false,
       "clue_level": "easy"
     },
     "3D": {
       "in_headline": false,
-      "clue_level": "hard"
+      "clue_level": "easy"
     },
     "4A": {
-      "in_headline": true,
-      "clue_level": "hard"
+      "in_headline": false,
+      "clue_level": "easy"
     },
     "5D": {
       "in_headline": false,
-      "clue_level": "hard"
+      "clue_level": "easy"
     },
     "6A": {
-      "in_headline": true,
+      "in_headline": false,
       "clue_level": "easy"
     },
     "7A": {
-      "in_headline": false,
-      "clue_level": "hard"
-    },
-    "8A": {
       "in_headline": false,
       "clue_level": "easy"
     }

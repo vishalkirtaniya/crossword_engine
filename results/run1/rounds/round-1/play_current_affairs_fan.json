@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "5D",
+      "guess": "LARSEN"
+    },
+    {
+      "word": "6A",
+      "guess": "META"
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": "POST"
+    },
+    {
+      "word": "8A",
+      "guess": "CHENNAIAN"
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": "ROHITSH"
+    },
+    {
+      "word": "2D",
+      "guess": "SURESH"
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+}

@@ -91,10 +91,8 @@ class Strategy(FrozenModel):
     reason: str = ""
 
 
-class StrategyUpdate(DraftModel):
+class RuleUpdate(DraftModel):
     """What the reflector may propose after a round."""
 
-    hard_clue_share: float = Field(ge=0, le=1)
-    max_headline_answers: int = Field(ge=0, le=8)
     clue_rules: list[str] = Field(max_length=6)
     reason: str

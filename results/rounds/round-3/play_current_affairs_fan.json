@@ -2,38 +2,38 @@
   "persona": "current_affairs_fan",
   "attempts": [
     {
-      "word": "8A",
-      "guess": "RUPEE"
+      "word": "6A",
+      "guess": ""
     },
     {
-      "word": "2D",
-      "guess": "BANK"
-    },
-    {
-      "word": "5A",
-      "guess": "KARNATAKA"
-    },
-    {
-      "word": "3A",
+      "word": "4A",
       "guess": ""
     },
     {
       "word": "6D",
+      "guess": ""
+    },
+    {
+      "word": "3D",
       "guess": "ANIME"
     },
     {
-      "word": "4D",
+      "word": "2A",
       "guess": ""
     },
     {
       "word": "1D",
-      "guess": "KOLKATA"
+      "guess": "KENYA"
     },
     {
-      "word": "7A",
+      "word": "5D",
+      "guess": "SENSEX"
+    },
+    {
+      "word": "2D",
       "guess": ""
     }
   ],
   "gave_up": false,
-  "words_solved": 5
+  "words_solved": 2
 }

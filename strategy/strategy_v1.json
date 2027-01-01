@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "hard_clue_share": 0.5,
-  "max_headline_answers": 4,
+  "hard_clue_share": 0.25,
+  "max_headline_answers": 5,
   "topic_limits": {
     "sports": 3,
     "entertainment": 3,
@@ -9,42 +9,46 @@
     "other": 0
   },
   "clue_rules": [
+    "Prefer answers that appear in the headline or are widely known general knowledge rather than niche article details.",
+    "Write clues using broad descriptors instead of proper names so any reader can infer the answer without outside trivia.",
     "Keep each clue under 12 words.",
-    "Name the event or person so the clue makes sense on its own."
+    "Avoid answers that require knowing a specific person, team, or production house mentioned only in the story.",
+    "Test clues across reader types so at least five of eight answers are solved by each.",
+    "Replace vague or overly specific references with clear, standalone definitions."
   ],
   "solve_counts": {
-    "own/easy/body": [
+    "other/easy/body": [
+      2,
+      6
+    ],
+    "own/hard/headline": [
+      3,
+      3
+    ],
+    "other/hard/headline": [
+      2,
+      6
+    ],
+    "own/easy/headline": [
+      0,
+      1
+    ],
+    "own/hard/body": [
       1,
+      1
+    ],
+    "own/easy/body": [
+      3,
       3
     ],
     "other/hard/body": [
       0,
       2
     ],
-    "own/easy/headline": [
-      1,
-      1
-    ],
-    "other/easy/body": [
-      1,
-      4
-    ],
-    "other/hard/headline": [
-      0,
-      5
-    ],
-    "own/hard/headline": [
-      2,
-      3
-    ],
-    "own/hard/body": [
-      0,
-      1
-    ],
     "other/easy/headline": [
       0,
-      1
+      2
     ]
   },
-  "reason": "All three readers solved 1-2 words, well below the target of 5-6, so the puzzle is too hard; keep settings unchanged and only monitor next round before adjusting."
+  "reason": "Average solved 3.7. Current affairs fan solved only two answers, and several misses came from clues tied to niche article details or proper names rather than general knowledge."
 }

@@ -2,19 +2,31 @@
   "persona": "entertainment_fan",
   "attempts": [
     {
-      "word": "1D",
+      "word": "2D",
       "guess": "HOMBALE"
     },
     {
+      "word": "5D",
+      "guess": "MUMBAI"
+    },
+    {
       "word": "8A",
-      "guess": "UMAYPURAM"
+      "guess": "AKKA"
     },
     {
       "word": "3D",
+      "guess": "AMSTERDAM"
+    },
+    {
+      "word": "7A",
+      "guess": "META"
+    },
+    {
+      "word": "4D",
       "guess": ""
     },
     {
-      "word": "2D",
+      "word": "1A",
       "guess": ""
     },
     {
@@ -22,6 +34,6 @@
       "guess": ""
     }
   ],
-  "gave_up": true,
-  "words_solved": 1
+  "gave_up": false,
+  "words_solved": 5
 }

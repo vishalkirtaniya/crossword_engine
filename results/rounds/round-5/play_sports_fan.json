@@ -2,30 +2,38 @@
   "persona": "sports_fan",
   "attempts": [
     {
-      "word": "1D",
-      "guess": "GIACOMO"
-    },
-    {
-      "word": "3D",
+      "word": "2D",
       "guess": ""
     },
     {
-      "word": "2D",
-      "guess": "KABALI"
+      "word": "3D",
+      "guess": "GOA"
     },
     {
-      "word": "6A",
+      "word": "1A",
       "guess": ""
     },
     {
       "word": "4A",
-      "guess": ""
+      "guess": "KARNATAKA"
+    },
+    {
+      "word": "7A",
+      "guess": "HOGWARTS"
     },
     {
       "word": "5D",
-      "guess": ""
+      "guess": "KOCHI"
+    },
+    {
+      "word": "6A",
+      "guess": "CHANDI"
+    },
+    {
+      "word": "1D",
+      "guess": "SCAR"
     }
   ],
-  "gave_up": true,
-  "words_solved": 2
+  "gave_up": false,
+  "words_solved": 5
 }

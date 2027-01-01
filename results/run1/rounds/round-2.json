@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##N####M#",
+    "AXAR###E#",
+    "X#V####L#",
+    "I#O#G##B#",
+    "SURGE##O#",
+    "##I#M##U#",
+    "#TAMIL#R#",
+    "####N##N#",
+    "##BRIDGE#"
+  ],
+  "words": [
+    {
+      "answer": "NAVORIA",
+      "topic": "entertainment",
+      "source": {
+        "title": "The many worlds of Chimbudeven: On ‘Navoria’ and reviving forgotten genres",
+        "url": "https://www.thehindu.com/entertainment/movies/chimbudeven-interview-navoria-vemal-clint-eastwood-irumbukkottai-murattu-singam-imsai-arasan-24am-pulikesi/article71866312.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "clue": "Chimbudeven’s upcoming fantasy action-comedy releasing January 1, 2027."
+    },
+    {
+      "answer": "MELBOURNE",
+      "topic": "sports",
+      "source": {
+        "title": "Australia stages a 2nd-innings comeback vs New Zealand in the 3rd Test at the MCG",
+        "url": "https://www.thehindu.com/sport/cricket/australia-stages-a-2nd-innings-comeback-vs-new-zealand-in-the-3rd-test-at-the-mcg/article71867945.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "clue": "Australian city hosting the third Test at the MCG."
+    },
+    {
+      "answer": "AXAR",
+      "topic": "sports",
+      "source": {
+        "title": "Team India showcases its firepower in whitewash",
+        "url": "https://www.thehindu.com/sport/cricket/team-india-showcases-its-firepower-in-whitewash/article71866048.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "clue": "India spinner joint-leading wicket-taker in the Sri Lanka T20I series."
+    },
+    {
+      "answer": "AXIS",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FinMin asks public sector banks to step up cyber vigilance, review response plans",
+        "url": "https://www.thehindu.com/business/Economy/finmin-asks-public-sector-banks-to-step-up-cyber-vigilance-review-response-plans/article71866481.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "clue": "Private lender named in cyber attack list."
+    },
+    {
+      "answer": "GEMINI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
+        "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "clue": "AI models named Hydrogen and Carbon in cloud breach."
+    },
+    {
+      "answer": "SURGE",
+      "topic": "sports",
+      "source": {
+        "title": "Bengaluru track: Surge Phoenix, Surge Quantum, Born To Rise, Kiss Of Grey and Emphatic shine",
+        "url": "https://www.thehindu.com/sport/races/bengaluru-track-surge-phoenix-surge-quantum-born-to-rise-kiss-of-grey-and-emphatic-shine/article71868673.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "clue": "Word beginning the names of two horses that shone during Tuesday morning exercise."
+    },
+    {
+      "answer": "TAMIL",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How is drought declared in India",
+        "url": "https://www.thehindu.com/sci-tech/energy-and-environment/drought-declaration-2026-tamil-nadu-gujarat-karnataka-explained/article71868234.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "clue": "State facing 29% northeast monsoon rainfall shortfall."
+    },
+    {
+      "answer": "BRIDGE",
+      "topic": "entertainment",
+      "source": {
+        "title": "What gives the veena its distinctive tone?",
+        "url": "https://www.thehindu.com/entertainment/music/veena-making-craftsmanship-science-behind-its-sound/article71864170.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "clue": "Veena part through which string vibration enters the resonator."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "AXAR"
+        },
+        {
+          "word": "2D",
+          "guess": "MELBOURNE"
+        },
+        {
+          "word": "5A",
+          "guess": "SURGE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "NAVORIA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "HDFC"
+        },
+        {
+          "word": "2D",
+          "guess": "MELBOURNE"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "HYDROC"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "6A",
+          "guess": "TAMIL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "SPIN"
+        },
+        {
+          "word": "2D",
+          "guess": "MELBOURNE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "HORSE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

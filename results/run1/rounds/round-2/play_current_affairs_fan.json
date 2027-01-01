@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "4D",
+      "guess": "GEMINI"
+    },
+    {
+      "word": "6A",
+      "guess": "TAMIL"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "3A",
+      "guess": "SPIN"
+    },
+    {
+      "word": "2D",
+      "guess": "MELBOURNE"
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "5A",
+      "guess": "HORSE"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

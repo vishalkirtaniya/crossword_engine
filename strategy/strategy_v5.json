@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "hard_clue_share": 0.5,
-  "max_headline_answers": 4,
+  "hard_clue_share": 0.0,
+  "max_headline_answers": 8,
   "topic_limits": {
     "sports": 3,
     "entertainment": 3,
@@ -9,42 +9,46 @@
     "other": 0
   },
   "clue_rules": [
+    "Prefer answers that appear in the headline or are widely known general knowledge rather than niche article details.",
+    "Write clues using broad descriptors instead of proper names so any reader can infer the answer without outside trivia.",
     "Keep each clue under 12 words.",
-    "Name the event or person so the clue makes sense on its own."
+    "Avoid answers that require knowing a specific person, team, or production house mentioned only in the story.",
+    "Test clues across reader types so at least five of eight answers are solved by each.",
+    "Exclude answers that fewer than four readers can solve from pilot testing."
   ],
   "solve_counts": {
-    "own/easy/body": [
-      6,
-      9
-    ],
-    "other/hard/body": [
-      4,
-      21
-    ],
-    "own/easy/headline": [
-      10,
-      11
-    ],
     "other/easy/body": [
-      5,
-      15
-    ],
-    "other/hard/headline": [
-      1,
-      17
+      21,
+      45
     ],
     "own/hard/headline": [
-      7,
-      9
+      4,
+      4
     ],
-    "own/hard/body": [
-      7,
+    "other/hard/headline": [
+      2,
+      8
+    ],
+    "own/easy/headline": [
+      6,
       11
     ],
+    "own/hard/body": [
+      1,
+      2
+    ],
+    "own/easy/body": [
+      19,
+      23
+    ],
+    "other/hard/body": [
+      0,
+      4
+    ],
     "other/easy/headline": [
-      8,
-      21
+      7,
+      19
     ]
   },
-  "reason": "Scores were 2, 3, and 3, all below target, so the puzzle was too hard; no specific setting change is clearly supported, so keep settings unchanged."
+  "reason": "Average solved 3.7. Readers missed niche proper nouns such as PATHIRANA and MOHALI, while broad general-knowledge entries like SCAR and HOGWARTS were solved by all three, confirming that headline or widely known answers and non-proper-name clues best meet the five-of-eight target."
 }

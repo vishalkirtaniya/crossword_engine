@@ -2,38 +2,38 @@
   "persona": "current_affairs_fan",
   "attempts": [
     {
-      "word": "5A",
-      "guess": "BAIL"
-    },
-    {
-      "word": "6A",
-      "guess": "THERMAL"
-    },
-    {
-      "word": "2D",
-      "guess": ""
+      "word": "7A",
+      "guess": "META"
     },
     {
       "word": "1A",
-      "guess": "MONTER"
+      "guess": "SPACE"
     },
     {
       "word": "3D",
       "guess": ""
     },
     {
-      "word": "1D",
+      "word": "2D",
       "guess": ""
     },
     {
-      "word": "7A",
-      "guess": "STADIUM"
+      "word": "4D",
+      "guess": "PAKISTAN"
     },
     {
-      "word": "4A",
-      "guess": "TISRAA"
+      "word": "8A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": "ASSASSIN"
+    },
+    {
+      "word": "5A",
+      "guess": ""
     }
   ],
-  "gave_up": true,
-  "words_solved": 2
+  "gave_up": false,
+  "words_solved": 4
 }

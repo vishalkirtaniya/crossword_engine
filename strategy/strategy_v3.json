@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "hard_clue_share": 0.5,
-  "max_headline_answers": 4,
+  "hard_clue_share": 0.0,
+  "max_headline_answers": 7,
   "topic_limits": {
     "sports": 3,
     "entertainment": 3,
@@ -9,42 +9,46 @@
     "other": 0
   },
   "clue_rules": [
+    "Prefer answers that appear in the headline or are widely known general knowledge rather than niche article details.",
+    "Write clues using broad descriptors instead of proper names so any reader can infer the answer without outside trivia.",
     "Keep each clue under 12 words.",
-    "Name the event or person so the clue makes sense on its own."
+    "Avoid answers that require knowing a specific person, team, or production house mentioned only in the story.",
+    "Test clues across reader types so at least five of eight answers are solved by each.",
+    "Exclude answers that fewer than three readers can solve from pilot testing."
   ],
   "solve_counts": {
-    "own/easy/body": [
-      4,
-      7
-    ],
-    "other/hard/body": [
-      3,
-      10
-    ],
-    "own/easy/headline": [
-      5,
-      5
-    ],
     "other/easy/body": [
       5,
-      12
-    ],
-    "other/hard/headline": [
-      1,
       13
     ],
     "own/hard/headline": [
+      4,
+      4
+    ],
+    "other/hard/headline": [
+      2,
+      8
+    ],
+    "own/easy/headline": [
       6,
-      7
+      11
     ],
     "own/hard/body": [
-      3,
-      5
+      1,
+      2
+    ],
+    "own/easy/body": [
+      7,
+      7
+    ],
+    "other/hard/body": [
+      0,
+      4
     ],
     "other/easy/headline": [
-      5,
-      9
+      7,
+      19
     ]
   },
-  "reason": "Scores were 8, 5, and 5; one reader solved all 8, so the puzzle was slightly too easy overall, but since two readers hit the target and no settings change is clearly supported, keep settings unchanged."
+  "reason": "Average solved 2.7. Readers missed niche article details and proper-name clues, so answers must be limited to headline words or common knowledge."
 }

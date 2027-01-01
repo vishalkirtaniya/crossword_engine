@@ -2,38 +2,22 @@
   "persona": "sports_fan",
   "attempts": [
     {
-      "word": "3A",
-      "guess": "APHELION"
-    },
-    {
-      "word": "7A",
-      "guess": "ZARIYA"
-    },
-    {
-      "word": "8A",
-      "guess": "RUPEE"
+      "word": "2D",
+      "guess": "PRIDE"
     },
     {
       "word": "1D",
-      "guess": "KOLKATA"
-    },
-    {
-      "word": "2D",
-      "guess": "BANK"
+      "guess": ""
     },
     {
       "word": "6D",
-      "guess": "ANIME"
+      "guess": "TURF"
     },
     {
-      "word": "5A",
-      "guess": "KARNATAKA"
-    },
-    {
-      "word": "4D",
-      "guess": "JAPAN"
+      "word": "6A",
+      "guess": ""
     }
   ],
-  "gave_up": false,
-  "words_solved": 8
+  "gave_up": true,
+  "words_solved": 1
 }

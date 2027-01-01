@@ -25,7 +25,14 @@ CLUES = {
 
 def ask(model, material: str, answer: str, clue: str) -> str:
     """Return the guess for one clue, or a short note on why there is none."""
-    word = {"id": "1A", "answer": answer, "clue": clue, "direction": "across", "row": 1, "col": 1}
+    word = {
+        "id": "1A",
+        "answer": answer,
+        "clue": clue,
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+    }
     user = f"{material}\n\nOPEN CLUES\n{clue_line(word, {})}\n\nYOUR EARLIER ATTEMPTS\nnone"
     try:
         text = _reply_text(model.invoke([("system", SYSTEM_PROMPT), ("human", user)]))
