@@ -1,0 +1,129 @@
+{
+  "puzzle_id": "draft-2026-12-30",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##J######",
+    "FINCHER##",
+    "E#U######",
+    "R##S#S##V",
+    "R##A#E##E",
+    "ALTMAN##E",
+    "R##S#S##N",
+    "INDONESIA",
+    "###N#X###"
+  ],
+  "words": [
+    {
+      "answer": "JNU",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
+        "url": "https://www.thehindu.com/news/cities/Delhi/jnu-student-found-dead-with-head-injury-at-barak-hostel-police-probe-under-way/article71872087.ece",
+        "published_date": "2026-12-30"
+      },
+      "clue": "Barak Hostel at this Delhi university was the scene of a murder probe.",
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3
+    },
+    {
+      "answer": "FINCHER",
+      "topic": "entertainment",
+      "source": {
+        "title": "The summer of 1977 changed Hollywood forever, and Cliff Booth was there to see it",
+        "url": "https://www.thehindu.com/entertainment/movies/the-further-misadventures-of-cliff-booth-quentin-tarantino-david-fincher-summer-of-1977-hollywood/article71867657.ece",
+        "published_date": "2026-12-30"
+      },
+      "clue": "Filmmaker behind the Cliff Booth spin-off set in 1977 Hollywood.",
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1
+    },
+    {
+      "answer": "FERRARI",
+      "topic": "entertainment",
+      "source": {
+        "title": "Inside The Hill, Hyderabad’s new multi-level luxury and art destination",
+        "url": "https://www.thehindu.com/entertainment/art/inside-the-hill-hyderabads-new-multi-level-luxury-and-art-destination/article71851765.ece",
+        "published_date": "2026-12-30"
+      },
+      "clue": "488 Pista housed in Gallery de Automobile's first unit at The Hill.",
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1
+    },
+    {
+      "answer": "SAMSON",
+      "topic": "sports",
+      "source": {
+        "title": "It has been a rollercoaster ride for India in sport in 2026",
+        "url": "https://www.thehindu.com/sport/it-has-been-a-rollercoaster-ride-for-india-in-sport-in-2026/article71872548.ece",
+        "published_date": "2026-12-30"
+      },
+      "clue": "Player whose knock helped India beat New Zealand in the T20 World Cup final",
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 4
+    },
+    {
+      "answer": "SENSEX",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Stock markets rebound sharply in early trade amid easing crude oil prices, foreign fund inflows",
+        "url": "https://www.thehindu.com/business/Industry/stock-markets-rebound-sharply-in-early-trade-amid-easing-crude-oil-prices-foreign-fund-inflows/article71871329.ece",
+        "published_date": "2026-12-30"
+      },
+      "clue": "This 30-share BSE index jumped to 82,746.84 on Wednesday.",
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 6
+    },
+    {
+      "answer": "VEENA",
+      "topic": "entertainment",
+      "source": {
+        "title": "Influences and imagination define Jayanthi Kumaresh’s veena artistry",
+        "url": "https://www.thehindu.com/entertainment/music/jayanthi-kumaresh-veena-concert-review-music-academy-rtp-nattakurinji/article71871992.ece",
+        "published_date": "2026-12-30"
+      },
+      "clue": "Instrument whose vocabulary Jayanthi Kumaresh has consistently expanded.",
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9
+    },
+    {
+      "answer": "ALTMAN",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Leaders of top AI companies set to testify before U.S. Congress in February as security fears grow",
+        "url": "https://www.thehindu.com/sci-tech/technology/leaders-of-top-ai-companies-set-to-testify-before-us-congress-in-february-as-security-fears-grow/article71870155.ece",
+        "published_date": "2026-12-30"
+      },
+      "clue": "OpenAI chief called for federal oversight of AI in a social media post.",
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1
+    },
+    {
+      "answer": "INDONESIA",
+      "topic": "sports",
+      "source": {
+        "title": "Women’s cricket in 2026: Triumph, transition and trailblazing performances",
+        "url": "https://www.thehindu.com/sport/cricket/womens-cricket-in-2026-triumph-transition-and-trailblazing-performances/article71863842.ece",
+        "published_date": "2026-12-30"
+      },
+      "clue": "Debutant at the Women's T20 Asia Cup hosted by the UAE",
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1
+    }
+  ]
+}

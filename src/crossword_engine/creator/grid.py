@@ -96,7 +96,11 @@ def total_score(words):
 # WHY only build: can_place runs hundreds of thousands of times and would flood the log.
 @log_call
 def build(
-    candidates, score=total_score, topic_limits=TOPIC_LIMITS, beam_width=BEAM_WIDTH
+    candidates,
+    score=total_score,
+    topic_limits=TOPIC_LIMITS,
+    beam_width=BEAM_WIDTH,
+    accept=lambda chosen, new: True,
 ):
     """Return {"grid": [...], "words": [...]} or None if no 8 words fit.
 
@@ -107,7 +111,7 @@ def build(
     beam = [
         (put({}, c["answer"], 0, 0, "across"), [(c, 0, 0, "across")], 0)
         for c in pool
-        if topic_limits.get(c["topic"], 0)
+        if topic_limits.get(c["topic"], 0) and accept([], c)
     ]
     for _ in range(WORDS - 1):
         grown = {}
@@ -117,6 +121,9 @@ def build(
             for c in pool:
                 answer = c["answer"]
                 if topics.count(c["topic"]) >= topic_limits.get(c["topic"], 0):
+                    continue
+                # WHY a hook: the strategy can limit mixes without changing the search.
+                if not accept([p[0] for p in placed], c):
                     continue
                 # WHY: WICKET and WICKETS in one puzzle is dull and gives one away.
                 if any(answer in other or other in answer for other in used):

@@ -48,3 +48,41 @@ class Play(FrozenModel):
     attempts: list[Attempt]
     gave_up: bool
     words_solved: int = Field(ge=0, le=8)
+
+
+class CandidateDraft(DraftModel):
+    article: int = Field(description="Number of the article the answer comes from")
+    answer: str
+    evidence: str = Field(
+        description="Sentence copied from that article, containing the answer"
+    )
+    easy_clue: str
+    hard_clue: str
+
+    @field_validator("answer")
+    @classmethod
+    def _capitals(cls, value: str) -> str:
+        return value.upper()  # length and letters are filtered in code, item by item
+
+
+class CandidateList(DraftModel):
+    candidates: list[CandidateDraft]
+
+
+class Verdict(DraftModel):
+    id: int
+    supported: bool
+
+
+class VerdictList(DraftModel):
+    verdicts: list[Verdict]
+
+
+class Strategy(FrozenModel):
+    """Everything the creator may change between rounds."""
+
+    version: int = Field(ge=0)
+    hard_clue_share: float = Field(ge=0, le=1)
+    max_headline_answers: int = Field(ge=0, le=8)
+    topic_limits: dict[str, int]
+    clue_rules: list[str]

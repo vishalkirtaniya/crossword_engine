@@ -11,9 +11,8 @@ from crossword_engine.config import settings
 
 logger = logging.getLogger(__name__)
 
-FAST_ROLES = {
-    "player"
-}  # no "thinking": faster, and a casual reader does not deliberate
+# WHY no "thinking" for these: it is slow and can use up the whole reply allowance.
+FAST_ROLES = {"player", "creator"}
 
 # WHY shared: the provider's limit covers the whole account, not one model object.
 _limiter = InMemoryRateLimiter(
@@ -39,7 +38,7 @@ class CallLogger(BaseCallbackHandler):
 
 
 def model_name_for(role: str) -> str:
-    return os.getenv(f"MODEL_{role.upper()}") or settings.DEFAULT_MODEL
+    return os.getenv(f"{role.upper()}_MODEL") or settings.DEFAULT_MODEL
 
 
 def _extra_body(role: str) -> dict:

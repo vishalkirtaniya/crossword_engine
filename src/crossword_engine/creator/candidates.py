@@ -1,0 +1,144 @@
+"""Turn one day's articles into checked candidate answers.
+
+WHY the split: the model suggests and writes, code decides what is allowed in.
+"""
+
+import logging
+import re
+
+from crossword_engine.creator.checks import answer_ok, clue_leaks, grounded
+from crossword_engine.logging_utils import log_call
+from crossword_engine.schemas import CandidateList, Strategy, VerdictList
+from crossword_engine.structured import invoke_structured
+
+logger = logging.getLogger(__name__)
+
+MAX_ARTICLE_CHARS = 3000  # WHY: news leads with the key facts, and prompts stay small
+MAX_CLUE_CHARS = 90
+TARGET_PER_TOPIC = 10  # enough choice for the grid builder
+PROPOSE_ROUNDS = 2
+# WHY: these are in every article and make dull answers.
+DULL = {
+    "THE",
+    "AND",
+    "FOR",
+    "SAID",
+    "ALSO",
+    "TODAY",
+    "YEAR",
+    "NEWS",
+    "WEDNESDAY",
+    "THURSDAY",
+}
+
+PROPOSE_PROMPT = """You set crossword clues from today's news.
+From the numbered articles, suggest 14 answers. Each answer is ONE word of 3 to 9 letters that
+appears in its article: a name, place or concrete noun that a reader would enjoy guessing.
+For each give: the article number, a sentence copied word for word from that article that
+contains the answer, an easy clue and a hard clue. Both clues must be true according to that
+article, must stand alone, and must not contain the answer.
+{rules}
+Reply with JSON only:
+{{"candidates": [{{"article": 1, "answer": "...", "evidence": "...",
+"easy_clue": "...", "hard_clue": "..."}}]}}"""
+
+VERIFY_PROMPT = """You check crossword clues. For each item, say whether BOTH clues are supported
+by the evidence and fit the answer. Do not use outside knowledge to fill gaps.
+Reply with JSON only: {"verdicts": [{"id": 0, "supported": true}]}"""
+
+
+def _words(text: str) -> str:
+    return " " + " ".join(re.findall(r"\w+", text.casefold())) + " "
+
+
+def problem(draft, articles: list[dict], used: set[str]) -> str | None:
+    """Why a candidate is rejected, or None if it is usable."""
+    if not 1 <= draft.article <= len(articles):
+        return "unknown article"
+    article = articles[draft.article - 1]
+    source = f"{article['title']}. {article['text']}"
+    if not answer_ok(draft.answer) or draft.answer in DULL:
+        return "answer unusable"
+    if draft.answer in used:
+        return "duplicate"
+    if not grounded(draft.answer, source):
+        return "answer not in article"
+    # WHY: a made-up "quote" is the clearest sign of a made-up clue.
+    if _words(draft.evidence) not in _words(source) or not grounded(
+        draft.answer, draft.evidence
+    ):
+        return "evidence not in article"
+    for clue in (draft.easy_clue, draft.hard_clue):
+        if not clue or len(clue) > MAX_CLUE_CHARS or clue_leaks(clue, draft.answer):
+            return "bad clue"
+    return None
+
+
+def _candidate(draft, article: dict) -> dict:
+    return {
+        "answer": draft.answer,
+        "topic": article["topic"],  # WHY from the article: the creator cannot relabel
+        "easy_clue": draft.easy_clue,
+        "hard_clue": draft.hard_clue,
+        "evidence": draft.evidence,
+        "in_headline": grounded(draft.answer, article["title"]),
+        "source": {
+            "title": article["title"],
+            "url": article["url"],
+            "published_date": article["published_date"],
+        },
+    }
+
+
+def verify(candidates: list[dict], model) -> list[dict]:
+    """A second pass that drops clues the evidence does not support."""
+    if not candidates:
+        return []
+    user = "\n\n".join(
+        f"id {i}\nanswer: {c['answer']}\nevidence: {c['evidence']}\n"
+        f"easy: {c['easy_clue']}\nhard: {c['hard_clue']}"
+        for i, c in enumerate(candidates)
+    )
+    reply = invoke_structured(model, VERIFY_PROMPT, user, VerdictList)
+    # WHY keep only explicit yes: a skipped item has not been checked.
+    approved = {v.id for v in reply.verdicts if v.supported}
+    return [c for i, c in enumerate(candidates) if i in approved]
+
+
+@log_call
+def propose(pool: list[dict], strategy: Strategy, model) -> list[dict]:
+    rules = "\n".join(f"- {rule}" for rule in strategy.clue_rules)
+    system = PROPOSE_PROMPT.format(rules=rules)
+    found, used = [], set()
+    # WHY one topic at a time: smaller prompts, and no topic gets crowded out.
+    for topic in sorted({a["topic"] for a in pool}):
+        articles = [a for a in pool if a["topic"] == topic]
+        listing = "\n\n".join(
+            f"ARTICLE {n}: {a['title']}\n{a['text'][:MAX_ARTICLE_CHARS]}"
+            for n, a in enumerate(articles, 1)
+        )
+        good = []
+        for _ in range(PROPOSE_ROUNDS):
+            taken = f"\n\nDo not repeat: {', '.join(sorted(used))}" if used else ""
+            reply = invoke_structured(model, system, listing + taken, CandidateList)
+            fresh, rejected = [], {}
+            for draft in reply.candidates:
+                why = problem(draft, articles, used)
+                if why:
+                    rejected[why] = rejected.get(why, 0) + 1
+                    continue
+                used.add(draft.answer)
+                fresh.append(_candidate(draft, articles[draft.article - 1]))
+            checked = verify(fresh, model)
+            good += checked
+            logger.info(
+                "%s: %d usable, %d unsupported, rejected %s",
+                topic,
+                len(checked),
+                len(fresh) - len(checked),
+                rejected,
+            )
+            if len(good) >= TARGET_PER_TOPIC:
+                break
+        found += good
+    return found
