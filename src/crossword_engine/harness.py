@@ -55,13 +55,14 @@ def usable_days(store) -> list[str]:
 
 
 def plan_rounds(root: Path, store) -> list[str]:
-    """Fix which day each round uses. New days are only ever added at the end."""
+    """Fix which day each round uses. A day, once planned, never moves."""
     path = root / "results" / "plan.json"
     plan = read_json(path) if path.exists() else {"days": [], "player": player_fingerprint()}
     if plan["player"] != player_fingerprint():
         raise RuntimeError("the player changed since round 1; restore it or restart all rounds")
-    last = plan["days"][-1] if plan["days"] else ""
-    plan["days"] += [d for d in usable_days(store) if d > last][: ROUNDS - len(plan["days"])]
+    # WHY any unused day: a backfilled older day is as good for learning as a newer one.
+    unused = [d for d in usable_days(store) if d not in plan["days"]]
+    plan["days"] += unused[: ROUNDS - len(plan["days"])]
     write_json(path, plan)
     return plan["days"]
 

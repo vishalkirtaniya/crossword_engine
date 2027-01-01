@@ -54,6 +54,13 @@ class HarnessTests(unittest.TestCase):
             # each round: 3 + 4 + 6 blank attempts
             self.assertEqual(sum(tried for _, tried in last["solve_counts"].values()), 65)
             self.assertEqual(last["hard_clue_share"], 0)
+            plan = root / "results" / "plan.json"
+            saved = harness.read_json(plan)
+            # an older day saved later must still fill a free round
+            harness.write_json(plan, {**saved, "days": saved["days"][2:]})
+            self.assertEqual(harness.plan_rounds(root, store)[:3], saved["days"][2:])
+            self.assertIn("2026-11-01", harness.plan_rounds(root, store))
+            harness.write_json(plan, saved)
             calls = Blank.calls
             harness.run(root, store, Creator(), Blank())
             self.assertEqual(Blank.calls, calls)
