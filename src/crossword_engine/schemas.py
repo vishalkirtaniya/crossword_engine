@@ -86,3 +86,15 @@ class Strategy(FrozenModel):
     max_headline_answers: int = Field(ge=0, le=8)
     topic_limits: dict[str, int]
     clue_rules: list[str]
+    # learned from play logs; empty in version 0
+    solve_counts: dict[str, list[int]] = Field(default_factory=dict)
+    reason: str = ""
+
+
+class StrategyUpdate(DraftModel):
+    """What the reflector may propose after a round."""
+
+    hard_clue_share: float = Field(ge=0, le=1)
+    max_headline_answers: int = Field(ge=0, le=8)
+    clue_rules: list[str] = Field(max_length=6)
+    reason: str

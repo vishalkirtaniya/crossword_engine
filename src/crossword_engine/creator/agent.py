@@ -12,6 +12,7 @@ from pathlib import Path
 from crossword_engine.creator import grid
 from crossword_engine.creator.candidates import propose
 from crossword_engine.creator.checks import format_errors
+from crossword_engine.creator.optimizer import make_score
 from crossword_engine.logging_utils import log_call, setup_logging
 from crossword_engine.models import get_chat_model
 from crossword_engine.news.ingest import Store, load_pool
@@ -49,6 +50,7 @@ def build_puzzle(
     for limit in range(strategy.max_headline_answers, grid.WORDS + 1):
         built = grid.build(
             candidates,
+            score=make_score(strategy),
             topic_limits=strategy.topic_limits,
             accept=lambda chosen, new: not new["in_headline"]
             or sum(w["in_headline"] for w in chosen) < limit,
