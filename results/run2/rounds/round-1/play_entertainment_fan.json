@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": "HOMBALE"
+    },
+    {
+      "word": "5D",
+      "guess": "MUMBAI"
+    },
+    {
+      "word": "8A",
+      "guess": "AKKA"
+    },
+    {
+      "word": "3D",
+      "guess": "AMSTERDAM"
+    },
+    {
+      "word": "7A",
+      "guess": "META"
+    },
+    {
+      "word": "4D",
+      "guess": ""
+    },
+    {
+      "word": "1A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

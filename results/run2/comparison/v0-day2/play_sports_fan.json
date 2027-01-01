@@ -1,0 +1,35 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "4D",
+      "guess": "ROSARIO"
+    },
+    {
+      "word": "6A",
+      "guess": "HIMACHAL"
+    },
+    {
+      "word": "4A",
+      "guess": "RUPEE"
+    },
+    {
+      "word": "5A",
+      "guess": "INSTAGRAM"
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "1A",
+      "guess": "PASS"
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 3
+}

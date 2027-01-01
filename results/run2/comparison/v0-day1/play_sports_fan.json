@@ -1,0 +1,31 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "8A",
+      "guess": "JHARKHAND"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "6D",
+      "guess": "LADAKH"
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": "MUMB"
+    },
+    {
+      "word": "5A",
+      "guess": ""
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+}

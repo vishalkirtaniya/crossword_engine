@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "5A",
+      "guess": "BAIL"
+    },
+    {
+      "word": "6A",
+      "guess": "THERMAL"
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "1A",
+      "guess": "MONTER"
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": "STADIUM"
+    },
+    {
+      "word": "4A",
+      "guess": "TISRAA"
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+}

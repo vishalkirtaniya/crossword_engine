@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "2A",
+      "guess": "PIANO"
+    },
+    {
+      "word": "6D",
+      "guess": "COIR"
+    },
+    {
+      "word": "3D",
+      "guess": "ANIME"
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": "SENSEX"
+    },
+    {
+      "word": "1D",
+      "guess": "KENYA"
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": "SUBSIDIES"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "3D",
+      "guess": "AMSTERDAM"
+    },
+    {
+      "word": "4D",
+      "guess": "PRANAV"
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "1A",
+      "guess": "AHMEDABAD"
+    },
+    {
+      "word": "7A",
+      "guess": "META"
+    },
+    {
+      "word": "5D",
+      "guess": "METROP"
+    },
+    {
+      "word": "8A",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+}

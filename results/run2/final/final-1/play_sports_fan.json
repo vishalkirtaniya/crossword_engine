@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "6D",
+      "guess": "GOA"
+    },
+    {
+      "word": "3A",
+      "guess": "META"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": "HORSES"
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "1A",
+      "guess": "KAPI"
+    },
+    {
+      "word": "4D",
+      "guess": "TRADE"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

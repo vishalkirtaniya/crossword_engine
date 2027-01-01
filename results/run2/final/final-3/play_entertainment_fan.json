@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "4D",
+      "guess": "SAVERI"
+    },
+    {
+      "word": "5D",
+      "guess": "GHATAM"
+    },
+    {
+      "word": "7A",
+      "guess": "BATTERY"
+    },
+    {
+      "word": "1A",
+      "guess": "CRUDE"
+    },
+    {
+      "word": "5A",
+      "guess": "GOAL"
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "3D",
+      "guess": "BUS"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+}

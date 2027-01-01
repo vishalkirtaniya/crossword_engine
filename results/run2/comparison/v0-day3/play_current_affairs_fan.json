@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "8A",
+      "guess": "UREA"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": "THOMAS"
+    },
+    {
+      "word": "6A",
+      "guess": "KOBA"
+    },
+    {
+      "word": "3A",
+      "guess": "SIDDHAR"
+    },
+    {
+      "word": "2D",
+      "guess": "CHENNAI"
+    },
+    {
+      "word": "4D",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 2
+}

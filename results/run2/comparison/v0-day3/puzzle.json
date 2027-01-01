@@ -1,0 +1,232 @@
+{
+  "puzzle_id": "v0-day3",
+  "news_date": "2026-12-21",
+  "grid": [
+    "M#####C##",
+    "BADSHAH#R",
+    "A###O#E#O",
+    "P##AMAN#D",
+    "P###B#N#R",
+    "E###ADANI",
+    "####L#I##",
+    "##UREA###",
+    "#########"
+  ],
+  "words": [
+    {
+      "answer": "MBAPPE",
+      "topic": "sports",
+      "source": {
+        "title": "How technology transformed football at FIFA World Cup 2026",
+        "url": "https://www.thehindu.com/sport/football/how-technology-transformed-football-at-fifa-world-cup-2026/article71813213.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "clue": "Frenchman won Golden Boot at World Cup 2026."
+    },
+    {
+      "answer": "CHENNAI",
+      "topic": "entertainment",
+      "source": {
+        "title": "The changing relationship of the diaspora with the Chennai Music Season",
+        "url": "https://www.thehindu.com/entertainment/music/carnatic-music-us-diaspora-chennai-december-season/article71830992.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "clue": "City hosting the Margazhi Music and Dance Festival."
+    },
+    {
+      "answer": "BADSHAH",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Yeto Ka Naay’ teaser: Hombale Films-backed film explores Mumbai’s Marathi hip-hop culture",
+        "url": "https://www.thehindu.com/entertainment/movies/yeto-ka-naay-teaser-hombale-films-backed-film-explores-mumbais-marathi-hip-hop-culture/article71840829.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "clue": "Artist questioning the protagonists about their track title in the teaser."
+    },
+    {
+      "answer": "HOMBALE",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Yeto Ka Naay’ teaser: Hombale Films-backed film explores Mumbai’s Marathi hip-hop culture",
+        "url": "https://www.thehindu.com/entertainment/movies/yeto-ka-naay-teaser-hombale-films-backed-film-explores-mumbais-marathi-hip-hop-culture/article71840829.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "clue": "Banner making its foray into Marathi cinema with Yeto Ka Naay."
+    },
+    {
+      "answer": "RODRI",
+      "topic": "sports",
+      "source": {
+        "title": "How technology transformed football at FIFA World Cup 2026",
+        "url": "https://www.thehindu.com/sport/football/how-technology-transformed-football-at-fifa-world-cup-2026/article71813213.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "clue": "FIFA World Cup 2026 Golden Ball recipient who captained Spain."
+    },
+    {
+      "answer": "AMAN",
+      "topic": "sports",
+      "source": {
+        "title": "Aman, Antim may take different route to Zagreb Ranking Series",
+        "url": "https://www.thehindu.com/sport/aman-antim-may-take-different-route-to-zagreb-ranking-series/article71840498.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "clue": "Olympic bronze medallist wrestler in men's 61kg non-Olympic category."
+    },
+    {
+      "answer": "ADANI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Adani Group denies plans for new airline with IndiGo co-founder Rakesh Gangwal",
+        "url": "https://www.thehindu.com/business/Industry/adani-group-denies-plans-for-new-airline-with-indigo-co-founder-rakesh-gangwal/article71841332.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "clue": "Group seeking waiver of airline stake clauses in airport agreements"
+    },
+    {
+      "answer": "UREA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Government seeks Lok Sabha nod to spend additional ₹1.1 lakh crore, mostly on subsidies",
+        "url": "https://www.thehindu.com/business/government-seeks-lok-sabha-nod-to-spend-additional-11-lakh-crore-mostly-on-subsidies/article71841146.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "clue": "Fertiliser subsidy getting ₹26,036.97 crore extra"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RODRI"
+        },
+        {
+          "word": "1D",
+          "guess": "MBAPPE"
+        },
+        {
+          "word": "6A",
+          "guess": "AMAN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "CHENNAI"
+        },
+        {
+          "word": "3A",
+          "guess": "BADSHAH"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "COALA"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "UREA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "THOMAS"
+        },
+        {
+          "word": "6A",
+          "guess": "KOBA"
+        },
+        {
+          "word": "3A",
+          "guess": "SIDDHAR"
+        },
+        {
+          "word": "2D",
+          "guess": "CHENNAI"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 2
+    }
+  ]
+}

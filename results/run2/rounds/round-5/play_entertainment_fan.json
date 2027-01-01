@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "1D",
+      "guess": "SCAR"
+    },
+    {
+      "word": "7A",
+      "guess": "HOGWARTS"
+    },
+    {
+      "word": "1A",
+      "guess": ""
+    },
+    {
+      "word": "3D",
+      "guess": "CHD"
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": "KOCHI"
+    },
+    {
+      "word": "4A",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

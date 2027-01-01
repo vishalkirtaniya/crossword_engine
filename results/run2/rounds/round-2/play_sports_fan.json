@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": "LANGER"
+    },
+    {
+      "word": "7A",
+      "guess": "DELIVR"
+    },
+    {
+      "word": "1A",
+      "guess": "BANK"
+    },
+    {
+      "word": "3D",
+      "guess": "MINING"
+    },
+    {
+      "word": "6A",
+      "guess": "PETITION"
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": "BABBBI"
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 4
+}

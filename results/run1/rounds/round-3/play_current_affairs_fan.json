@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "8A",
+      "guess": "RUPEE"
+    },
+    {
+      "word": "2D",
+      "guess": "BANK"
+    },
+    {
+      "word": "5A",
+      "guess": "KARNATAKA"
+    },
+    {
+      "word": "3A",
+      "guess": ""
+    },
+    {
+      "word": "6D",
+      "guess": "ANIME"
+    },
+    {
+      "word": "4D",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": "KOLKATA"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

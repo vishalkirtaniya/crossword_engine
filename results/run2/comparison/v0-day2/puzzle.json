@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "v0-day2",
+  "news_date": "2026-12-17",
+  "grid": [
+    "SLAM#####",
+    "E#####H#P",
+    "R#RUPEE#A",
+    "V#O###A#L",
+    "INSTAGRAM",
+    "F#A###T##",
+    "Y#R######",
+    "#BILASPUR",
+    "##O######"
+  ],
+  "words": [
+    {
+      "answer": "SLAM",
+      "topic": "entertainment",
+      "source": {
+        "title": "Important extra chance",
+        "url": "https://www.thehindu.com/entertainment/goren-bridge-important-extra-chance/article71817464.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "clue": "Small bridge contract reached when North signed off in four spades."
+    },
+    {
+      "answer": "SERVIFY",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Apple launches new repair programs in India",
+        "url": "https://www.thehindu.com/sci-tech/technology/apple-launches-new-repair-programs-in-india/article71828111.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "clue": "Company running trustedspareparts.com for Apple parts"
+    },
+    {
+      "answer": "HEART",
+      "topic": "entertainment",
+      "source": {
+        "title": "Important extra chance",
+        "url": "https://www.thehindu.com/entertainment/goren-bridge-important-extra-chance/article71817464.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "clue": "Suit whose finesse South took advantage of as an extra chance."
+    },
+    {
+      "answer": "PALM",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mridangam exponent Umayalpuram Sivaraman on testing AI, challenging it and correcting it.",
+        "url": "https://www.thehindu.com/entertainment/music/umayalpuram-sivaraman-artificial-intelligence-carnatic-music/article71822553.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "clue": "Surface on which AI lyrics appeared on screen."
+    },
+    {
+      "answer": "RUPEE",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rupee settles 15 paise lower at 92.28 against U.S. dollar",
+        "url": "https://www.thehindu.com/business/markets/rupee-settles-15-paise-lower-at-9228-against-us-dollar/article71826894.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "clue": "Indian currency falling against the U.S. dollar"
+    },
+    {
+      "answer": "ROSARIO",
+      "topic": "sports",
+      "source": {
+        "title": "Rosario shines",
+        "url": "https://www.thehindu.com/sport/races/rosario-shines/article71827045.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "clue": "Horse that moved impressively over 1800m on inner sand."
+    },
+    {
+      "answer": "INSTAGRAM",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta launches teen safety controls for Instagram, Facebook in U.S.",
+        "url": "https://www.thehindu.com/sci-tech/technology/meta-launches-teen-safety-controls-for-instagram-facebook-in-us/article71825578.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "clue": "Meta app getting teen scroll-break reminders"
+    },
+    {
+      "answer": "BILASPUR",
+      "topic": "sports",
+      "source": {
+        "title": "Shabad - smashing it on the court and off it too",
+        "url": "https://www.thehindu.com/sport/shabad-smashing-it-on-the-court-and-off-it-too/article71827291.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "clue": "Place where Shabad Gautam hails from, in Himachal Pradesh."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ROSARIO"
+        },
+        {
+          "word": "6A",
+          "guess": "HIMACHAL"
+        },
+        {
+          "word": "4A",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "5A",
+          "guess": "INSTAGRAM"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": "PASS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": "PASS"
+        },
+        {
+          "word": "3D",
+          "guess": "PALM"
+        },
+        {
+          "word": "4A",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "5A",
+          "guess": "INSTAGRAM"
+        },
+        {
+          "word": "6A",
+          "guess": "HIMACHAL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "5A",
+          "guess": "INSTAGRAM"
+        },
+        {
+          "word": "1D",
+          "guess": "SERVIFY"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": "SQUE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

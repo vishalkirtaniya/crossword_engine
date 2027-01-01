@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-21",
+  "grid": [
+    "#CRUDE###",
+    "B#A###S##",
+    "U#S#GOAL#",
+    "SMITH#V##",
+    "##K#A#E##",
+    "#BATTERY#",
+    "##S#A#I##",
+    "####M####",
+    "#########"
+  ],
+  "words": [
+    {
+      "answer": "CRUDE",
+      "topic": "current_affairs",
+      "source": {
+        "title": "OMCs lose ₹88,153 crore on petrol, diesel sales in eight months",
+        "url": "https://www.thehindu.com/business/Economy/omcs-lose-88153-crore-on-petrol-diesel-sales-in-eight-months/article71841604.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "clue": "Unrefined oil"
+    },
+    {
+      "answer": "RASIKAS",
+      "topic": "entertainment",
+      "source": {
+        "title": "The changing relationship of the diaspora with the Chennai Music Season",
+        "url": "https://www.thehindu.com/entertainment/music/carnatic-music-us-diaspora-chennai-december-season/article71830992.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "clue": "Carnatic music listeners from abroad"
+    },
+    {
+      "answer": "BUS",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HRTC drivers withdraw strike after management assures to revoke suspension of four colleagues",
+        "url": "https://www.thehindu.com/news/national/himachal-pradesh/hrtc-drivers-withdraw-strike-after-management-assures-to-revoke-suspension-of-four-colleagues/article71840479.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "clue": "Public road vehicle"
+    },
+    {
+      "answer": "SAVERI",
+      "topic": "entertainment",
+      "source": {
+        "title": "Imagination anchored in classicism at Carnatic vocalist Sandeep Narayan’s concert",
+        "url": "https://www.thehindu.com/entertainment/music/imagination-anchored-in-classicism-at-carnatic-vocalist-sandeep-narayans-concert/article71841123.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "clue": "Raga of the centrepiece ragam-tanam-pallavi"
+    },
+    {
+      "answer": "GOAL",
+      "topic": "sports",
+      "source": {
+        "title": "How technology transformed football at FIFA World Cup 2026",
+        "url": "https://www.thehindu.com/sport/football/how-technology-transformed-football-at-fifa-world-cup-2026/article71813213.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "clue": "What football players try to score"
+    },
+    {
+      "answer": "GHATAM",
+      "topic": "entertainment",
+      "source": {
+        "title": "Imagination anchored in classicism at Carnatic vocalist Sandeep Narayan’s concert",
+        "url": "https://www.thehindu.com/entertainment/music/imagination-anchored-in-classicism-at-carnatic-vocalist-sandeep-narayans-concert/article71841123.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "clue": "Percussion instrument played by Guruprasad"
+    },
+    {
+      "answer": "SMITH",
+      "topic": "sports",
+      "source": {
+        "title": "AUS vs NZ second Test: New Zealand beats Australia by 77 runs for its first Test win in Australia since 2011",
+        "url": "https://www.thehindu.com/sport/cricket/aus-vs-nz-second-test-new-zealand-beats-australia-by-77-runs-for-its-first-test-win-in-australia-since-2011/article71840512.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "clue": "Australian batsman who scored 61 runs"
+    },
+    {
+      "answer": "BATTERY",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Only 14% of end-of-life Li-ion batteries enter formal recycling: Mercedes-Benz-TERI report",
+        "url": "https://www.thehindu.com/business/Industry/only-14-of-end-of-life-li-ion-batteries-enter-formal-recycling-mercedes-benz-teri-report/article71841696.ece",
+        "published_date": "2026-12-21"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "clue": "Rechargeable power source in phones and EVs"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "GOAL"
+        },
+        {
+          "word": "6A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "BATTERY"
+        },
+        {
+          "word": "1A",
+          "guess": "CRUDE"
+        },
+        {
+          "word": "5D",
+          "guess": "GHETTO"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "SAVERI"
+        },
+        {
+          "word": "5D",
+          "guess": "GHATAM"
+        },
+        {
+          "word": "7A",
+          "guess": "BATTERY"
+        },
+        {
+          "word": "1A",
+          "guess": "CRUDE"
+        },
+        {
+          "word": "5A",
+          "guess": "GOAL"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "BUS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "WAUGH"
+        },
+        {
+          "word": "1A",
+          "guess": "CRUDE"
+        },
+        {
+          "word": "3D",
+          "guess": "BUS"
+        },
+        {
+          "word": "5A",
+          "guess": "GOAL"
+        },
+        {
+          "word": "5D",
+          "guess": "GUITAR"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "RAAGAMA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

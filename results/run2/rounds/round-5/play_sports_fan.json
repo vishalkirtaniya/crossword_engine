@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "3D",
+      "guess": "GOA"
+    },
+    {
+      "word": "1A",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": "KARNATAKA"
+    },
+    {
+      "word": "7A",
+      "guess": "HOGWARTS"
+    },
+    {
+      "word": "5D",
+      "guess": "KOCHI"
+    },
+    {
+      "word": "6A",
+      "guess": "CHANDI"
+    },
+    {
+      "word": "1D",
+      "guess": "SCAR"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

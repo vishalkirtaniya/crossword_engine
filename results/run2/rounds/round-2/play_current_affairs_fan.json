@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "1A",
+      "guess": "BANK"
+    },
+    {
+      "word": "3D",
+      "guess": "MINING"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": "COACHA"
+    },
+    {
+      "word": "5D",
+      "guess": "TRAILER"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

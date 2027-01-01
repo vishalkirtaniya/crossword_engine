@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-17",
+  "grid": [
+    "BILASPUR#",
+    "###P#A###",
+    "##SPOTIFY",
+    "###L#H#I#",
+    "##SERIAL#",
+    "#####R#M#",
+    "#LORCA###",
+    "#####N###",
+    "####FANG#"
+  ],
+  "words": [
+    {
+      "answer": "BILASPUR",
+      "topic": "sports",
+      "source": {
+        "title": "Shabad - smashing it on the court and off it too",
+        "url": "https://www.thehindu.com/sport/shabad-smashing-it-on-the-court-and-off-it-too/article71827291.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "clue": "Himachal town where the volleyball player hails from"
+    },
+    {
+      "answer": "APPLE",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Apple launches new repair programs in India",
+        "url": "https://www.thehindu.com/sci-tech/technology/apple-launches-new-repair-programs-in-india/article71828111.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "clue": "iPhone maker launches repair programs"
+    },
+    {
+      "answer": "PATHIRANA",
+      "topic": "sports",
+      "source": {
+        "title": "IPL mini auction: record bids... but domestic performers don’t find takers",
+        "url": "https://www.thehindu.com/sport/cricket/ipl-mini-auction-record-bids-but-domestic-performers-dont-find-takers/article71827140.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "clue": "Most expensive buy in IPL auction history"
+    },
+    {
+      "answer": "SPOTIFY",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Piracy database Anna’s Archive says it is locked out of servers and likely to “end”",
+        "url": "https://www.thehindu.com/sci-tech/technology/piracy-database-annas-archive-says-it-is-locked-out-of-servers-and-likely-to-end/article71825510.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "clue": "Music streaming platform pirated"
+    },
+    {
+      "answer": "FILM",
+      "topic": "entertainment",
+      "source": {
+        "title": "IFFK 2026 | A Fading Man movie review: A warm exploration of memory, love and ageing",
+        "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-a-fading-man-movie-review-a-warm-exploration-of-memory-love-and-ageing/article71827695.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "clue": "A Fading Man is one of these"
+    },
+    {
+      "answer": "SERIAL",
+      "topic": "entertainment",
+      "source": {
+        "title": "Telugu television producer Swetha Shine on acting, producing and building a career",
+        "url": "https://www.thehindu.com/entertainment/telugu-television-producer-swetha-shine-on-acting-producing-and-building-a-career/article71707224.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "clue": "Megha Sandesham is a daily one"
+    },
+    {
+      "answer": "LORCA",
+      "topic": "entertainment",
+      "source": {
+        "title": "IFFK 2026 | ‘La Bola Negra’ movie review: Powerful queer drama that pulses with life, poetry and the voices of the silenced across generations",
+        "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-la-bola-negra-movie-review-powerful-queer-drama-that-pulses-with-life-poetry-and-the-voices-of-the-silenced-across-generations/article71827341.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "clue": "Spanish poet whose work binds the film’s timelines"
+    },
+    {
+      "answer": "FANG",
+      "topic": "sports",
+      "source": {
+        "title": "Rosario shines",
+        "url": "https://www.thehindu.com/sport/races/rosario-shines/article71827045.ece",
+        "published_date": "2026-12-17"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "clue": "Horse that worked easy over 600 metres"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BILASPUR"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "APPLE"
+        },
+        {
+          "word": "5D",
+          "guess": "ODES"
+        },
+        {
+          "word": "7A",
+          "guess": "LORCA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "SPOTIFY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SLAB"
+        },
+        {
+          "word": "7A",
+          "guess": "LORCA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "APPLE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "SPOTIFY"
+        },
+        {
+          "word": "8A",
+          "guess": "PONY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "APPLE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "LORCA"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "SPOTIFY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

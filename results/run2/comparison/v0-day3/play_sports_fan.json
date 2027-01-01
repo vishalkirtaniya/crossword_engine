@@ -1,0 +1,31 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "5D",
+      "guess": "RODRI"
+    },
+    {
+      "word": "1D",
+      "guess": "MBAPPE"
+    },
+    {
+      "word": "6A",
+      "guess": "AMAN"
+    },
+    {
+      "word": "8A",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "3A",
+      "guess": ""
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 3
+}

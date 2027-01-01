@@ -1,0 +1,23 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": "PRIDE"
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "6D",
+      "guess": "TURF"
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 1
+}

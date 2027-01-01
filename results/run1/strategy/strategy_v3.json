@@ -1,0 +1,50 @@
+{
+  "version": 3,
+  "hard_clue_share": 0.5,
+  "max_headline_answers": 4,
+  "topic_limits": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 3,
+    "other": 0
+  },
+  "clue_rules": [
+    "Keep each clue under 12 words.",
+    "Name the event or person so the clue makes sense on its own."
+  ],
+  "solve_counts": {
+    "own/easy/body": [
+      4,
+      7
+    ],
+    "other/hard/body": [
+      3,
+      10
+    ],
+    "own/easy/headline": [
+      5,
+      5
+    ],
+    "other/easy/body": [
+      5,
+      12
+    ],
+    "other/hard/headline": [
+      1,
+      13
+    ],
+    "own/hard/headline": [
+      6,
+      7
+    ],
+    "own/hard/body": [
+      3,
+      5
+    ],
+    "other/easy/headline": [
+      5,
+      9
+    ]
+  },
+  "reason": "Scores were 8, 5, and 5; one reader solved all 8, so the puzzle was slightly too easy overall, but since two readers hit the target and no settings change is clearly supported, keep settings unchanged."
+}

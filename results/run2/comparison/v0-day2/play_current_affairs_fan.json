@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "4A",
+      "guess": "RUPEE"
+    },
+    {
+      "word": "5A",
+      "guess": "INSTAGRAM"
+    },
+    {
+      "word": "1D",
+      "guess": "SERVIFY"
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "1A",
+      "guess": "SQUE"
+    },
+    {
+      "word": "4D",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

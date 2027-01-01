@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "v0-day1",
+  "news_date": "2026-12-15",
+  "grid": [
+    "P####I###",
+    "U#VEENA##",
+    "N####F#P#",
+    "ELECTORAL",
+    "#A###S#T#",
+    "#DARCY#H#",
+    "#A###S#A#",
+    "#K#####A#",
+    "JHARKHAND"
+  ],
+  "words": [
+    {
+      "answer": "PUNE",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Plane carrying Union Minister Murlidhar Mohol makes emergency landing in Kolhapur after glitch",
+        "url": "https://www.thehindu.com/news/national/maharashtra/plane-carrying-union-minister-murlidhar-mohol-makes-emergency-landing-in-kolhapur-after-glitch/article71816886.ece",
+        "published_date": "2026-12-15"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "clue": "Maharashtra city where the minister's flight originated"
+    },
+    {
+      "answer": "INFOSYS",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Stock markets pare early gains on elevated domestic inflation reading, weak global trends",
+        "url": "https://www.thehindu.com/business/markets/stock-markets-india-us-trade-deal-talks-inflation-december-15-2026/article71816576.ece",
+        "published_date": "2026-12-15"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "clue": "IT firm among Sensex firms trading lower"
+    },
+    {
+      "answer": "VEENA",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tracing veteran vainika R.S. Jayalakshmi's journey in music and research",
+        "url": "https://www.thehindu.com/entertainment/music/carnatic-veena-vainika-musicologist-jayalakshmi-sangita-sampradaya-pradharshini/article71814428.ece",
+        "published_date": "2026-12-15"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "clue": "Instrument played by R.S. Jayalakshmi at her father’s store."
+    },
+    {
+      "answer": "PATHAAN",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘King’ trailer: A ruthless Shah Rukh Khan in Siddharth Anand’s action thriller",
+        "url": "https://www.thehindu.com/entertainment/movies/king-trailer-shah-rukh-khan-king-srk-suhana-khan-deepika-padukone-siddharth-anand-anil-kapoor/article71816912.ece",
+        "published_date": "2026-12-15"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "clue": "Prior collaboration before King, mentioned in trailer coverage."
+    },
+    {
+      "answer": "ELECTORAL",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Delhi court questions police inaction over complaint on Sonia Gandhi’s electoral roll entry before getting citizenship",
+        "url": "https://www.thehindu.com/news/national/sonia-gandhis-pre-citizenship-electoral-rolls-entry-case-police-say-cognisable-offence-made-out/article71816925.ece",
+        "published_date": "2026-12-15"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "clue": "1980 and 1983 rolls at the centre of the FIR demand against Sonia Gandhi."
+    },
+    {
+      "answer": "LADAKH",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Birds on Ice’: Sahil H. Shah’s new feature film is a deep dive into Ladakh’s ice-hockey culture",
+        "url": "https://www.thehindu.com/entertainment/movies/birds-on-ice-movie-2026-sahil-h-shah-ladakh-ice-hockey-culture/article71817274.ece",
+        "published_date": "2026-12-15"
+      },
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "clue": "Indian region where ice hockey culture is featured in Birds on Ice."
+    },
+    {
+      "answer": "DARCY",
+      "topic": "sports",
+      "source": {
+        "title": "New Star, Darcy and Invincible Force show out",
+        "url": "https://www.thehindu.com/sport/races/new-star-darcy-and-invincible-force-show-out/article71817954.ece",
+        "published_date": "2026-12-15"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "clue": "One of three horses that showed out on Tuesday morning."
+    },
+    {
+      "answer": "JHARKHAND",
+      "topic": "sports",
+      "source": {
+        "title": "Young talent in focus as the National women’s hockey begins with Jharkhand set to defend its crown",
+        "url": "https://www.thehindu.com/sport/hockey/young-talent-in-focus-as-the-national-womens-hockey-begins-with-jharkhand-set-to-defend-its-crown/article71817857.ece",
+        "published_date": "2026-12-15"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "clue": "Defending champion in the National women's hockey championship."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "JHARKHAND"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "LADAKH"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "MUMB"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "VEENA"
+        },
+        {
+          "word": "6D",
+          "guess": "LADAKH"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "PATHAAN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "MUMB"
+        },
+        {
+          "word": "7A",
+          "guess": "DRAFT"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "INFOSYS"
+        },
+        {
+          "word": "5A",
+          "guess": "ELECTORAL"
+        },
+        {
+          "word": "1D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "VEENA"
+        },
+        {
+          "word": "6D",
+          "guess": "LADAKH"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

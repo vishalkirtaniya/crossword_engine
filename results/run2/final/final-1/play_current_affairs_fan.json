@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "3A",
+      "guess": "META"
+    },
+    {
+      "word": "4D",
+      "guess": "TRADE"
+    },
+    {
+      "word": "6D",
+      "guess": "MUM"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": "TABLAA"
+    },
+    {
+      "word": "1A",
+      "guess": "RAGA"
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": "GRAZED"
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+}

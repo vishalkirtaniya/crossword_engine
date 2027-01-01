@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "1A",
+      "guess": "BILASPUR"
+    },
+    {
+      "word": "8A",
+      "guess": ""
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": "APPLE"
+    },
+    {
+      "word": "5D",
+      "guess": "ODES"
+    },
+    {
+      "word": "7A",
+      "guess": "LORCA"
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": "SPOTIFY"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+}

@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": "INFOSYS"
+    },
+    {
+      "word": "5A",
+      "guess": "ELECTORAL"
+    },
+    {
+      "word": "1D",
+      "guess": "PUNE"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "3A",
+      "guess": "VEENA"
+    },
+    {
+      "word": "6D",
+      "guess": "LADAKH"
+    },
+    {
+      "word": "8A",
+      "guess": ""
+    },
+    {
+      "word": "4D",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

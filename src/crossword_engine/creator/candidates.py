@@ -33,15 +33,23 @@ DULL = {
 # WHY: year-end roundups are dated today but retell old events.
 ROUNDUP = re.compile(r"\bin 20\d\d\b|year[- ]end|look(ing)? back|rewind", re.IGNORECASE)
 
-PROPOSE_PROMPT = """You set crossword clues from today's news.
+PROPOSE_PROMPT = """You set crossword clues from today's news for casual readers. Most of them
+have NOT read the article: they saw only its headline, and they know everyday facts.
 From the numbered articles, suggest 14 answers. Each answer is ONE word of 3 to 9 letters that
-appears in its article: a name, place or concrete noun that a reader would enjoy guessing.
+appears in its article: a well-known name, place or concrete noun that a reader would enjoy
+guessing. Skip obscure people, local names, horse names, and words that are only part of a
+longer name (such as NEW from New Delhi).
 For each give: the article number, a sentence copied word for word from that article that
-contains the answer, an easy clue and a hard clue. Both clues must be true according to that
-article, must stand alone, and must not contain the answer.
-Each clue must point to one answer only. If someone or something else in the article also
-fits, say what sets the answer apart.
-Never use stories about death, violence or abuse.
+contains the answer, an easy clue and a hard clue.
+Every clue must:
+- say what kind of thing the answer is (a city, a company, a sport term);
+- add a well-known fact or the headline's topic, so a reader can work the answer out;
+- point to one answer only, and stand alone without "the film", "the team" or "the report";
+- be true according to the article or to very common knowledge, and not contain the answer.
+Too vague: "A city in Asia." Needs the article: "Venue named in the third paragraph."
+Good: "Japanese capital that hosted the 2020 Olympics."
+The hard clue is less direct than the easy one, but still solvable without the article.
+Never use card-game columns, or stories about death, violence or abuse.
 {rules}
 Reply with JSON only:
 {{"candidates": [{{"article": 1, "answer": "...", "evidence": "...",
@@ -49,7 +57,9 @@ Reply with JSON only:
 
 VERIFY_PROMPT = """You check crossword clues. For each item, say whether BOTH clues are supported
 by the evidence and fit the answer. Say false if another name or thing in the evidence
-fits a clue just as well. Do not use outside knowledge to fill gaps.
+fits a clue just as well, or if a clue is so vague that many unrelated words would fit it.
+A clue may add a very common fact (such as a country's capital). Do not accept other claims
+that the evidence does not show.
 Reply with JSON only: {"verdicts": [{"id": 0, "supported": true}]}"""
 
 
@@ -70,9 +80,7 @@ def problem(draft, articles: list[dict], used: set[str]) -> str | None:
     if not grounded(draft.answer, source):
         return "answer not in article"
     # WHY: a made-up "quote" is the clearest sign of a made-up clue.
-    if _words(draft.evidence) not in _words(source) or not grounded(
-        draft.answer, draft.evidence
-    ):
+    if _words(draft.evidence) not in _words(source) or not grounded(draft.answer, draft.evidence):
         return "evidence not in article"
     for clue in (draft.easy_clue, draft.hard_clue):
         if not clue or len(clue) > MAX_CLUE_CHARS or clue_leaks(clue, draft.answer):
@@ -121,7 +129,12 @@ def propose(pool: list[dict], strategy: Strategy, model) -> list[dict]:
     # WHY one topic at a time: smaller prompts, and no topic gets crowded out.
     for topic in sorted({a["topic"] for a in pool}):
         articles = [
-            a for a in pool if a["topic"] == topic and not ROUNDUP.search(a["title"])
+            a
+            for a in pool
+            if a["topic"] == topic
+            and not ROUNDUP.search(a["title"])
+            # WHY: racing reports are lists of horse names nobody can guess.
+            and "/sport/races/" not in a["url"]
         ]
         if not articles:
             continue

@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": "WAUGH"
+    },
+    {
+      "word": "1A",
+      "guess": "CRUDE"
+    },
+    {
+      "word": "3D",
+      "guess": "BUS"
+    },
+    {
+      "word": "5A",
+      "guess": "GOAL"
+    },
+    {
+      "word": "5D",
+      "guess": "GUITAR"
+    },
+    {
+      "word": "4D",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": "RAAGAMA"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

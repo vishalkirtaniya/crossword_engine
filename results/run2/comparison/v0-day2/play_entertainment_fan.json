@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "1A",
+      "guess": "PASS"
+    },
+    {
+      "word": "3D",
+      "guess": "PALM"
+    },
+    {
+      "word": "4A",
+      "guess": "RUPEE"
+    },
+    {
+      "word": "5A",
+      "guess": "INSTAGRAM"
+    },
+    {
+      "word": "6A",
+      "guess": "HIMACHAL"
+    },
+    {
+      "word": "4D",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

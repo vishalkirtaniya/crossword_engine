@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "1A",
+      "guess": "KAPI"
+    },
+    {
+      "word": "3A",
+      "guess": "META"
+    },
+    {
+      "word": "6A",
+      "guess": "GHATAM"
+    },
+    {
+      "word": "6D",
+      "guess": "GUA"
+    },
+    {
+      "word": "4D",
+      "guess": "TRADE"
+    },
+    {
+      "word": "7A",
+      "guess": "SEATTLE"
+    },
+    {
+      "word": "2D",
+      "guess": "IMPACT"
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+}

@@ -1,0 +1,165 @@
+{
+  "puzzle": {
+    "puzzle_id": "final-1",
+    "news_date": "2026-12-15",
+    "grid": [
+      "#KAPI####",
+      "####META#",
+      "H###P#R##",
+      "O#GHATAM#",
+      "R#O#C#D##",
+      "SEATTLE##",
+      "E########",
+      "S########",
+      "#########"
+    ],
+    "words": [
+      {
+        "answer": "KAPI",
+        "topic": "entertainment",
+        "source": {
+          "title": "Bharat Sundar impresses with spontaneity at Soulfest 2026",
+          "url": "https://www.thehindu.com/entertainment/music/bharat-sundar-soulfest-2026-carnatic-concert-review/article71817120.ece",
+          "published_date": "2026-12-15"
+        },
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2,
+        "clue": "Carnatic raga featured in the main alapana"
+      },
+      {
+        "answer": "IMPACT",
+        "topic": "sports",
+        "source": {
+          "title": "Track Work",
+          "url": "https://www.thehindu.com/sport/races/horse-racing/article71818256.ece",
+          "published_date": "2026-12-15"
+        },
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "clue": "Horse name in track work"
+      },
+      {
+        "answer": "META",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Florida joins states investigating Meta's Muse AI agent over privacy concerns",
+          "url": "https://www.thehindu.com/sci-tech/technology/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns/article71816445.ece",
+          "published_date": "2026-12-15"
+        },
+        "id": "3A",
+        "direction": "across",
+        "row": 2,
+        "col": 5,
+        "clue": "Company that owns Facebook and Instagram"
+      },
+      {
+        "answer": "TRADE",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Indian and U.S. industry bodies hail trade deal, point to sectoral, State-wise benefits",
+          "url": "https://www.thehindu.com/business/Industry/indian-and-us-industry-bodies-hail-trade-deal-point-to-sectoral-state-wise-benefits/article71817548.ece",
+          "published_date": "2026-12-15"
+        },
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 7,
+        "clue": "Buying and selling of goods between countries"
+      },
+      {
+        "answer": "HORSES",
+        "topic": "sports",
+        "source": {
+          "title": "Track Work",
+          "url": "https://www.thehindu.com/sport/races/horse-racing/article71818256.ece",
+          "published_date": "2026-12-15"
+        },
+        "id": "5D",
+        "direction": "down",
+        "row": 3,
+        "col": 1,
+        "clue": "Animals exercised on sand tracks"
+      },
+      {
+        "answer": "GHATAM",
+        "topic": "entertainment",
+        "source": {
+          "title": "Ranjani and Gayatri navigated intricate rhythmic structures and demanding melodic terrain without compromising lyrical clarity",
+          "url": "https://www.thehindu.com/entertainment/music/ranjani-gayatri-concert-sri-thyaga-brahma-gana-sabha/article71817753.ece",
+          "published_date": "2026-12-15"
+        },
+        "id": "6A",
+        "direction": "across",
+        "row": 4,
+        "col": 3,
+        "clue": "Percussion instrument played by Krishna Kumar"
+      },
+      {
+        "answer": "GOA",
+        "topic": "sports",
+        "source": {
+          "title": "IPL auction 2027 live streaming: Where to watch mini-auction on TV, OTT",
+          "url": "https://www.thehindu.com/sport/cricket/ipl-2027-auction-schedule-venue-team-wise-purse-where-to-watch/article71813520.ece",
+          "published_date": "2026-12-15"
+        },
+        "id": "6D",
+        "direction": "down",
+        "row": 4,
+        "col": 3,
+        "clue": "Venue of IPL 2027 mini-auction"
+      },
+      {
+        "answer": "SEATTLE",
+        "topic": "current_affairs",
+        "source": {
+          "title": "New York becomes second U.S. city to ban personalised pricing",
+          "url": "https://www.thehindu.com/sci-tech/technology/new-york-becomes-second-us-city-to-ban-personalised-pricing/article71816434.ece",
+          "published_date": "2026-12-15"
+        },
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "clue": "US city"
+      }
+    ]
+  },
+  "features": {
+    "1A": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "2D": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "3A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "4D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "5D": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "6A": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "6D": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "7A": {
+      "in_headline": false,
+      "clue_level": "easy"
+    }
+  }
+}

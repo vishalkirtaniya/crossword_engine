@@ -1,0 +1,31 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": "CHENNAI"
+    },
+    {
+      "word": "3A",
+      "guess": "BADSHAH"
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    },
+    {
+      "word": "4D",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": "COALA"
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+}

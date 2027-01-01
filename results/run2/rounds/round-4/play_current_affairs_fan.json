@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "7A",
+      "guess": "META"
+    },
+    {
+      "word": "1A",
+      "guess": "SPACE"
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "4D",
+      "guess": "PAKISTAN"
+    },
+    {
+      "word": "8A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": "ASSASSIN"
+    },
+    {
+      "word": "5A",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+}

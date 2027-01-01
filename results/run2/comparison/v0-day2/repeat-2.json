@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "4D",
+        "guess": "ROSARIO"
+      },
+      {
+        "word": "6A",
+        "guess": "HIMACHAL"
+      },
+      {
+        "word": "4A",
+        "guess": "RUPEE"
+      },
+      {
+        "word": "1A",
+        "guess": "BIDD"
+      },
+      {
+        "word": "5A",
+        "guess": "INSTAGRAM"
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 3
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "1D",
+        "guess": "APPLESP"
+      },
+      {
+        "word": "2D",
+        "guess": "CLUBS"
+      },
+      {
+        "word": "1A",
+        "guess": "PASS"
+      },
+      {
+        "word": "3D",
+        "guess": "PALM"
+      },
+      {
+        "word": "4A",
+        "guess": "RUPEE"
+      },
+      {
+        "word": "5A",
+        "guess": "INSTAGRAM"
+      },
+      {
+        "word": "6A",
+        "guess": "HIMACHAL"
+      },
+      {
+        "word": "4D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 3
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "4A",
+        "guess": "RUPEE"
+      },
+      {
+        "word": "6A",
+        "guess": "HIMACHAL"
+      },
+      {
+        "word": "5A",
+        "guess": "INSTAGRAM"
+      },
+      {
+        "word": "1D",
+        "guess": "SERVIFY"
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      },
+      {
+        "word": "1A",
+        "guess": "SQUE"
+      },
+      {
+        "word": "4D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 3
+  }
+]

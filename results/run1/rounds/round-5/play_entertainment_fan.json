@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": "DHENUKA"
+    },
+    {
+      "word": "6A",
+      "guess": "KOLKATA"
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": "KOCHI"
+    },
+    {
+      "word": "8A",
+      "guess": "KALYANNA"
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

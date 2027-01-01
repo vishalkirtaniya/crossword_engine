@@ -1,0 +1,111 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "1A",
+        "guess": "BILASPUR"
+      },
+      {
+        "word": "8A",
+        "guess": "EVER"
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": "APPLE"
+      },
+      {
+        "word": "5D",
+        "guess": "ODES"
+      },
+      {
+        "word": "7A",
+        "guess": "ELISA"
+      },
+      {
+        "word": "6A",
+        "guess": ""
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 2
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "5D",
+        "guess": "SLAB"
+      },
+      {
+        "word": "7A",
+        "guess": "LORCA"
+      },
+      {
+        "word": "1A",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": "APPLE"
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      },
+      {
+        "word": "6A",
+        "guess": ""
+      },
+      {
+        "word": "8A",
+        "guess": "PONY"
+      },
+      {
+        "word": "4A",
+        "guess": "SPOTIFY"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 3
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "2D",
+        "guess": "APPLE"
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      },
+      {
+        "word": "5D",
+        "guess": ""
+      },
+      {
+        "word": "7A",
+        "guess": "FERNA"
+      },
+      {
+        "word": "8A",
+        "guess": "COLT"
+      },
+      {
+        "word": "6A",
+        "guess": ""
+      },
+      {
+        "word": "1A",
+        "guess": ""
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 1
+  }
+]

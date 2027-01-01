@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "5A",
+      "guess": "GOAL"
+    },
+    {
+      "word": "6A",
+      "guess": "SMITH"
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": "BATTERY"
+    },
+    {
+      "word": "1A",
+      "guess": "CRUDE"
+    },
+    {
+      "word": "5D",
+      "guess": "GHETTO"
+    },
+    {
+      "word": "4D",
+      "guess": ""
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 4
+}

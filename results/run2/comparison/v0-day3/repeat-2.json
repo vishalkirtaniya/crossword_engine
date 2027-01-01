@@ -1,0 +1,111 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "5D",
+        "guess": "RODRI"
+      },
+      {
+        "word": "1D",
+        "guess": "MBAPPE"
+      },
+      {
+        "word": "6A",
+        "guess": "AMAN"
+      },
+      {
+        "word": "8A",
+        "guess": "UREA"
+      },
+      {
+        "word": "3A",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": "CHENNAI"
+      },
+      {
+        "word": "4D",
+        "guess": ""
+      },
+      {
+        "word": "7A",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "2D",
+        "guess": "CHENNAI"
+      },
+      {
+        "word": "3A",
+        "guess": "BADSHAH"
+      },
+      {
+        "word": "5D",
+        "guess": ""
+      },
+      {
+        "word": "4D",
+        "guess": "HOMBALI"
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "7A",
+        "guess": "COALA"
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 2
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "7A",
+        "guess": "FERTI"
+      },
+      {
+        "word": "8A",
+        "guess": "UREA"
+      },
+      {
+        "word": "5D",
+        "guess": ""
+      },
+      {
+        "word": "1D",
+        "guess": "THOMAS"
+      },
+      {
+        "word": "6A",
+        "guess": "SATY"
+      },
+      {
+        "word": "3A",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": "CHENNAI"
+      },
+      {
+        "word": "4D",
+        "guess": "POSTERE"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 2
+  }
+]
