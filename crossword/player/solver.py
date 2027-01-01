@@ -10,9 +10,11 @@ giving up are rules, so the model must not be able to bend them.
 import argparse
 import hashlib
 import json
+import logging
 import re
 
 from crossword import llm
+from crossword.logs import log, log_call, setup
 from crossword.news.ingest import Store, load_pool
 from crossword.player.personas import PERSONAS, SYSTEM_PROMPT
 
@@ -43,6 +45,7 @@ def clue_line(word, revealed):
     return f"{word['id']} ({len(word['answer'])} letters) [{pattern}] {word['clue']}"
 
 
+@log_call(logging.DEBUG)
 def parse_reply(reply, open_ids):
     match = re.search(r"\{.*?\}", reply, re.DOTALL)
     try:
@@ -54,6 +57,7 @@ def parse_reply(reply, open_ids):
     return (word, guess) if word in open_ids else None
 
 
+@log_call()
 def play(puzzle, pool, persona, ask):
     """`ask(system, user)` returns the model's reply. Tests pass a fake one."""
     name, topic, limit = persona
@@ -75,6 +79,7 @@ def play(puzzle, pool, persona, ask):
             move = parse_reply(ask(SYSTEM_PROMPT, user), open_words)
             if move:
                 break
+            log.warning("%s: unusable reply, asking again", name)
         else:
             # WHY stop instead of counting a miss: a formatting fault is our bug,
             # and logging it as a miss would mislead the learning loop.
@@ -90,6 +95,8 @@ def play(puzzle, pool, persona, ask):
         else:
             streak += 1
             history.append(f"{word_id}: {guess or 'no answer'} (wrong)")
+        # WHY log each move: this is where you see how a persona actually plays.
+        log.info("%s: %s | miss streak %d/%d", name, history[-1], streak, limit)
 
     return {
         "persona": name,
@@ -109,6 +116,7 @@ def fingerprint(model):
 
 
 def main():
+    setup()
     parser = argparse.ArgumentParser()
     parser.add_argument("puzzle")
     parser.add_argument("--date", help="news day to read (default: the puzzle's)")

@@ -9,6 +9,7 @@ always give the same puzzle.
 """
 
 from crossword.creator.checks import answer_ok
+from crossword.logs import log_call, setup
 
 SIZE, WORDS = 9, 8
 BEAM_WIDTH = 200
@@ -92,6 +93,8 @@ def total_score(words):
     return sum(w.get("score", 0) for w in words)
 
 
+# WHY only build: can_place runs hundreds of thousands of times and would flood the log.
+@log_call()
 def build(
     candidates, score=total_score, topic_limits=TOPIC_LIMITS, beam_width=BEAM_WIDTH
 ):
@@ -168,6 +171,7 @@ def to_puzzle(placed):
 
 
 if __name__ == "__main__":
+    setup()
     demo = {
         "sports": "WICKET MEDAL CRICKET STADIUM CAPTAIN TENNIS",
         "entertainment": "TRAILER ALBUM ACTOR SINGER CINEMA CONCERT",

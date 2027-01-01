@@ -3,3 +3,5 @@ data/news/
 __pycache__/
 *.tmp
 .venv/
+.env
+*.log
