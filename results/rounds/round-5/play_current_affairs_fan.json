@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "8A",
+      "guess": "META"
+    },
+    {
+      "word": "3A",
+      "guess": "RBI"
+    },
+    {
+      "word": "2D",
+      "guess": "KRAFTON"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": "INDIA"
+    },
+    {
+      "word": "6D",
+      "guess": "FILM"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

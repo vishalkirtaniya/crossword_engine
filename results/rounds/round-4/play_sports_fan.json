@@ -1,0 +1,19 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "1A",
+      "guess": "IYER"
+    },
+    {
+      "word": "6D",
+      "guess": "KERALA"
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 0
+}

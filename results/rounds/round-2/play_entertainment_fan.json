@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "2A",
+      "guess": "GENEVA"
+    },
+    {
+      "word": "3D",
+      "guess": "VENICE"
+    },
+    {
+      "word": "4D",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": "KINDLE"
+    },
+    {
+      "word": "7A",
+      "guess": "KERALA"
+    },
+    {
+      "word": "5D",
+      "guess": "INDIA"
+    },
+    {
+      "word": "1D",
+      "guess": "INCEPTION"
+    },
+    {
+      "word": "4A",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

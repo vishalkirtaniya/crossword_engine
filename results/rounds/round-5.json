@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-07",
+  "grid": [
+    "###M##K##",
+    "###A##RBI",
+    "##INDIA##",
+    "###P##F#N",
+    "#F#R##T#O",
+    "LIVERPOOL",
+    "#L#E##N#A",
+    "#META###N",
+    "#########"
+  ],
+  "words": [
+    {
+      "answer": "MANPREET",
+      "topic": "sports",
+      "source": {
+        "title": "HIL mini auction: Manpreet and Jansen the costliest buys amidst a tumultuous build-up",
+        "url": "https://www.thehindu.com/sport/hockey/hil-mini-auction-manpreet-jansen-buy/article71787680.ece",
+        "published_date": "2026-12-07"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "clue": "Indian hockey player who was the costliest men's buy at the HIL mini auction."
+    },
+    {
+      "answer": "KRAFTON",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Krafton brings BGMI Air for memory-constraint smartphone users in India",
+        "url": "https://www.thehindu.com/sci-tech/technology/gadgets/krafton-brings-bgmi-air-for-memory-constraint-smartphone-users-in-india/article71787340.ece",
+        "published_date": "2026-12-07"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "clue": "South Korean gaming firm behind BGMI Air lite variant."
+    },
+    {
+      "answer": "RBI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rupee rises 14 paise to 92.89 against U.S. dollar in early trade",
+        "url": "https://www.thehindu.com/business/markets/rupee-rises-14-paise-to-9289-against-us-dollar-in-early-trade/article71785838.ece",
+        "published_date": "2026-12-07"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 7,
+      "clue": "India's central bank that hiked key policy rate by 50 basis points."
+    },
+    {
+      "answer": "INDIA",
+      "topic": "sports",
+      "source": {
+        "title": "IND vs SA ODI: Leg-spinner Rawat replaces injured left-arm spinner Vaishnavi",
+        "url": "https://www.thehindu.com/sport/cricket/ind-vs-sa-odi-leg-spinner-rawat-replaces-injured-left-arm-spinner-vaishnavi/article71785875.ece",
+        "published_date": "2026-12-07"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "clue": "Country whose women's cricket team Prema Rawat plays for"
+    },
+    {
+      "answer": "NOLAN",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The Odyssey’ leads Golden Globe nominations with nine",
+        "url": "https://www.thehindu.com/entertainment/golden-globe-awards-film-nominations-for-january-10/article71787589.ece",
+        "published_date": "2026-12-07"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "clue": "Director whose Odyssey leads the Golden Globe nominations with nine."
+    },
+    {
+      "answer": "FILM",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Makkal Kaavalan’ row: Controversy erupts over censoring Ambedkar’s name in Manikandan’s film",
+        "url": "https://www.thehindu.com/entertainment/movies/makkal-kaavalan-controversy-ambedkar-manikandan-censor-board-cbfc-pa-ranjith/article71786133.ece",
+        "published_date": "2026-12-07"
+      },
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "clue": "Motion picture whose lead actor's name was censored by the board."
+    },
+    {
+      "answer": "LIVERPOOL",
+      "topic": "sports",
+      "source": {
+        "title": "Jeff Bezos consortium given green light over purchase of Liverpool stake",
+        "url": "https://www.thehindu.com/sport/jeff-bezos-consortium-given-green-light-over-purchase-of-liverpool-stake/article71787570.ece",
+        "published_date": "2026-12-07"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "clue": "English football club whose stake was bought by Jeff Bezos consortium"
+    },
+    {
+      "answer": "META",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+        "url": "https://www.thehindu.com/sci-tech/technology/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year/article71785661.ece",
+        "published_date": "2026-12-07"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "clue": "Owner of Facebook and Instagram removing Australian teen accounts."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MANPREET"
+        },
+        {
+          "word": "7A",
+          "guess": "LIVERPOOL"
+        },
+        {
+          "word": "3A",
+          "guess": "RBI"
+        },
+        {
+          "word": "4A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "FILM"
+        },
+        {
+          "word": "8A",
+          "guess": "META"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "CBFC"
+        },
+        {
+          "word": "5D",
+          "guess": "NOLAN"
+        },
+        {
+          "word": "3A",
+          "guess": "RBI"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "3A",
+          "guess": "RBI"
+        },
+        {
+          "word": "2D",
+          "guess": "KRAFTON"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "6D",
+          "guess": "FILM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

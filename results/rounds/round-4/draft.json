@@ -1,0 +1,165 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-04",
+    "grid": [
+      "#####PANT",
+      "#W######I",
+      "#H######R",
+      "TAMASHA#U",
+      "#T##H#N#P",
+      "#SHRADDHA",
+      "#A##R#H#T",
+      "#P##K#RBI",
+      "#P####A##"
+    ],
+    "words": [
+      {
+        "answer": "PANT",
+        "topic": "sports",
+        "source": {
+          "title": "How Rajasthan Royals think-tank’s advice to move to the middle-order changed Hebbar’s fortunes",
+          "url": "https://www.thehindu.com/sport/how-rajasthan-royals-think-tanks-advice-to-move-to-the-middle-order-changed-hebbars-fortunes/article71777589.ece",
+          "published_date": "2026-12-04"
+        },
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 6,
+        "clue": "India wicketkeeper-batter known for aggressive batting"
+      },
+      {
+        "answer": "TIRUPATI",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Thousands of women welcome PM Modi at ‘Nari Shakti-Harathi’ roadshow in Tirupati",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-holds-roadshow-in-tirupati/article71776894.ece",
+          "published_date": "2026-12-04"
+        },
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "clue": "Andhra Pradesh city where PM Modi led a roadshow."
+      },
+      {
+        "answer": "WHATSAPP",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Big Tech races to protect encryption from AI and quantum computers",
+          "url": "https://www.thehindu.com/sci-tech/technology/big-tech-races-to-protect-encryption-from-ai-and-quantum-computers/article71775703.ece",
+          "published_date": "2026-12-04"
+        },
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 2,
+        "clue": "Messaging app protected by encryption against quantum computers."
+      },
+      {
+        "answer": "TAMASHA",
+        "topic": "entertainment",
+        "source": {
+          "title": "Eetha movie review: Shraddha Kapoor falters in overlong, tight-lipped biopic of tamasha legend",
+          "url": "https://www.thehindu.com/entertainment/movies/eetha-shraddha-kapoor-vithabhai-narayangaonkar-laxmna-utekar-randeep-hooda/article71776268.ece",
+          "published_date": "2026-12-04"
+        },
+        "id": "4A",
+        "direction": "across",
+        "row": 4,
+        "col": 1,
+        "clue": "Folk art form featured in Eetha"
+      },
+      {
+        "answer": "SHARK",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Above the Below’ movie review: Idris Elba is at the helm of a trim, taut survival thriller",
+          "url": "https://www.thehindu.com/entertainment/movies/above-the-below-movie-review-idris-elba-taut-survival-thriller-martin-owen/article71777104.ece",
+          "published_date": "2026-12-04"
+        },
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 5,
+        "clue": "Sea creature appearing in Above the Below"
+      },
+      {
+        "answer": "ANDHRA",
+        "topic": "sports",
+        "source": {
+          "title": "Rasheed, Hebbar put Andhra in the final; Baroda awaits",
+          "url": "https://www.thehindu.com/sport/cricket/rasheed-hebbar-put-andhra-in-the-final-baroda-awaits/article71777487.ece",
+          "published_date": "2026-12-04"
+        },
+        "id": "6D",
+        "direction": "down",
+        "row": 4,
+        "col": 7,
+        "clue": "Indian state that reached the Syed Mushtaq Ali Trophy final."
+      },
+      {
+        "answer": "SHRADDHA",
+        "topic": "entertainment",
+        "source": {
+          "title": "Eetha movie review: Shraddha Kapoor falters in overlong, tight-lipped biopic of tamasha legend",
+          "url": "https://www.thehindu.com/entertainment/movies/eetha-shraddha-kapoor-vithabhai-narayangaonkar-laxmna-utekar-randeep-hooda/article71776268.ece",
+          "published_date": "2026-12-04"
+        },
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 2,
+        "clue": "Actress starring in the overlong biopic of tamasha legend Vithabai Bhau Gaonkar."
+      },
+      {
+        "answer": "RBI",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Markets end 3-day losing run as bank stocks lead rally after RBI rate hike",
+          "url": "https://www.thehindu.com/business/markets/markets-end-3-day-losing-run-as-bank-stocks-lead-rally-after-rbi-rate-hike/article71776773.ece",
+          "published_date": "2026-12-04"
+        },
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 7,
+        "clue": "Mumbai-based monetary authority whose rate hike led a market rally."
+      }
+    ]
+  },
+  "features": {
+    "1A": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "2D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "3D": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "4A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "5D": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "6D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "7A": {
+      "in_headline": true,
+      "clue_level": "hard"
+    },
+    "8A": {
+      "in_headline": true,
+      "clue_level": "hard"
+    }
+  }
+}
