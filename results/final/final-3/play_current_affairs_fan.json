@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "3A",
+      "guess": "SENSEX"
+    },
+    {
+      "word": "6D",
+      "guess": "TEXAS"
+    },
+    {
+      "word": "2D",
+      "guess": "ISTANBUL"
+    },
+    {
+      "word": "4A",
+      "guess": "AMAZON"
+    },
+    {
+      "word": "8A",
+      "guess": "STAR"
+    },
+    {
+      "word": "7A",
+      "guess": "GABRIEL"
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+}

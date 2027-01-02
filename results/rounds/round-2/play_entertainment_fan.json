@@ -2,36 +2,36 @@
   "persona": "entertainment_fan",
   "attempts": [
     {
-      "word": "2A",
-      "guess": "GENEVA"
+      "word": "1A",
+      "guess": "BATMAN"
+    },
+    {
+      "word": "2D",
+      "guess": "TYAGARAJA"
     },
     {
       "word": "3D",
-      "guess": "VENICE"
-    },
-    {
-      "word": "4D",
       "guess": ""
-    },
-    {
-      "word": "6A",
-      "guess": "KINDLE"
-    },
-    {
-      "word": "7A",
-      "guess": "KERALA"
     },
     {
       "word": "5D",
-      "guess": "INDIA"
-    },
-    {
-      "word": "1D",
-      "guess": "INCEPTION"
+      "guess": "EBOOKS"
     },
     {
       "word": "4A",
+      "guess": "TAMASHA"
+    },
+    {
+      "word": "1D",
       "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": "GENEVA"
+    },
+    {
+      "word": "6A",
+      "guess": "RSA"
     }
   ],
   "gave_up": false,

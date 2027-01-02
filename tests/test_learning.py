@@ -5,11 +5,13 @@ import shutil
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from crossword_engine import evaluate, final, harness
 from crossword_engine.creator.agent import ROOT, load_strategy
-from crossword_engine.learning.reflect import next_settings
+from crossword_engine.learning.reflect import apply_change, next_settings
 from crossword_engine.news.ingest import Store
+from crossword_engine.schemas import RuleUpdate
 from tests.test_creator import FakeCreator
 from tests.test_grid import WORDS
 
@@ -27,8 +29,10 @@ class FakeModel(FakeCreator):
         self.calls += 1
         system, user = messages[0].content, messages[1].content
         if system.startswith("You improve"):
-            rules = [f"Rule {self.calls}"]
-            return json.dumps({"clue_rules": rules, "reason": "All words were missed."})
+            rule = f"Rule {self.calls}"
+            return json.dumps(
+                {"add": rule, "replace": None, "reason": "Words were missed."}
+            )
         if system.startswith("You are a newspaper reader"):
             clue = user.split("OPEN CLUES\n")[1].split(" ")[0]
             return json.dumps({"word": clue, "guess": ""})
@@ -65,9 +69,14 @@ class LearningTests(unittest.TestCase):
     def test_final_and_comparison_use_only_unseen_days(self):
         model = FakeModel()
         harness.run(self.root, self.store, model, model)
+        # WHY patched: the test days are old, so "yesterday" is pinned to one.
+        patcher = mock.patch.object(final, "yesterday", return_value=DAYS[-1])
+        patcher.start()
+        self.addCleanup(patcher.stop)
         self.assertEqual(final.run(self.root, self.store, model, model), 3)
         days = harness.read_json(self.root / "results" / "final_days.json")
         plan = harness.read_json(self.root / "results" / "plan.json")
+        self.assertIn(DAYS[-1], days)
         self.assertFalse(set(days) & set(plan["days"]))
         table = evaluate.run(self.root, self.store, model, model)
         self.assertIn("| v0 |", table)
@@ -75,9 +84,25 @@ class LearningTests(unittest.TestCase):
 
     def test_difficulty_follows_the_scores(self):
         strategy = load_strategy(ROOT / "strategy" / "strategy_v0.json")
-        self.assertEqual(next_settings(strategy, 2.0), (0.25, 5))
-        self.assertEqual(next_settings(strategy, 5.5), (0.5, 4))
-        self.assertEqual(next_settings(strategy, 7.0), (0.75, 3))
+        names = ("sports_fan", "entertainment_fan", "current_affairs_fan")
+        low = next_settings(strategy, dict(zip(names, (2, 2, 2))))
+        self.assertEqual(low[:2], (0.25, 5))
+        on_target = next_settings(strategy, dict(zip(names, (5, 6, 5))))
+        self.assertEqual(on_target[:3], (0.5, 4, strategy.topic_limits))
+        mixed = next_settings(strategy, dict(zip(names, (7, 5, 4))))
+        self.assertEqual(mixed[:2], (0.5, 4))
+        self.assertEqual((mixed[2]["sports"], mixed[2]["current_affairs"]), (2, 4))
+
+    def test_starting_rules_cannot_be_replaced(self):
+        rules = ["a", "b", "c"]
+        change = RuleUpdate(add="Prefer surnames", replace=1, reason="")
+        self.assertIsNone(apply_change(rules, change, ["RBI"]))
+        change = RuleUpdate(add="Prefer surnames", replace=3, reason="")
+        self.assertEqual(
+            apply_change(rules, change, ["RBI"]), ["a", "b", "Prefer surnames"]
+        )
+        change = RuleUpdate(add="", replace=None, reason="")
+        self.assertEqual(apply_change(rules, change, ["RBI"]), rules)
 
 
 if __name__ == "__main__":

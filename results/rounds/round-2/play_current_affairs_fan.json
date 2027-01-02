@@ -2,38 +2,38 @@
   "persona": "current_affairs_fan",
   "attempts": [
     {
-      "word": "6A",
+      "word": "5D",
       "guess": "KINDLE"
     },
     {
-      "word": "5D",
-      "guess": "INDIA"
-    },
-    {
-      "word": "7A",
-      "guess": "ODISHA"
-    },
-    {
-      "word": "4D",
-      "guess": ""
+      "word": "1A",
+      "guess": "BATMAN"
     },
     {
       "word": "3D",
       "guess": ""
     },
     {
-      "word": "2A",
-      "guess": "ZURICH"
+      "word": "6A",
+      "guess": "RSA"
     },
     {
       "word": "1D",
-      "guess": "INCEPTION"
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": "GENEVA"
+    },
+    {
+      "word": "2D",
+      "guess": "TYAGARAJA"
     },
     {
       "word": "4A",
-      "guess": ""
+      "guess": "THEATER"
     }
   ],
   "gave_up": false,
-  "words_solved": 4
+  "words_solved": 5
 }

@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "1A",
+        "guess": "KOLKATA"
+      },
+      {
+        "word": "7A",
+        "guess": "ZIMBABWE"
+      },
+      {
+        "word": "3D",
+        "guess": "TESLA"
+      },
+      {
+        "word": "8A",
+        "guess": "BENGALURU"
+      },
+      {
+        "word": "6D",
+        "guess": "ANIME"
+      },
+      {
+        "word": "5A",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": "KARNATAKA"
+      },
+      {
+        "word": "4A",
+        "guess": "COIR"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "5A",
+        "guess": "TANTARA"
+      },
+      {
+        "word": "3D",
+        "guess": "TESLA"
+      },
+      {
+        "word": "6D",
+        "guess": "ANIME"
+      },
+      {
+        "word": "4A",
+        "guess": "COIR"
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      },
+      {
+        "word": "1A",
+        "guess": ""
+      },
+      {
+        "word": "7A",
+        "guess": ""
+      },
+      {
+        "word": "8A",
+        "guess": ""
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 4
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "2D",
+        "guess": "TAMILNADU"
+      },
+      {
+        "word": "3D",
+        "guess": "TESLA"
+      },
+      {
+        "word": "8A",
+        "guess": "BENGALURU"
+      },
+      {
+        "word": "7A",
+        "guess": "TANZANIA"
+      },
+      {
+        "word": "6D",
+        "guess": "ANIME"
+      },
+      {
+        "word": "5A",
+        "guess": ""
+      },
+      {
+        "word": "1A",
+        "guess": ""
+      },
+      {
+        "word": "4A",
+        "guess": "COIR"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 4
+  }
+]

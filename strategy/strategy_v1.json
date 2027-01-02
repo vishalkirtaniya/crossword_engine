@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "hard_clue_share": 0.5,
-  "max_headline_answers": 4,
+  "hard_clue_share": 0.25,
+  "max_headline_answers": 5,
   "topic_limits": {
     "sports": 3,
     "entertainment": 3,
@@ -9,46 +9,43 @@
     "other": 0
   },
   "clue_rules": [
-    "Prefer answers that appear in headlines or are widely known general knowledge rather than article-specific details.",
-    "Write clues using broad categories and common facts so readers outside the topic can solve them.",
-    "Avoid proper nouns, names, and places that require niche domain knowledge unless they are universally recognizable.",
-    "Ensure each clue points to exactly one answer by including a distinctive, non-ambiguous descriptor.",
-    "Keep clues under 12 words and independent of the full article context.",
-    "Test that at least five of eight answers are solvable by each reader profile before publishing."
+    "Keep each clue under 12 words.",
+    "Name the event or person so the clue makes sense on its own.",
+    "Write clues solvable using only information in the clue itself."
   ],
   "solve_counts": {
-    "own/hard/body": [
-      2,
-      3
-    ],
-    "own/hard/headline": [
-      1,
-      1
-    ],
-    "other/easy/headline": [
-      5,
-      6
-    ],
-    "other/hard/body": [
-      1,
-      6
-    ],
-    "other/easy/body": [
-      0,
-      2
-    ],
-    "own/easy/headline": [
+    "own/easy/body": [
       3,
       3
     ],
-    "own/easy/body": [
+    "own/hard/headline": [
+      2,
+      3
+    ],
+    "other/hard/headline": [
+      3,
+      6
+    ],
+    "other/easy/headline": [
+      0,
+      2
+    ],
+    "own/hard/body": [
       1,
       1
     ],
-    "other/hard/headline": [
-      2,
+    "other/easy/body": [
+      4,
+      6
+    ],
+    "own/easy/headline": [
+      1,
+      1
+    ],
+    "other/hard/body": [
+      1,
       2
     ]
   },
-  "reason": "Average solved 5.0. Readers missed hard, article-specific clues like venue, department, and omission details, while headline-based general knowledge answers were solved by all three, showing the need to favor broadly recognizable answers and self-contained clues."
+  "reason": "Solved {'sports_fan': 6, 'entertainment_fan': 6, 'current_affairs_fan': 3}. 1 below target, 0 above; overall difficulty made easier. Rule changed because: Readers missed words requiring outside domain knowledge they lacked, while all solved clues where the answer was directly inferable from the clue text."
 }

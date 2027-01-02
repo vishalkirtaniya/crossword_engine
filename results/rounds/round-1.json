@@ -2,30 +2,30 @@
   "puzzle_id": "round-1",
   "news_date": "2026-12-01",
   "grid": [
-    "#S####P##",
-    "FINANCE##",
-    "#R####R#N",
-    "#A####T#E",
-    "#J##ROHIT",
-    "####U###F",
-    "#UDUPI##L",
-    "####E###I",
-    "###SENSEX"
+    "#####L#P#",
+    "###P#A#E#",
+    "###ANDHRA",
+    "###K#A#T#",
+    "MODI#K#H#",
+    "U##S#H###",
+    "SMITH####",
+    "I##A#####",
+    "C##NIFTY#"
   ],
   "words": [
     {
-      "answer": "SIRAJ",
-      "topic": "sports",
+      "answer": "LADAKH",
+      "topic": "entertainment",
       "source": {
-        "title": "Question my decision, never my intention: Gambhir hits back at experts criticising his selection calls",
-        "url": "https://www.thehindu.com/sport/cricket/question-my-decision-never-my-intention-gambhir-hits-back-at-detractors/article71763910.ece",
+        "title": "Salman Khan on ‘Maatrubhumi’: The film should have been called Battle of Salman",
+        "url": "https://www.thehindu.com/entertainment/movies/salman-khan-on-maatrubhumi-battle-of-galwan-india-china-2020-chitrangada-singh-apoorva-lakhia/article71761188.ece",
         "published_date": "2026-12-01"
       },
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 2,
-      "clue": "Pacer whose selection omission drew Gambhir's sharp reply"
+      "col": 6,
+      "clue": "High-altitude Indian region where Salman Khan shot his film Maatrubhumi."
     },
     {
       "answer": "PERTH",
@@ -38,81 +38,81 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 7,
-      "clue": "Venue where New Zealand's Test series against Australia begins"
+      "col": 8,
+      "clue": "City where the New Zealand-Australia Test series begins"
     },
     {
-      "answer": "FINANCE",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Centre’s GST collections jump 27% to ₹2.16 lakh crore in November, reflecting festive season activity",
-        "url": "https://www.thehindu.com/business/Economy/gross-gst-mop-up-rises-27-to-over-216-lakh-crore-in-november/article71764021.ece",
-        "published_date": "2026-12-01"
-      },
-      "id": "3A",
-      "direction": "across",
-      "row": 2,
-      "col": 1,
-      "clue": "Government department overseeing gross GST revenue of ₹2.16 lakh crore."
-    },
-    {
-      "answer": "NETFLIX",
+      "answer": "PAKISTAN",
       "topic": "entertainment",
       "source": {
         "title": "Pakistan asks Netflix to block Indian content, citing curbs on Pakistani shows in India",
         "url": "https://www.thehindu.com/entertainment/movies/pakistan-asks-netflix-to-block-indian-content-citing-curbs-on-pakistani-shows-in-india/article71764042.ece",
         "published_date": "2026-12-01"
       },
-      "id": "4D",
+      "id": "3D",
       "direction": "down",
-      "row": 3,
-      "col": 9,
-      "clue": "Streaming giant asked by Pakistan to block Indian-origin content."
+      "row": 2,
+      "col": 4,
+      "clue": "Country whose regulator asked Netflix to block Indian content"
     },
     {
-      "answer": "ROHIT",
+      "answer": "ANDHRA",
       "topic": "sports",
       "source": {
-        "title": "Rohit cleared for take-off",
-        "url": "https://www.thehindu.com/sport/cricket/rohit-cleared-for-take-off/article71762592.ece",
+        "title": "SMAT: How a finger injury ‘swelled’ leggie Yeswanth’s pace and potential",
+        "url": "https://www.thehindu.com/sport/cricket/smat-how-a-finger-injury-swelled-leggie-yeswanths-pace-and-potential/article71765297.ece",
+        "published_date": "2026-12-01"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "clue": "State whose leg-spinner Yeswanth turned a swollen finger into a faster bowling grip."
+    },
+    {
+      "answer": "MODI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Digital Science Park project delay owing to LDF: Minister tells Keralam Assembly",
+        "url": "https://www.thehindu.com/news/national/kerala/digital-science-park-project-delay-owing-to-ldf-minister-tells-keralam-assembly/article71764738.ece",
         "published_date": "2026-12-01"
       },
       "id": "5A",
       "direction": "across",
       "row": 5,
-      "col": 5,
-      "clue": "Six-time IPL title-winning captain returning to MI helm"
+      "col": 1,
+      "clue": "Indian leader linked to the delayed Digital Science Park project."
     },
     {
-      "answer": "RUPEE",
-      "topic": "current_affairs",
+      "answer": "MUSIC",
+      "topic": "entertainment",
       "source": {
-        "title": "Rupee strengthens 70 paise to 91.70 against U.S. dollar",
-        "url": "https://www.thehindu.com/business/markets/rupee-strengthens-70-paise-to-9170-against-us-dollar/article71763804.ece",
+        "title": "A century of scholarship: Tracing the history of The Music Academy’s academic conference",
+        "url": "https://www.thehindu.com/entertainment/music/music-academy-chennai-centenary-history/article71750421.ece",
         "published_date": "2026-12-01"
       },
       "id": "5D",
       "direction": "down",
       "row": 5,
-      "col": 5,
-      "clue": "Indian currency that strengthened 70 paise to 91.70 against the dollar."
+      "col": 1,
+      "clue": "Subject of the academic conference turning 100 in December 2026"
     },
     {
-      "answer": "UDUPI",
-      "topic": "entertainment",
+      "answer": "SMITH",
+      "topic": "sports",
       "source": {
-        "title": "KGS's Nrithya Choodamani award recipient Indira Kadambi: A Journey Through Dance, Music and Life",
-        "url": "https://www.thehindu.com/entertainment/dance/indira-kadambi-bharatanatyam-dance-journey-nrithya-choodamani/article71705606.ece",
+        "title": "Graeme Smith and Dale Steyn weigh in on Marco Jansen’s IPL retirement",
+        "url": "https://www.thehindu.com/sport/cricket/graeme-smith-and-dale-steyn-weigh-in-on-marco-jansens-ipl-retirement/article71765448.ece",
         "published_date": "2026-12-01"
       },
       "id": "6A",
       "direction": "across",
       "row": 7,
-      "col": 2,
-      "clue": "Karnataka town near Kundapura named in the dance profile."
+      "col": 1,
+      "clue": "SA20 commissioner Graeme ___"
     },
     {
-      "answer": "SENSEX",
+      "answer": "NIFTY",
       "topic": "current_affairs",
       "source": {
         "title": "Stock markets decline amid profit-taking after November rally, Sensex falls 538 points",
@@ -123,7 +123,7 @@
       "direction": "across",
       "row": 9,
       "col": 4,
-      "clue": "Bombay stock index that fell 538 points after a November rally."
+      "clue": "50-share NSE index that ended at 25,893.25."
     }
   ],
   "plays": [
@@ -131,36 +131,36 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "SIRAJ"
-        },
-        {
-          "word": "5A",
-          "guess": "ROHIT"
-        },
-        {
           "word": "2D",
           "guess": "PERTH"
         },
         {
+          "word": "6A",
+          "guess": "SMITH"
+        },
+        {
           "word": "5D",
-          "guess": "RUPEE"
+          "guess": "MUSIC"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "ANDHRA"
         },
         {
           "word": "7A",
-          "guess": "SENSEX"
+          "guess": "NIFTY"
         },
         {
-          "word": "3A",
-          "guess": "FINANCE"
+          "word": "1D",
+          "guess": "LADAKH"
         },
         {
-          "word": "4D",
-          "guess": ""
-        },
-        {
-          "word": "6A",
-          "guess": ""
+          "word": "5A",
+          "guess": "MANO"
         }
       ],
       "gave_up": false,
@@ -170,79 +170,79 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "4D",
-          "guess": "NETFLIX"
-        },
-        {
-          "word": "6A",
-          "guess": "UDUPI"
-        },
-        {
-          "word": "7A",
-          "guess": "SENSEX"
+          "word": "3D",
+          "guess": "PAKISTAN"
         },
         {
           "word": "5D",
-          "guess": "RUPEE"
+          "guess": "MUSIC"
         },
         {
           "word": "1D",
-          "guess": ""
+          "guess": "LADAKH"
         },
         {
-          "word": "3A",
-          "guess": "REVENUE"
+          "word": "6A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "7A",
+          "guess": "NIFTY"
         },
         {
           "word": "2D",
-          "guess": "WELLI"
+          "guess": ""
         },
         {
           "word": "5A",
-          "guess": "ROHIT"
+          "guess": "MOHI"
+        },
+        {
+          "word": "4A",
+          "guess": "ANDHRA"
         }
       ],
       "gave_up": false,
-      "words_solved": 5
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "5D",
-          "guess": "RUPEE"
-        },
-        {
           "word": "7A",
-          "guess": "SENSEX"
+          "guess": "NIFTY"
         },
         {
-          "word": "3A",
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {
           "word": "1D",
-          "guess": "RAHUL"
-        },
-        {
-          "word": "4D",
-          "guess": "NETFLIX"
-        },
-        {
-          "word": "2D",
-          "guess": "ARENA"
-        },
-        {
-          "word": "5A",
-          "guess": "ROHIT"
+          "guess": "LADAKH"
         },
         {
           "word": "6A",
+          "guess": "SMITH"
+        },
+        {
+          "word": "5D",
+          "guess": "HISTO"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 4
+      "words_solved": 3
     }
   ]
 }

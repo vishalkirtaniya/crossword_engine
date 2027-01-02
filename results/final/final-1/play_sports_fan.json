@@ -1,0 +1,23 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": "MELBOURNE"
+    },
+    {
+      "word": "3A",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 1
+}

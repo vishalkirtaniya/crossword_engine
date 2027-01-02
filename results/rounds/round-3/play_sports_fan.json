@@ -2,38 +2,38 @@
   "persona": "sports_fan",
   "attempts": [
     {
-      "word": "2A",
-      "guess": "GOA"
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": "GENEVA"
+    },
+    {
+      "word": "8A",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": "SOCIET"
+    },
+    {
+      "word": "4A",
+      "guess": "BARODA"
     },
     {
       "word": "7A",
       "guess": ""
     },
     {
-      "word": "6D",
-      "guess": "HARDIK"
-    },
-    {
-      "word": "1D",
-      "guess": "TATA"
-    },
-    {
-      "word": "3D",
+      "word": "2D",
       "guess": ""
     },
     {
-      "word": "5A",
-      "guess": "APPLE"
-    },
-    {
-      "word": "8A",
-      "guess": "POLIS"
-    },
-    {
-      "word": "4D",
-      "guess": "FRENCH"
+      "word": "6A",
+      "guess": ""
     }
   ],
-  "gave_up": false,
-  "words_solved": 3
+  "gave_up": true,
+  "words_solved": 2
 }

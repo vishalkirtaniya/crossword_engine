@@ -1,0 +1,165 @@
+{
+  "puzzle": {
+    "puzzle_id": "final-2",
+    "news_date": "2026-12-31",
+    "grid": [
+      "####ACT##",
+      "TAKEN####",
+      "R#O#TIGER",
+      "U#L#H####",
+      "M#K#R####",
+      "PIANO####",
+      "##T#P####",
+      "#DARIO###",
+      "####C####"
+    ],
+    "words": [
+      {
+        "answer": "ACT",
+        "topic": "sports",
+        "source": {
+          "title": "When federations comply with the Act, most of the problems will be resolved: NSB chairman Chaturvedi",
+          "url": "https://www.thehindu.com/sport/when-federations-comply-with-the-act-most-of-the-problems-will-be-resolved-nsb-chairman-chaturvedi/article71874152.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 5,
+        "clue": "New legislation that sports federations must comply with"
+      },
+      {
+        "answer": "ANTHROPIC",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
+          "url": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "clue": "AI firm whose Claude model was reportedly used to train Grok."
+      },
+      {
+        "answer": "TAKEN",
+        "topic": "entertainment",
+        "source": {
+          "title": "Best K-Dramas of 2026: ‘100 Days Of Deception,’ ‘Teach You A Lesson,’ ‘Make Me Tingle,’ and more",
+          "url": "https://www.thehindu.com/entertainment/movies/best-k-dramas-2026-100-days-of-deception-jinyoung-teach-you-a-lesson-gong-yoo-song-hye-kyo-tantara-kdrama/article71875346.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "2A",
+        "direction": "across",
+        "row": 2,
+        "col": 1,
+        "clue": "Liam Neeson film about a missing daughter."
+      },
+      {
+        "answer": "TRUMP",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Trump signs bill banning Chinese car sales in U.S. for 15 years",
+          "url": "https://www.thehindu.com/news/international/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years/article71875976.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 1,
+        "clue": "U.S. President who signed a bill banning Chinese car sales for 15 years."
+      },
+      {
+        "answer": "KOLKATA",
+        "topic": "sports",
+        "source": {
+          "title": "India vs. Zimbabwe ODIs: Final hurrah at home for RoKo?",
+          "url": "https://www.thehindu.com/sport/cricket/final-hurrah-at-home-for-roko/article71874109.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 3,
+        "clue": "City where Zimbabwe will play India in an ODI at Eden Gardens"
+      },
+      {
+        "answer": "TIGER",
+        "topic": "entertainment",
+        "source": {
+          "title": "Tiger cubs, Chimpanzees and more: Vandalur Zoo beckons",
+          "url": "https://www.thehindu.com/entertainment/tiger-cubs-chimpanzees-and-more-vandalur-zoo-beckons/article71858674.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 5,
+        "clue": "Animal that escaped from Vandalur Zoo in December."
+      },
+      {
+        "answer": "PIANO",
+        "topic": "entertainment",
+        "source": {
+          "title": "Sahil Vasudeva brings an unconventional piano performance to Hyderabad",
+          "url": "https://www.thehindu.com/entertainment/music/sahil-vasudeva-brings-an-unconventional-piano-performance-to-hyderabad/article71867649.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "5A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "clue": "Keyboard instrument reimagined by Sahil Vasudeva."
+      },
+      {
+        "answer": "DARIO",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+          "url": "https://www.thehindu.com/sci-tech/technology/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-person-says/article71875665.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "6A",
+        "direction": "across",
+        "row": 8,
+        "col": 2,
+        "clue": "Anthropic chief executive who said his firm dodged hacking attacks."
+      }
+    ]
+  },
+  "features": {
+    "1A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "1D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "2A": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "2D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "3D": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "4A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "5A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "6A": {
+      "in_headline": false,
+      "clue_level": "easy"
+    }
+  }
+}

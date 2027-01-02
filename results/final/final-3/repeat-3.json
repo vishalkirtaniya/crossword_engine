@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "2D",
+        "guess": "ISTANBUL"
+      },
+      {
+        "word": "7A",
+        "guess": ""
+      },
+      {
+        "word": "3A",
+        "guess": "SENSEX"
+      },
+      {
+        "word": "6D",
+        "guess": "TEXAS"
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "8A",
+        "guess": "STAR"
+      },
+      {
+        "word": "5D",
+        "guess": "HORROR"
+      },
+      {
+        "word": "4A",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 4
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "4A",
+        "guess": "AMAZON"
+      },
+      {
+        "word": "5D",
+        "guess": "ODIYAN"
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      },
+      {
+        "word": "3A",
+        "guess": "SENSEX"
+      },
+      {
+        "word": "8A",
+        "guess": "STAR"
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "6D",
+        "guess": "TEXAS"
+      },
+      {
+        "word": "7A",
+        "guess": "GABRIEL"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 6
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "3A",
+        "guess": "SENSEX"
+      },
+      {
+        "word": "6D",
+        "guess": "TEXAS"
+      },
+      {
+        "word": "2D",
+        "guess": "ISTANBUL"
+      },
+      {
+        "word": "8A",
+        "guess": ""
+      },
+      {
+        "word": "4A",
+        "guess": "AMAZON"
+      },
+      {
+        "word": "7A",
+        "guess": "GABRIEL"
+      },
+      {
+        "word": "5D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+  }
+]

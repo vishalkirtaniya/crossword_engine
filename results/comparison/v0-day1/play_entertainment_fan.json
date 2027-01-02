@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": "MANNAR"
+    },
+    {
+      "word": "5A",
+      "guess": "JAWAN"
+    },
+    {
+      "word": "3A",
+      "guess": "WHAT"
+    },
+    {
+      "word": "1D",
+      "guess": "BANGALORE"
+    },
+    {
+      "word": "4D",
+      "guess": "SENSEX"
+    },
+    {
+      "word": "6A",
+      "guess": "TATA"
+    },
+    {
+      "word": "7A",
+      "guess": "BALLER"
+    },
+    {
+      "word": "8A",
+      "guess": "CHENNAI"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

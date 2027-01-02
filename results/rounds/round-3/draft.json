@@ -3,30 +3,44 @@
     "puzzle_id": "round-3",
     "news_date": "2026-12-03",
     "grid": [
-      "##T######",
-      "GOA##V##T",
-      "##T##O##E",
-      "##APPLE#L",
-      "###A#T##U",
-      "###NARANG",
-      "###D#O##U",
-      "#MAYAN###",
-      "###A#####"
+      "S###B###G",
+      "E###H###O",
+      "N##BARODA",
+      "A#G#R####",
+      "THERANOS#",
+      "E#N#T####",
+      "##EDIFICE",
+      "##V#Y####",
+      "##AMAZON#"
     ],
     "words": [
       {
-        "answer": "TATA",
+        "answer": "SENATE",
         "topic": "current_affairs",
         "source": {
-          "title": "Tata Sons forms core group of senior execs for IPO, aims for H2 2027 listing",
-          "url": "https://www.thehindu.com/business/tata-sons-forms-core-group-of-senior-execs-for-ipo-aims-for-h2-2027-listing/article71774458.ece",
+          "title": "U.S. lawmaker says Nvidia chief explored job for Alice Huang",
+          "url": "https://www.thehindu.com/sci-tech/technology/us-lawmaker-says-nvidia-chief-explored-job-for-alice-huang/article71771740.ece",
           "published_date": "2026-12-03"
         },
         "id": "1D",
         "direction": "down",
         "row": 1,
-        "col": 3,
-        "clue": "Indian conglomerate whose holding company plans a major IPO listing."
+        "col": 1,
+        "clue": "U.S. chamber holding Jensen Huang's high-stakes hearing"
+      },
+      {
+        "answer": "BHARATIYA",
+        "topic": "entertainment",
+        "source": {
+          "title": "Kruthi Vittal’s concert stood out for its musical synergy",
+          "url": "https://www.thehindu.com/entertainment/music/kruthi-vittals-artistry-shines-through/article71764720.ece",
+          "published_date": "2026-12-03"
+        },
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "clue": "Chennai venue hosting Kruthi Vittal’s concert."
       },
       {
         "answer": "GOA",
@@ -36,130 +50,116 @@
           "url": "https://www.thehindu.com/sport/cricket/ipl-2027-auction-stokes-among-282-players-in-the-fray/article71774415.ece",
           "published_date": "2026-12-03"
         },
-        "id": "2A",
-        "direction": "across",
-        "row": 2,
-        "col": 1,
-        "clue": "Indian state hosting the IPL 2027 mini auction"
-      },
-      {
-        "answer": "VOLTRON",
-        "topic": "entertainment",
-        "source": {
-          "title": "‘Voltron’ trailer: Henry Cavill leads a universal battle against evil in Prime Video’s live-action film adaptation",
-          "url": "https://www.thehindu.com/entertainment/movies/voltron-trailer-henry-cavill-prime-video-sterling-k-brown-daniel-quinn-toye-alba-baptista-rawson-marshall-thurber/article71772664.ece",
-          "published_date": "2026-12-03"
-        },
         "id": "3D",
         "direction": "down",
-        "row": 2,
-        "col": 6,
-        "clue": "Defender of the Universe formed by five robotic lions"
-      },
-      {
-        "answer": "TELUGU",
-        "topic": "entertainment",
-        "source": {
-          "title": "Muralikanth Devasoth interview: ‘Alias Rukmini’ is a story of a couple, not a larger-than-life film",
-          "url": "https://www.thehindu.com/entertainment/movies/muralikanth-devasoth-interview-alias-rukmini-is-a-story-of-a-couple-not-a-larger-than-life-film/article71764517.ece",
-          "published_date": "2026-12-03"
-        },
-        "id": "4D",
-        "direction": "down",
-        "row": 2,
+        "row": 1,
         "col": 9,
-        "clue": "Language of the film Alias Rukmini"
+        "clue": "Indian state hosting the IPL 2027 mini auction."
       },
       {
-        "answer": "APPLE",
-        "topic": "current_affairs",
+        "answer": "BARODA",
+        "topic": "sports",
         "source": {
-          "title": "Apple retail stores face iPhone Duo parts shortages: Report",
-          "url": "https://www.thehindu.com/sci-tech/technology/apple-retail-stores-faceiphone-duo-parts-shortages-report/article71771739.ece",
+          "title": "Jitesh continues to impress at his happy hunting ground",
+          "url": "https://www.thehindu.com/sport/cricket/jitesh-continues-to-impress-at-his-happy-hunting-ground/article71773331.ece",
           "published_date": "2026-12-03"
         },
-        "id": "5A",
+        "id": "4A",
         "direction": "across",
+        "row": 3,
+        "col": 4,
+        "clue": "Indian domestic team whose wicketkeeper-batter Jitesh Sharma impressed."
+      },
+      {
+        "answer": "GENEVA",
+        "topic": "sports",
+        "source": {
+          "title": "Gukesh encouraged by fighting display, looks to carry momentum into second half",
+          "url": "https://www.thehindu.com/sport/world-chess-championship-gukesh-vs-sindarov-game-7/article71772342.ece",
+          "published_date": "2026-12-03"
+        },
+        "id": "5D",
+        "direction": "down",
         "row": 4,
         "col": 3,
-        "clue": "Company behind the iPhone Duo facing replacement screen supply issues."
+        "clue": "Venue of the seventh game between Gukesh and Sindarov."
       },
       {
-        "answer": "PANDYA",
-        "topic": "sports",
+        "answer": "THERANOS",
+        "topic": "entertainment",
         "source": {
-          "title": "Syed Mushtaq Ali Trophy: Yash Kadam attributes his success to instincts and self-belief",
-          "url": "https://www.thehindu.com/sport/cricket/syed-mushtaq-ali-trophy-yash-kadam-attributes-his-success-to-instincts-and-self-belief/article71774129.ece",
+          "title": "‘You Can See Everything’: The blue-eyed romance of Nathan Fielder and Elizabeth Holmes",
+          "url": "https://www.thehindu.com/entertainment/movies/you-can-see-everything-nathan-fielder-elizabeth-holmes-lance-oppenheim-a24-theranos-documentary/article71772446.ece",
           "published_date": "2026-12-03"
         },
-        "id": "6D",
-        "direction": "down",
-        "row": 4,
-        "col": 4,
-        "clue": "Mumbai Indians captain whose brother Krunal also plays international cricket."
+        "id": "6A",
+        "direction": "across",
+        "row": 5,
+        "col": 1,
+        "clue": "Company at the centre of Nathan Fielder’s film."
       },
       {
-        "answer": "NARANG",
-        "topic": "sports",
+        "answer": "EDIFICE",
+        "topic": "current_affairs",
         "source": {
-          "title": "Gagan Narang confirmed as next IOA president",
-          "url": "https://www.thehindu.com/sport/gagan-narang-confirmed-as-next-ioa-president/article71772703.ece",
+          "title": "Kochi’s Chander Kunj flat owners flag delay in common area takeover ahead of demolition",
+          "url": "https://www.thehindu.com/news/national/kerala/kochis-chander-kunj-flat-owners-flag-delay-in-common-area-takeover-ahead-of-demolition/article71772000.ece",
           "published_date": "2026-12-03"
         },
         "id": "7A",
         "direction": "across",
-        "row": 6,
-        "col": 4,
-        "clue": "Olympic shooter confirmed as next Indian Olympic Association president."
+        "row": 7,
+        "col": 3,
+        "clue": "Mumbai contractor handling Chander Kunj tower demolition"
       },
       {
-        "answer": "MAYAN",
-        "topic": "entertainment",
+        "answer": "AMAZON",
+        "topic": "current_affairs",
         "source": {
-          "title": "‘Mayan: Chapter 1’ movie review: Dated treatment drags down an engaging narrative",
-          "url": "https://www.thehindu.com/entertainment/movies/mayan-chapter-1-movie-review-dated-treatment-drags-down-an-engaging-narrative/article71773706.ece",
+          "title": "Anthropic, others support U.S. post-quantum encryption guidance",
+          "url": "https://www.thehindu.com/sci-tech/technology/anthropic-others-support-us-post-quantum-encryption-guidance/article71771892.ece",
           "published_date": "2026-12-03"
         },
         "id": "8A",
         "direction": "across",
-        "row": 8,
-        "col": 2,
-        "clue": "Jayasurya police drama with occult rituals and folkloric figures"
+        "row": 9,
+        "col": 3,
+        "clue": "Tech giant supporting U.S. post-quantum encryption guidance"
       }
     ]
   },
   "features": {
     "1D": {
-      "in_headline": true,
+      "in_headline": false,
       "clue_level": "easy"
     },
-    "2A": {
+    "2D": {
       "in_headline": false,
       "clue_level": "easy"
     },
     "3D": {
-      "in_headline": true,
-      "clue_level": "hard"
-    },
-    "4D": {
       "in_headline": false,
       "clue_level": "easy"
     },
-    "5A": {
-      "in_headline": true,
+    "4A": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "5D": {
+      "in_headline": false,
       "clue_level": "hard"
     },
-    "6D": {
+    "6A": {
       "in_headline": false,
       "clue_level": "hard"
     },
     "7A": {
-      "in_headline": true,
+      "in_headline": false,
       "clue_level": "easy"
     },
     "8A": {
-      "in_headline": true,
-      "clue_level": "hard"
+      "in_headline": false,
+      "clue_level": "easy"
     }
   }
 }

@@ -2,38 +2,38 @@
   "persona": "entertainment_fan",
   "attempts": [
     {
-      "word": "6D",
-      "guess": "CBFC"
+      "word": "1D",
+      "guess": "BIENNALE"
     },
     {
-      "word": "5D",
+      "word": "3D",
       "guess": "NOLAN"
     },
     {
-      "word": "3A",
-      "guess": "RBI"
+      "word": "5D",
+      "guess": "RAAG"
     },
     {
-      "word": "2D",
-      "guess": ""
+      "word": "6A",
+      "guess": "KARNATAKA"
     },
     {
       "word": "8A",
       "guess": "META"
     },
     {
-      "word": "7A",
-      "guess": ""
-    },
-    {
       "word": "4A",
       "guess": ""
     },
     {
-      "word": "1D",
-      "guess": ""
+      "word": "2A",
+      "guess": "CHENNAI"
+    },
+    {
+      "word": "7D",
+      "guess": "ABU"
     }
   ],
   "gave_up": false,
-  "words_solved": 3
+  "words_solved": 6
 }

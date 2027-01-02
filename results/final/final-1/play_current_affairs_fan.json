@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "1D",
+      "guess": "KARNATAKA"
+    },
+    {
+      "word": "7A",
+      "guess": "TATA"
+    },
+    {
+      "word": "8A",
+      "guess": "META"
+    },
+    {
+      "word": "3A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

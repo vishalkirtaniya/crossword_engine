@@ -1,0 +1,103 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "2D",
+        "guess": "MELBOURNE"
+      },
+      {
+        "word": "3A",
+        "guess": ""
+      },
+      {
+        "word": "4A",
+        "guess": ""
+      },
+      {
+        "word": "5D",
+        "guess": ""
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 1
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "6A",
+        "guess": "NAVORIA"
+      },
+      {
+        "word": "3A",
+        "guess": "JAILER"
+      },
+      {
+        "word": "1D",
+        "guess": "KARNATAKA"
+      },
+      {
+        "word": "8A",
+        "guess": "META"
+      },
+      {
+        "word": "2D",
+        "guess": "MELBOURNE"
+      },
+      {
+        "word": "4A",
+        "guess": ""
+      },
+      {
+        "word": "5D",
+        "guess": "KERALA"
+      },
+      {
+        "word": "7A",
+        "guess": "TATA"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 7
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "1D",
+        "guess": "KARNATAKA"
+      },
+      {
+        "word": "7A",
+        "guess": "TATA"
+      },
+      {
+        "word": "8A",
+        "guess": "META"
+      },
+      {
+        "word": "3A",
+        "guess": ""
+      },
+      {
+        "word": "4A",
+        "guess": ""
+      },
+      {
+        "word": "6A",
+        "guess": ""
+      },
+      {
+        "word": "5D",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": "MELBOURNE"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 4
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "version": 4,
+  "hard_clue_share": 0.0,
+  "max_headline_answers": 6,
+  "topic_limits": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 3,
+    "other": 0
+  },
+  "clue_rules": [
+    "Prefer answers that appear in headlines or are widely known general knowledge rather than article-specific details.",
+    "Write clues using broad categories and common facts so readers outside the topic can solve them.",
+    "Avoid proper nouns, names, and places that require niche domain knowledge unless they are universally recognizable.",
+    "Ensure each clue points to exactly one answer by including a distinctive, non-ambiguous descriptor.",
+    "Keep clues under 12 words and independent of the full article context.",
+    "Balance clue difficulty across all reader profiles so no single profile misses more than two answers."
+  ],
+  "solve_counts": {
+    "own/hard/body": [
+      4,
+      6
+    ],
+    "own/hard/headline": [
+      8,
+      8
+    ],
+    "other/easy/headline": [
+      11,
+      18
+    ],
+    "other/hard/body": [
+      2,
+      12
+    ],
+    "other/easy/body": [
+      3,
+      15
+    ],
+    "own/easy/headline": [
+      7,
+      10
+    ],
+    "own/easy/body": [
+      5,
+      8
+    ],
+    "other/hard/headline": [
+      8,
+      14
+    ]
+  },
+  "reason": "Average solved 2.0. Readers missed article-specific answers like PANT and ANDHRA despite easy labels, while universally recognizable answers like RBI were solved by multiple profiles, confirming the need to keep the first rule unchanged and prioritize headline or general-knowledge answers."
+}

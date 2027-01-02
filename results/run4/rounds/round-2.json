@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-02",
+  "grid": [
+    "I##GENEVA",
+    "N######E#",
+    "C######N#",
+    "E#SMRITI#",
+    "P#I##N#C#",
+    "T#KINDLE#",
+    "I#K##I###",
+    "ODISHA###",
+    "N#M######"
+  ],
+  "words": [
+    {
+      "answer": "INCEPTION",
+      "topic": "entertainment",
+      "source": {
+        "title": "Christopher Nolan pays tribute to Michael Caine: ‘How lucky were we to work with him?’",
+        "url": "https://www.thehindu.com/entertainment/movies/christopher-nolan-pays-tribute-to-michael-caine-how-lucky-were-we-to-work-with-him/article71767946.ece",
+        "published_date": "2026-12-02"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "clue": "2010 Christopher Nolan film about dream-sharing."
+    },
+    {
+      "answer": "GENEVA",
+      "topic": "sports",
+      "source": {
+        "title": "The chess tribe is growing fast",
+        "url": "https://www.thehindu.com/sport/the-chess-tribe-is-growing-fast/article71770640.ece",
+        "published_date": "2026-12-02"
+      },
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "clue": "Swiss city hosting the World chess championship match."
+    },
+    {
+      "answer": "VENICE",
+      "topic": "entertainment",
+      "source": {
+        "title": "India Biennale 2026 | “It’s a wedding on steroids”",
+        "url": "https://www.thehindu.com/entertainment/art/india-biennale-2026-new-delhi-ministry-of-culture-purana-qila-sharan-apparao-shefali-varma/article71768062.ece",
+        "published_date": "2026-12-02"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "clue": "City whose Biennale inspired Delhi's art event."
+    },
+    {
+      "answer": "SMRITI",
+      "topic": "sports",
+      "source": {
+        "title": "India captain Smriti juggles multiple challenges as women’s cricket team’s calendar features big ticket tournaments",
+        "url": "https://www.thehindu.com/sport/cricket/india-captain-smriti-juggles-multiple-challenges-as-womens-cricket-teams-calendar-features-big-ticket-tournaments/article71770642.ece",
+        "published_date": "2026-12-02"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "clue": "She juggles workload challenges ahead of the inaugural women’s Champions Trophy."
+    },
+    {
+      "answer": "SIKKIM",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Bokshi’: How Bhargav Saikia and Harsh Vaibhav created a folk horror film rooted in Sikkim",
+        "url": "https://www.thehindu.com/entertainment/movies/bokshi-how-bhargav-saikia-and-harsh-vaibhav-created-a-folk-horror-film-rooted-in-sikkim/article71741789.ece",
+        "published_date": "2026-12-02"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "clue": "Northeastern Indian state where the folk horror film Bokshi is set."
+    },
+    {
+      "answer": "INDIA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "DHL Supply Chain launches EV, battery logistics CoE",
+        "url": "https://www.thehindu.com/business/dhl-supply-chain-launches-ev-battery-logistics-coe/article71770547.ece",
+        "published_date": "2026-12-02"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "clue": "Country where DHL launched its EV and Battery Logistics Center of Excellence."
+    },
+    {
+      "answer": "KINDLE",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why is Amazon shutting down Kindle marketplace in India | Explained",
+        "url": "https://www.thehindu.com/sci-tech/technology/why-is-amazon-shutting-down-kindle-marketplace-in-india-explained/article71768253.ece",
+        "published_date": "2026-12-02"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "clue": "Digital reading brand whose Indian store closes, pushing buyers to Amazon.com."
+    },
+    {
+      "answer": "ODISHA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJD to back women's quota, delimitation bills in Rajya Sabha, says it doesn't imply supporting BJP",
+        "url": "https://www.thehindu.com/news/national/odisha/bjd-to-back-womens-quota-delimitation-bills-in-rajya-sabha-says-it-doesnt-imply-supporting-bjp/article71769220.ece",
+        "published_date": "2026-12-02"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "clue": "State where BJD supports women’s quota but denies backing the BJP."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SMRITI"
+        },
+        {
+          "word": "2A",
+          "guess": "GENEVA"
+        },
+        {
+          "word": "6A",
+          "guess": "KINDLE"
+        },
+        {
+          "word": "3D",
+          "guess": "VENICE"
+        },
+        {
+          "word": "1D",
+          "guess": "INCEPTION"
+        },
+        {
+          "word": "4D",
+          "guess": "SIKKIM"
+        },
+        {
+          "word": "7A",
+          "guess": "ORISSA"
+        },
+        {
+          "word": "5D",
+          "guess": "INDIA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "GENEVA"
+        },
+        {
+          "word": "3D",
+          "guess": "VENICE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "KINDLE"
+        },
+        {
+          "word": "7A",
+          "guess": "KERALA"
+        },
+        {
+          "word": "5D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "1D",
+          "guess": "INCEPTION"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "KINDLE"
+        },
+        {
+          "word": "5D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "7A",
+          "guess": "ODISHA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": "ZURICH"
+        },
+        {
+          "word": "1D",
+          "guess": "INCEPTION"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

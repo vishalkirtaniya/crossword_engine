@@ -102,5 +102,6 @@ class Strategy(FrozenModel):
 class RuleUpdate(DraftModel):
     """What the reflector may propose after a round."""
 
-    clue_rules: list[str] = Field(max_length=6)
-    reason: str
+    add: str = ""  # empty means no new rule
+    replace: int | None = None  # number of a learned rule to swap out
+    reason: str = ""

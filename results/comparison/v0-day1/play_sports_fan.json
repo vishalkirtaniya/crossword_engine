@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "3A",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": "BENGALURU"
+    },
+    {
+      "word": "8A",
+      "guess": "LUCKNOW"
+    },
+    {
+      "word": "4D",
+      "guess": "SENSEX"
+    },
+    {
+      "word": "5A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": "TATA"
+    },
+    {
+      "word": "2D",
+      "guess": "MANNAR"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+}

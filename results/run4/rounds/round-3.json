@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-03",
+  "grid": [
+    "##T######",
+    "GOA##V##T",
+    "##T##O##E",
+    "##APPLE#L",
+    "###A#T##U",
+    "###NARANG",
+    "###D#O##U",
+    "#MAYAN###",
+    "###A#####"
+  ],
+  "words": [
+    {
+      "answer": "TATA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Sons forms core group of senior execs for IPO, aims for H2 2027 listing",
+        "url": "https://www.thehindu.com/business/tata-sons-forms-core-group-of-senior-execs-for-ipo-aims-for-h2-2027-listing/article71774458.ece",
+        "published_date": "2026-12-03"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "clue": "Indian conglomerate whose holding company plans a major IPO listing."
+    },
+    {
+      "answer": "GOA",
+      "topic": "sports",
+      "source": {
+        "title": "IPL 2027 auction: Stokes among 282 players in the fray",
+        "url": "https://www.thehindu.com/sport/cricket/ipl-2027-auction-stokes-among-282-players-in-the-fray/article71774415.ece",
+        "published_date": "2026-12-03"
+      },
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "clue": "Indian state hosting the IPL 2027 mini auction"
+    },
+    {
+      "answer": "VOLTRON",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Voltron’ trailer: Henry Cavill leads a universal battle against evil in Prime Video’s live-action film adaptation",
+        "url": "https://www.thehindu.com/entertainment/movies/voltron-trailer-henry-cavill-prime-video-sterling-k-brown-daniel-quinn-toye-alba-baptista-rawson-marshall-thurber/article71772664.ece",
+        "published_date": "2026-12-03"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "clue": "Defender of the Universe formed by five robotic lions"
+    },
+    {
+      "answer": "TELUGU",
+      "topic": "entertainment",
+      "source": {
+        "title": "Muralikanth Devasoth interview: ‘Alias Rukmini’ is a story of a couple, not a larger-than-life film",
+        "url": "https://www.thehindu.com/entertainment/movies/muralikanth-devasoth-interview-alias-rukmini-is-a-story-of-a-couple-not-a-larger-than-life-film/article71764517.ece",
+        "published_date": "2026-12-03"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "clue": "Language of the film Alias Rukmini"
+    },
+    {
+      "answer": "APPLE",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Apple retail stores face iPhone Duo parts shortages: Report",
+        "url": "https://www.thehindu.com/sci-tech/technology/apple-retail-stores-faceiphone-duo-parts-shortages-report/article71771739.ece",
+        "published_date": "2026-12-03"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "clue": "Company behind the iPhone Duo facing replacement screen supply issues."
+    },
+    {
+      "answer": "PANDYA",
+      "topic": "sports",
+      "source": {
+        "title": "Syed Mushtaq Ali Trophy: Yash Kadam attributes his success to instincts and self-belief",
+        "url": "https://www.thehindu.com/sport/cricket/syed-mushtaq-ali-trophy-yash-kadam-attributes-his-success-to-instincts-and-self-belief/article71774129.ece",
+        "published_date": "2026-12-03"
+      },
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "clue": "Mumbai Indians captain whose brother Krunal also plays international cricket."
+    },
+    {
+      "answer": "NARANG",
+      "topic": "sports",
+      "source": {
+        "title": "Gagan Narang confirmed as next IOA president",
+        "url": "https://www.thehindu.com/sport/gagan-narang-confirmed-as-next-ioa-president/article71772703.ece",
+        "published_date": "2026-12-03"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "clue": "Olympic shooter confirmed as next Indian Olympic Association president."
+    },
+    {
+      "answer": "MAYAN",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Mayan: Chapter 1’ movie review: Dated treatment drags down an engaging narrative",
+        "url": "https://www.thehindu.com/entertainment/movies/mayan-chapter-1-movie-review-dated-treatment-drags-down-an-engaging-narrative/article71773706.ece",
+        "published_date": "2026-12-03"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "clue": "Jayasurya police drama with occult rituals and folkloric figures"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "GOA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "HARDIK"
+        },
+        {
+          "word": "1D",
+          "guess": "TATA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "APPLE"
+        },
+        {
+          "word": "8A",
+          "guess": "POLIS"
+        },
+        {
+          "word": "4D",
+          "guess": "FRENCH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "VOLTRON"
+        },
+        {
+          "word": "1D",
+          "guess": "TATA"
+        },
+        {
+          "word": "4D",
+          "guess": "TELUGU"
+        },
+        {
+          "word": "8A",
+          "guess": "MAYAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "APPLE"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TATA"
+        },
+        {
+          "word": "5A",
+          "guess": "APPLE"
+        },
+        {
+          "word": "7A",
+          "guess": "GUKESH"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "VOLTRON"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "MALAYA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

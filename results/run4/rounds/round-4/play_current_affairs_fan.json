@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "8A",
+      "guess": "RBI"
+    },
+    {
+      "word": "2D",
+      "guess": "TIRUPATI"
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "1A",
+      "guess": ""
+    },
+    {
+      "word": "6D",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": "BHARATA"
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+}

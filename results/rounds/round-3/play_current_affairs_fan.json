@@ -2,38 +2,38 @@
   "persona": "current_affairs_fan",
   "attempts": [
     {
-      "word": "1D",
-      "guess": "TATA"
+      "word": "8A",
+      "guess": "GOOGLE"
     },
     {
-      "word": "5A",
-      "guess": "APPLE"
+      "word": "1D",
+      "guess": "SENATE"
     },
     {
       "word": "7A",
-      "guess": "GUKESH"
-    },
-    {
-      "word": "8A",
-      "guess": ""
-    },
-    {
-      "word": "2A",
-      "guess": ""
+      "guess": "EDIFICE"
     },
     {
       "word": "3D",
-      "guess": "VOLTRON"
+      "guess": "TAM"
     },
     {
-      "word": "6D",
+      "word": "6A",
+      "guess": "TATASTAR"
+    },
+    {
+      "word": "4A",
+      "guess": "JITESH"
+    },
+    {
+      "word": "5D",
       "guess": ""
     },
     {
-      "word": "4D",
-      "guess": "MALAYA"
+      "word": "2D",
+      "guess": ""
     }
   ],
   "gave_up": false,
-  "words_solved": 3
+  "words_solved": 2
 }

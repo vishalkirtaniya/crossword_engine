@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": "TAMILNADU"
+    },
+    {
+      "word": "3D",
+      "guess": "TESLA"
+    },
+    {
+      "word": "8A",
+      "guess": "BENGALURU"
+    },
+    {
+      "word": "7A",
+      "guess": "TANZANIA"
+    },
+    {
+      "word": "1A",
+      "guess": ""
+    },
+    {
+      "word": "6D",
+      "guess": "ANIME"
+    },
+    {
+      "word": "5A",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": "COIR"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+}

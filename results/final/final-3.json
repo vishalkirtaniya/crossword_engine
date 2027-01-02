@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "##T#I####",
+    "#SENSEX##",
+    "##L#T####",
+    "##AMAZON#",
+    "T#N#N#D##",
+    "E#GABRIEL",
+    "X#A#U#Y##",
+    "A#N#L#A##",
+    "STAR##N##"
+  ],
+  "words": [
+    {
+      "answer": "TELANGANA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Telangana High Court sets norms for AI usage in administration",
+        "url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "clue": "Indian state whose High Court set norms for AI usage in administration."
+    },
+    {
+      "answer": "ISTANBUL",
+      "topic": "sports",
+      "source": {
+        "title": "An unfortunate end to Bodhana’s extraordinary run",
+        "url": "https://www.thehindu.com/sport/an-unfortunate-end-to-bodhanas-extraordinary-run/article71877799.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "clue": "Turkish city hosting the women’s World blitz chess final."
+    },
+    {
+      "answer": "SENSEX",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices",
+        "url": "https://www.thehindu.com/business/markets/stock-markets-end-first-trading-session-of-2027-on-bearish-note-amid-sharp-rally-in-oil-prices/article71879983.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "clue": "Indian stock index that opened 2027 with a bearish note."
+    },
+    {
+      "answer": "AMAZON",
+      "topic": "entertainment",
+      "source": {
+        "title": "Singer-songwriter Arjun Dev on following his musical dreams and his latest single ‘Minsaara kaadhal’",
+        "url": "https://www.thehindu.com/entertainment/music/singer-songwriter-arjun-dev-on-following-his-musical-dreams-and-his-latest-single-minsaara-kaadhal/article71868591.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "clue": "Seattle company where Arjun Dev worked for eight years."
+    },
+    {
+      "answer": "ODIYAN",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Odiyan’: First look of Rahul Sadasivan’s film with Prithviraj Sukumaran and Manju Warrier out",
+        "url": "https://www.thehindu.com/entertainment/movies/odiyan-the-age-of-illusion-rahul-sadasivan-prithviraj-sukumaran-manju-warrier-karan-johar/article71879640.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "clue": "Upcoming horror film starring Prithviraj Sukumaran and Manju Warrier."
+    },
+    {
+      "answer": "TEXAS",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta to pay Texas $150 million over Cambridge Analytica scandal",
+        "url": "https://www.thehindu.com/sci-tech/technology/meta-to-pay-texas-150-million-over-cambridge-analytica-scandal/article71878905.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "clue": "U.S. state receiving $150 million from Meta over the Cambridge Analytica scandal."
+    },
+    {
+      "answer": "GABRIEL",
+      "topic": "sports",
+      "source": {
+        "title": "Real Madrid reaches agreement with Manchester United to sign 16-year-old striker Gabriel",
+        "url": "https://www.thehindu.com/sport/football/real-madrid-reaches-agreement-with-manchester-united-to-sign-16-year-old-striker-gabriel/article71879119.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "clue": "16-year-old striker moving from Manchester United to Real Madrid."
+    },
+    {
+      "answer": "STAR",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Ahsoka’ Season 2 trailer: Rosario Dawson and Hayden Christensen return as Thrawn’s war threatens the Galaxy",
+        "url": "https://www.thehindu.com/entertainment/movies/ahsoka-season-2-trailer-rosario-dawson-and-hayden-christensen-return-as-thrawns-war-threatens-the-galaxy/article71879946.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "clue": "Franchise that includes Ahsoka and The Mandalorian."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ISTANBUL"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "STAR"
+        },
+        {
+          "word": "5D",
+          "guess": "HORROR"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "AMAZON"
+        },
+        {
+          "word": "5D",
+          "guess": "ODIYAN"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6D",
+          "guess": "TEXAS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "ISTANBUL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6D",
+          "guess": "TEXAS"
+        },
+        {
+          "word": "2D",
+          "guess": "ISTANBUL"
+        },
+        {
+          "word": "4A",
+          "guess": "AMAZON"
+        },
+        {
+          "word": "8A",
+          "guess": "STAR"
+        },
+        {
+          "word": "7A",
+          "guess": "GABRIEL"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

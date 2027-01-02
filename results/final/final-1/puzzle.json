@@ -1,0 +1,232 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "###K##M##",
+    "##JAILER#",
+    "###R##L##",
+    "#PUNJAB#K",
+    "###A##O#E",
+    "###T##U#R",
+    "##NAVORIA",
+    "###K##N#L",
+    "TATA#META"
+  ],
+  "words": [
+    {
+      "answer": "KARNATAKA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How is drought declared in India",
+        "url": "https://www.thehindu.com/sci-tech/energy-and-environment/drought-declaration-2026-tamil-nadu-gujarat-karnataka-explained/article71868234.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "clue": "State that declared 217 of 240 taluks drought-hit"
+    },
+    {
+      "answer": "MELBOURNE",
+      "topic": "sports",
+      "source": {
+        "title": "Australia stages a 2nd-innings comeback vs New Zealand in the 3rd Test at the MCG",
+        "url": "https://www.thehindu.com/sport/cricket/australia-stages-a-2nd-innings-comeback-vs-new-zealand-in-the-3rd-test-at-the-mcg/article71867945.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "clue": "Australian city hosting this Test match."
+    },
+    {
+      "answer": "JAILER",
+      "topic": "entertainment",
+      "source": {
+        "title": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu Vaanam’ and more",
+        "url": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "clue": "Rajinikanth film whose 2026 sequel became the highest-grossing Tamil film of all time."
+    },
+    {
+      "answer": "PUNJAB",
+      "topic": "sports",
+      "source": {
+        "title": "Vijay Hazare Trophy: Punjab, Chhattisgarh advance; Delhi loses",
+        "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-punjab-chhattisgarh-advance-delhi-loses/article71868980.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "clue": "Indian state that topped Elite Group C in the Vijay Hazare Trophy."
+    },
+    {
+      "answer": "KERALA",
+      "topic": "sports",
+      "source": {
+        "title": "Vijay Hazare Trophy: Gallant Pondicherry falls short; U.P. makes the last eight",
+        "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-gallant-pondicherry-falls-short-up-makes-the-last-eight/article71870030.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "clue": "Indian state whose captain scored 107 in the Vijay Hazare Trophy."
+    },
+    {
+      "answer": "NAVORIA",
+      "topic": "entertainment",
+      "source": {
+        "title": "The many worlds of Chimbudeven: On ‘Navoria’ and reviving forgotten genres",
+        "url": "https://www.thehindu.com/entertainment/movies/chimbudeven-interview-navoria-vemal-clint-eastwood-irumbukkottai-murattu-singam-imsai-arasan-24am-pulikesi/article71866312.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "clue": "Chimbudeven’s upcoming fantasy action-comedy releasing on January 1, 2027."
+    },
+    {
+      "answer": "TATA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Trusts given time till January 15 to resolve disputes ‘amicably’ by Charity Commissioner",
+        "url": "https://www.thehindu.com/business/Industry/tata-trusts-given-time-till-january-15-to-resolve-disputes-amicably-by-charity-commissioner/article71867375.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "clue": "Indian conglomerate whose trusts face Charity Commissioner deadline"
+    },
+    {
+      "answer": "META",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why are Indian and U.K. regulators taking on Meta over WhatsApp’s AI restrictions?",
+        "url": "https://www.thehindu.com/sci-tech/technology/why-are-indian-and-uk-regulators-taking-on-meta-over-whatsapps-ai-restrictions/article71867335.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "clue": "Company owning WhatsApp facing AI chatbot restrictions scrutiny"
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MELBOURNE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "NAVORIA"
+        },
+        {
+          "word": "3A",
+          "guess": "JAILER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "TAMILN"
+        },
+        {
+          "word": "7A",
+          "guess": "TATA"
+        },
+        {
+          "word": "8A",
+          "guess": "FACE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KARNATAKA"
+        },
+        {
+          "word": "7A",
+          "guess": "TATA"
+        },
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

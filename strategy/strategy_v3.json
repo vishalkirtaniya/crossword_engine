@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "hard_clue_share": 0.25,
-  "max_headline_answers": 5,
+  "hard_clue_share": 0.0,
+  "max_headline_answers": 6,
   "topic_limits": {
     "sports": 3,
     "entertainment": 3,
@@ -9,46 +9,45 @@
     "other": 0
   },
   "clue_rules": [
-    "Prefer answers that appear in headlines or are widely known general knowledge rather than article-specific details.",
-    "Write clues using broad categories and common facts so readers outside the topic can solve them.",
-    "Avoid proper nouns, names, and places that require niche domain knowledge unless they are universally recognizable.",
-    "Ensure each clue points to exactly one answer by including a distinctive, non-ambiguous descriptor.",
-    "Keep clues under 12 words and independent of the full article context.",
-    "Balance clue difficulty across all reader profiles so no single profile misses more than two answers."
+    "Keep each clue under 12 words.",
+    "Name the event or person so the clue makes sense on its own.",
+    "Write clues solvable using only information in the clue itself.",
+    "Avoid clues that require outside knowledge beyond the clue itself.",
+    "Use answer words that are directly named or strongly implied in the clue itself."
   ],
   "solve_counts": {
-    "own/hard/body": [
-      4,
-      6
+    "own/easy/body": [
+      10,
+      13
     ],
     "own/hard/headline": [
-      6,
-      6
-    ],
-    "other/easy/headline": [
-      10,
-      14
-    ],
-    "other/hard/body": [
-      2,
-      12
-    ],
-    "other/easy/body": [
       3,
-      10
-    ],
-    "own/easy/headline": [
-      5,
-      7
-    ],
-    "own/easy/body": [
-      5,
-      5
+      4
     ],
     "other/hard/headline": [
-      7,
-      12
+      3,
+      8
+    ],
+    "other/easy/headline": [
+      0,
+      6
+    ],
+    "own/hard/body": [
+      3,
+      4
+    ],
+    "other/easy/body": [
+      11,
+      26
+    ],
+    "own/easy/headline": [
+      3,
+      3
+    ],
+    "other/hard/body": [
+      3,
+      8
     ]
   },
-  "reason": "Average solved 3.7. Sports and current affairs fans each solved only three answers, revealing that clues were too niche for those profiles."
+  "reason": "Solved {'sports_fan': 2, 'entertainment_fan': 2, 'current_affairs_fan': 2}. 3 below target, 0 above; overall difficulty made easier. Rule changed because: Readers repeatedly guessed proper names or entities mentioned in the clue rather than the intended answer, showing the clue wording points to the wrong word."
 }

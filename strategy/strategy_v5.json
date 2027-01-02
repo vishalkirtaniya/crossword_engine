@@ -1,7 +1,7 @@
 {
   "version": 5,
   "hard_clue_share": 0.0,
-  "max_headline_answers": 7,
+  "max_headline_answers": 8,
   "topic_limits": {
     "sports": 3,
     "entertainment": 3,
@@ -9,46 +9,46 @@
     "other": 0
   },
   "clue_rules": [
-    "Prefer answers that appear in headlines or are widely known general knowledge rather than article-specific details.",
-    "Write clues using broad categories and common facts so readers outside the topic can solve them.",
-    "Avoid proper nouns, names, and places that require niche domain knowledge unless they are universally recognizable.",
-    "Ensure each clue points to exactly one answer by including a distinctive, non-ambiguous descriptor.",
-    "Keep clues under 12 words and independent of the full article context.",
-    "Balance clue difficulty across all reader profiles so no single profile misses more than one answer."
+    "Keep each clue under 12 words.",
+    "Name the event or person so the clue makes sense on its own.",
+    "Write clues solvable using only information in the clue itself.",
+    "Avoid clues that require outside knowledge beyond the clue itself.",
+    "Use answer words that are directly named or strongly implied in the clue itself.",
+    "Use full, widely recognized names rather than abbreviations in answers."
   ],
   "solve_counts": {
-    "own/hard/body": [
-      4,
-      6
+    "own/easy/body": [
+      21,
+      28
     ],
     "own/hard/headline": [
-      8,
+      3,
+      4
+    ],
+    "other/hard/headline": [
+      3,
       8
     ],
     "other/easy/headline": [
-      16,
-      30
-    ],
-    "other/hard/body": [
       2,
-      12
+      8
+    ],
+    "own/hard/body": [
+      3,
+      4
     ],
     "other/easy/body": [
-      5,
-      19
+      24,
+      56
     ],
     "own/easy/headline": [
-      12,
-      16
+      4,
+      4
     ],
-    "own/easy/body": [
-      7,
-      10
-    ],
-    "other/hard/headline": [
-      8,
-      14
+    "other/hard/body": [
+      3,
+      8
     ]
   },
-  "reason": "Average solved 4.7. Entertainment fan missed five answers while others missed at most one, so the balance rule must tighten the allowed miss count."
+  "reason": "Solved {'sports_fan': 4, 'entertainment_fan': 6, 'current_affairs_fan': 3}. 2 below target, 0 above; overall difficulty made easier. Rule changed because: Readers missed or misguessed short abbreviated answers while longer full-name answers were solved consistently."
 }

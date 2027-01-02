@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "6A",
+      "guess": "NAVORIA"
+    },
+    {
+      "word": "3A",
+      "guess": "JAILER"
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": "TAMILN"
+    },
+    {
+      "word": "7A",
+      "guess": "TATA"
+    },
+    {
+      "word": "8A",
+      "guess": "FACE"
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

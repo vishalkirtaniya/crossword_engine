@@ -2,38 +2,38 @@
   "persona": "sports_fan",
   "attempts": [
     {
-      "word": "4A",
-      "guess": "SMRITI"
-    },
-    {
-      "word": "2A",
-      "guess": "GENEVA"
-    },
-    {
-      "word": "6A",
-      "guess": "KINDLE"
-    },
-    {
       "word": "3D",
-      "guess": "VENICE"
-    },
-    {
-      "word": "1D",
-      "guess": "INCEPTION"
-    },
-    {
-      "word": "4D",
-      "guess": "SIKKIM"
+      "guess": "ASHWIN"
     },
     {
       "word": "7A",
-      "guess": "ORISSA"
+      "guess": "GENEVA"
+    },
+    {
+      "word": "1A",
+      "guess": "BATMAN"
+    },
+    {
+      "word": "1D",
+      "guess": "BRABOURNE"
     },
     {
       "word": "5D",
-      "guess": "INDIA"
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": "RSA"
+    },
+    {
+      "word": "2D",
+      "guess": "TYAGIRAJA"
+    },
+    {
+      "word": "4A",
+      "guess": ""
     }
   ],
   "gave_up": false,
-  "words_solved": 7
+  "words_solved": 5
 }

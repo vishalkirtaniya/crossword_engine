@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": "ISTANBUL"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "3A",
+      "guess": "SENSEX"
+    },
+    {
+      "word": "6D",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "8A",
+      "guess": "STAR"
+    },
+    {
+      "word": "5D",
+      "guess": "HORROR"
+    },
+    {
+      "word": "4A",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

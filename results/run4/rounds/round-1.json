@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-01",
+  "grid": [
+    "#S####P##",
+    "FINANCE##",
+    "#R####R#N",
+    "#A####T#E",
+    "#J##ROHIT",
+    "####U###F",
+    "#UDUPI##L",
+    "####E###I",
+    "###SENSEX"
+  ],
+  "words": [
+    {
+      "answer": "SIRAJ",
+      "topic": "sports",
+      "source": {
+        "title": "Question my decision, never my intention: Gambhir hits back at experts criticising his selection calls",
+        "url": "https://www.thehindu.com/sport/cricket/question-my-decision-never-my-intention-gambhir-hits-back-at-detractors/article71763910.ece",
+        "published_date": "2026-12-01"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "clue": "Pacer whose selection omission drew Gambhir's sharp reply"
+    },
+    {
+      "answer": "PERTH",
+      "topic": "sports",
+      "source": {
+        "title": "New Zealand wary sandpaper scandal could fire up Australia for Test series",
+        "url": "https://www.thehindu.com/sport/cricket/new-zealand-wary-sandpaper-scandal-could-fire-up-australia-for-test-series/article71764004.ece",
+        "published_date": "2026-12-01"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "clue": "Venue where New Zealand's Test series against Australia begins"
+    },
+    {
+      "answer": "FINANCE",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Centre’s GST collections jump 27% to ₹2.16 lakh crore in November, reflecting festive season activity",
+        "url": "https://www.thehindu.com/business/Economy/gross-gst-mop-up-rises-27-to-over-216-lakh-crore-in-november/article71764021.ece",
+        "published_date": "2026-12-01"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "clue": "Government department overseeing gross GST revenue of ₹2.16 lakh crore."
+    },
+    {
+      "answer": "NETFLIX",
+      "topic": "entertainment",
+      "source": {
+        "title": "Pakistan asks Netflix to block Indian content, citing curbs on Pakistani shows in India",
+        "url": "https://www.thehindu.com/entertainment/movies/pakistan-asks-netflix-to-block-indian-content-citing-curbs-on-pakistani-shows-in-india/article71764042.ece",
+        "published_date": "2026-12-01"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "clue": "Streaming giant asked by Pakistan to block Indian-origin content."
+    },
+    {
+      "answer": "ROHIT",
+      "topic": "sports",
+      "source": {
+        "title": "Rohit cleared for take-off",
+        "url": "https://www.thehindu.com/sport/cricket/rohit-cleared-for-take-off/article71762592.ece",
+        "published_date": "2026-12-01"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "clue": "Six-time IPL title-winning captain returning to MI helm"
+    },
+    {
+      "answer": "RUPEE",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Rupee strengthens 70 paise to 91.70 against U.S. dollar",
+        "url": "https://www.thehindu.com/business/markets/rupee-strengthens-70-paise-to-9170-against-us-dollar/article71763804.ece",
+        "published_date": "2026-12-01"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "clue": "Indian currency that strengthened 70 paise to 91.70 against the dollar."
+    },
+    {
+      "answer": "UDUPI",
+      "topic": "entertainment",
+      "source": {
+        "title": "KGS's Nrithya Choodamani award recipient Indira Kadambi: A Journey Through Dance, Music and Life",
+        "url": "https://www.thehindu.com/entertainment/dance/indira-kadambi-bharatanatyam-dance-journey-nrithya-choodamani/article71705606.ece",
+        "published_date": "2026-12-01"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "clue": "Karnataka town near Kundapura named in the dance profile."
+    },
+    {
+      "answer": "SENSEX",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Stock markets decline amid profit-taking after November rally, Sensex falls 538 points",
+        "url": "https://www.thehindu.com/business/markets/stock-markets-decline-amid-profit-taking-after-november-rally-sensex-falls-538-points/article71764942.ece",
+        "published_date": "2026-12-01"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "clue": "Bombay stock index that fell 538 points after a November rally."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SIRAJ"
+        },
+        {
+          "word": "5A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "2D",
+          "guess": "PERTH"
+        },
+        {
+          "word": "5D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "7A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "3A",
+          "guess": "FINANCE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "6A",
+          "guess": "UDUPI"
+        },
+        {
+          "word": "7A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "5D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": "REVENUE"
+        },
+        {
+          "word": "2D",
+          "guess": "WELLI"
+        },
+        {
+          "word": "5A",
+          "guess": "ROHIT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RUPEE"
+        },
+        {
+          "word": "7A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "RAHUL"
+        },
+        {
+          "word": "4D",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "2D",
+          "guess": "ARENA"
+        },
+        {
+          "word": "5A",
+          "guess": "ROHIT"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "version": 3,
+  "hard_clue_share": 0.25,
+  "max_headline_answers": 5,
+  "topic_limits": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 3,
+    "other": 0
+  },
+  "clue_rules": [
+    "Prefer answers that appear in headlines or are widely known general knowledge rather than article-specific details.",
+    "Write clues using broad categories and common facts so readers outside the topic can solve them.",
+    "Avoid proper nouns, names, and places that require niche domain knowledge unless they are universally recognizable.",
+    "Ensure each clue points to exactly one answer by including a distinctive, non-ambiguous descriptor.",
+    "Keep clues under 12 words and independent of the full article context.",
+    "Balance clue difficulty across all reader profiles so no single profile misses more than two answers."
+  ],
+  "solve_counts": {
+    "own/hard/body": [
+      4,
+      6
+    ],
+    "own/hard/headline": [
+      6,
+      6
+    ],
+    "other/easy/headline": [
+      10,
+      14
+    ],
+    "other/hard/body": [
+      2,
+      12
+    ],
+    "other/easy/body": [
+      3,
+      10
+    ],
+    "own/easy/headline": [
+      5,
+      7
+    ],
+    "own/easy/body": [
+      5,
+      5
+    ],
+    "other/hard/headline": [
+      7,
+      12
+    ]
+  },
+  "reason": "Average solved 3.7. Sports and current affairs fans each solved only three answers, revealing that clues were too niche for those profiles."
+}

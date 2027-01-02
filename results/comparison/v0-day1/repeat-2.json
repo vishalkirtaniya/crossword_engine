@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "7A",
+        "guess": ""
+      },
+      {
+        "word": "8A",
+        "guess": "LUCKNOW"
+      },
+      {
+        "word": "3A",
+        "guess": ""
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "4D",
+        "guess": "SENSEX"
+      },
+      {
+        "word": "5A",
+        "guess": "RAVEN"
+      },
+      {
+        "word": "6A",
+        "guess": "TATA"
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 3
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "2D",
+        "guess": "MANNAR"
+      },
+      {
+        "word": "5A",
+        "guess": "JAWAN"
+      },
+      {
+        "word": "3A",
+        "guess": "WHAT"
+      },
+      {
+        "word": "1D",
+        "guess": "BANGALORE"
+      },
+      {
+        "word": "4D",
+        "guess": "SENSEX"
+      },
+      {
+        "word": "6A",
+        "guess": "TATA"
+      },
+      {
+        "word": "7A",
+        "guess": "BALLER"
+      },
+      {
+        "word": "8A",
+        "guess": "CHENNAI"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 3
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "3A",
+        "guess": "META"
+      },
+      {
+        "word": "6A",
+        "guess": "TATA"
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "4D",
+        "guess": "SENSEX"
+      },
+      {
+        "word": "7A",
+        "guess": "BALLER"
+      },
+      {
+        "word": "5A",
+        "guess": ""
+      },
+      {
+        "word": "8A",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": "MANNAA"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 3
+  }
+]

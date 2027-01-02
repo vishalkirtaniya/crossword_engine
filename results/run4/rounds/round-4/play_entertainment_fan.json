@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "1A",
+      "guess": ""
+    },
+    {
+      "word": "3D",
+      "guess": "TELEGRAM"
+    },
+    {
+      "word": "8A",
+      "guess": "RBI"
+    },
+    {
+      "word": "7A",
+      "guess": "SHRADDHA"
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": "TAMASHA"
+    },
+    {
+      "word": "6D",
+      "guess": "ANDHRA"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+}

@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      },
+      {
+        "word": "4D",
+        "guess": "EDEN"
+      },
+      {
+        "word": "5A",
+        "guess": "SENSEX"
+      },
+      {
+        "word": "7A",
+        "guess": ""
+      },
+      {
+        "word": "1A",
+        "guess": "COTTON"
+      },
+      {
+        "word": "6A",
+        "guess": "CHENNAI"
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 4
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "3D",
+        "guess": ""
+      },
+      {
+        "word": "1A",
+        "guess": "COTTON"
+      },
+      {
+        "word": "2D",
+        "guess": "TAMILNADU"
+      },
+      {
+        "word": "6A",
+        "guess": "CHENNAI"
+      },
+      {
+        "word": "5A",
+        "guess": "SENSEX"
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "7A",
+        "guess": "ANTHONY"
+      },
+      {
+        "word": "4D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 3
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "1A",
+        "guess": "COTTON"
+      },
+      {
+        "word": "2D",
+        "guess": "TAMILNADU"
+      },
+      {
+        "word": "5A",
+        "guess": "SENSEX"
+      },
+      {
+        "word": "6A",
+        "guess": "CHENNAI"
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "7A",
+        "guess": ""
+      },
+      {
+        "word": "4D",
+        "guess": "EDEN"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 4
+  }
+]

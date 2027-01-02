@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "5A",
+      "guess": "TANTARA"
+    },
+    {
+      "word": "4A",
+      "guess": "COIR"
+    },
+    {
+      "word": "3D",
+      "guess": "TESLA"
+    },
+    {
+      "word": "6D",
+      "guess": "ANIME"
+    },
+    {
+      "word": "1A",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "8A",
+      "guess": "BENGALURU"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

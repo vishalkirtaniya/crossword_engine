@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "4A",
+      "guess": "AMAZON"
+    },
+    {
+      "word": "5D",
+      "guess": "ODIYAN"
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "3A",
+      "guess": "SENSEX"
+    },
+    {
+      "word": "6D",
+      "guess": "TEXAS"
+    },
+    {
+      "word": "8A",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": "ISTANBUL"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

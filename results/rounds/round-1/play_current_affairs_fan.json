@@ -2,38 +2,38 @@
   "persona": "current_affairs_fan",
   "attempts": [
     {
-      "word": "5D",
-      "guess": "RUPEE"
-    },
-    {
       "word": "7A",
-      "guess": "SENSEX"
+      "guess": "NIFTY"
     },
     {
-      "word": "3A",
+      "word": "5A",
+      "guess": ""
+    },
+    {
+      "word": "3D",
       "guess": ""
     },
     {
       "word": "1D",
-      "guess": "RAHUL"
-    },
-    {
-      "word": "4D",
-      "guess": "NETFLIX"
-    },
-    {
-      "word": "2D",
-      "guess": "ARENA"
-    },
-    {
-      "word": "5A",
-      "guess": "ROHIT"
+      "guess": "LADAKH"
     },
     {
       "word": "6A",
+      "guess": "SMITH"
+    },
+    {
+      "word": "5D",
+      "guess": "HISTO"
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
       "guess": ""
     }
   ],
   "gave_up": false,
-  "words_solved": 4
+  "words_solved": 3
 }

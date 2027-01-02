@@ -2,38 +2,38 @@
   "persona": "entertainment_fan",
   "attempts": [
     {
+      "word": "2D",
+      "guess": ""
+    },
+    {
       "word": "3D",
-      "guess": "VOLTRON"
+      "guess": ""
     },
     {
-      "word": "1D",
-      "guess": "TATA"
-    },
-    {
-      "word": "4D",
-      "guess": "TELUGU"
+      "word": "6A",
+      "guess": ""
     },
     {
       "word": "8A",
-      "guess": "MAYAN"
+      "guess": "AMAZON"
+    },
+    {
+      "word": "5D",
+      "guess": "MANILA"
+    },
+    {
+      "word": "1D",
+      "guess": "SENATE"
+    },
+    {
+      "word": "4A",
+      "guess": "JITESH"
     },
     {
       "word": "7A",
       "guess": ""
-    },
-    {
-      "word": "2A",
-      "guess": ""
-    },
-    {
-      "word": "5A",
-      "guess": "APPLE"
-    },
-    {
-      "word": "6D",
-      "guess": ""
     }
   ],
   "gave_up": false,
-  "words_solved": 5
+  "words_solved": 2
 }

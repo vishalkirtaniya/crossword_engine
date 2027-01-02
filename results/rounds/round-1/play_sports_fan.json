@@ -2,36 +2,36 @@
   "persona": "sports_fan",
   "attempts": [
     {
-      "word": "1D",
-      "guess": "SIRAJ"
-    },
-    {
-      "word": "5A",
-      "guess": "ROHIT"
-    },
-    {
       "word": "2D",
       "guess": "PERTH"
     },
     {
+      "word": "6A",
+      "guess": "SMITH"
+    },
+    {
       "word": "5D",
-      "guess": "RUPEE"
+      "guess": "MUSIC"
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": "ANDHRA"
     },
     {
       "word": "7A",
-      "guess": "SENSEX"
+      "guess": "NIFTY"
     },
     {
-      "word": "3A",
-      "guess": "FINANCE"
+      "word": "1D",
+      "guess": "LADAKH"
     },
     {
-      "word": "4D",
-      "guess": ""
-    },
-    {
-      "word": "6A",
-      "guess": ""
+      "word": "5A",
+      "guess": "MANO"
     }
   ],
   "gave_up": false,

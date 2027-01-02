@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "v0-day3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "###COTTON",
+    "###A#E###",
+    "#K#R#L#E#",
+    "#R#L#A#D#",
+    "#I#SENSEX",
+    "#S#E#G#N#",
+    "CHENNAI##",
+    "#N###N###",
+    "JAISWAL##"
+  ],
+  "words": [
+    {
+      "answer": "COTTON",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Textile industry gets relief with extension of Customs Duty exemption for cotton",
+        "url": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-gets-relief-with-extension-of-customs-duty-exemption-for-cotton/article71880515.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "clue": "Fibre whose duty-free import will aid Indian yarn and fabric exports."
+    },
+    {
+      "answer": "CARLSEN",
+      "topic": "sports",
+      "source": {
+        "title": "‘King’ Carlsen and drama remain inseparable",
+        "url": "https://www.thehindu.com/sport/king-carlsen-and-drama-remain-inseparable/article71877796.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "clue": "Chess player who had a heated exchange with an arbiter."
+    },
+    {
+      "answer": "TELANGANA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Telangana High Court sets norms for AI usage in administration",
+        "url": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "clue": "Indian state whose High Court set AI usage norms for administration."
+    },
+    {
+      "answer": "KRISHNA",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Father’ movie review: A bland and overly sentimental father-son drama",
+        "url": "https://www.thehindu.com/entertainment/movies/father-kannada-movie-review-father-review-prakash-raj-darling-krishna-bland-father-son-drama/article71879695.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "clue": "Actor playing a cab driver in a father-son drama."
+    },
+    {
+      "answer": "EDEN",
+      "topic": "sports",
+      "source": {
+        "title": "India vs Zimbabwe ODIs: Kanitkar downplays Shreyas’ ‘vulnerability’ against short-pitched deliveries",
+        "url": "https://www.thehindu.com/sport/cricket/india-vs-zimbabwe-odis-kanitkar-downplays-shreyas-vulnerability-against-short-pitched-deliveries/article71880815.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "clue": "Kolkata cricket ground hosting India vs Zimbabwe ODIs."
+    },
+    {
+      "answer": "SENSEX",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Stock markets end first trading session of 2027 on bearish note amid sharp rally in oil prices",
+        "url": "https://www.thehindu.com/business/markets/stock-markets-end-first-trading-session-of-2027-on-bearish-note-amid-sharp-rally-in-oil-prices/article71879983.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "clue": "Indian share index that fell on the first trading day of 2027."
+    },
+    {
+      "answer": "CHENNAI",
+      "topic": "entertainment",
+      "source": {
+        "title": "Chennai Margazhi Season report card: The highs, the lows and the way ahead",
+        "url": "https://www.thehindu.com/entertainment/music/chennai-margazhi-2026-the-highs-the-lows-and-the-way-ahead/article71866473.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "clue": "Indian city hosting the Margazhi Festival."
+    },
+    {
+      "answer": "JAISWAL",
+      "topic": "sports",
+      "source": {
+        "title": "Hazare Trophy: Powerhouses run into giant-killers in last eight",
+        "url": "https://www.thehindu.com/sport/powerhouses-run-into-giant-killers-in-last-eight/article71881320.ece",
+        "published_date": "2027-01-01"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "clue": "Player whose stats are listed for Mumbai in the cricket article."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "KARNATAKA"
+        },
+        {
+          "word": "1A",
+          "guess": "COTTON"
+        },
+        {
+          "word": "4D",
+          "guess": "EDEN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6A",
+          "guess": "CHENNAI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "TAMILNADU"
+        },
+        {
+          "word": "6A",
+          "guess": "CHENNAI"
+        },
+        {
+          "word": "5A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 2
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "COTTON"
+        },
+        {
+          "word": "2D",
+          "guess": "TAMILNADU"
+        },
+        {
+          "word": "5A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6A",
+          "guess": "CHENNAI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "EDEL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

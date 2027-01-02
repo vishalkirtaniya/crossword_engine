@@ -2,38 +2,38 @@
   "persona": "entertainment_fan",
   "attempts": [
     {
+      "word": "1D",
+      "guess": "SHARK"
+    },
+    {
+      "word": "3D",
+      "guess": "GHAZIPUR"
+    },
+    {
       "word": "1A",
       "guess": ""
     },
     {
-      "word": "3D",
-      "guess": "TELEGRAM"
+      "word": "4D",
+      "guess": "AMBETH"
     },
     {
-      "word": "8A",
-      "guess": "RBI"
-    },
-    {
-      "word": "7A",
-      "guess": "SHRADDHA"
-    },
-    {
-      "word": "5D",
-      "guess": ""
+      "word": "5A",
+      "guess": "EDI"
     },
     {
       "word": "2D",
-      "guess": ""
+      "guess": "AHMEDABAD"
     },
     {
-      "word": "4A",
-      "guess": "TAMASHA"
+      "word": "7A",
+      "guess": "MELBOURNE"
     },
     {
       "word": "6D",
-      "guess": "ANDHRA"
+      "guess": "REPO"
     }
   ],
   "gave_up": false,
-  "words_solved": 4
+  "words_solved": 5
 }

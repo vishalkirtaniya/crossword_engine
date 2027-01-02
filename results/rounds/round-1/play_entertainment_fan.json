@@ -2,38 +2,38 @@
   "persona": "entertainment_fan",
   "attempts": [
     {
-      "word": "4D",
-      "guess": "NETFLIX"
-    },
-    {
-      "word": "6A",
-      "guess": "UDUPI"
-    },
-    {
-      "word": "7A",
-      "guess": "SENSEX"
+      "word": "3D",
+      "guess": "PAKISTAN"
     },
     {
       "word": "5D",
-      "guess": "RUPEE"
+      "guess": "MUSIC"
     },
     {
       "word": "1D",
-      "guess": ""
+      "guess": "LADAKH"
     },
     {
-      "word": "3A",
-      "guess": "REVENUE"
+      "word": "6A",
+      "guess": "SMITH"
+    },
+    {
+      "word": "7A",
+      "guess": "NIFTY"
     },
     {
       "word": "2D",
-      "guess": "WELLI"
+      "guess": ""
     },
     {
       "word": "5A",
-      "guess": "ROHIT"
+      "guess": "MOHI"
+    },
+    {
+      "word": "4A",
+      "guess": "ANDHRA"
     }
   ],
   "gave_up": false,
-  "words_solved": 5
+  "words_solved": 6
 }

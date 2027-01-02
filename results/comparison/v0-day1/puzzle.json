@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "v0-day1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#B#S#####",
+    "META###S#",
+    "#N#N###E#",
+    "#G#JAWAN#",
+    "TATA###S#",
+    "#L#YORKER",
+    "#U#####X#",
+    "#R#######",
+    "LUCKNOW##"
+  ],
+  "words": [
+    {
+      "answer": "BENGALURU",
+      "topic": "sports",
+      "source": {
+        "title": "Manvanth Kumar adds more weapons to his repertoire",
+        "url": "https://www.thehindu.com/sport/cricket/manvanth-kumar-adds-more-weapons-to-his-repertoire/article71870032.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "clue": "City whose IPL side counts Virat Kohli among its stars."
+    },
+    {
+      "answer": "SANJAY",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sanjay Subrahmanyan makes room for the new and the familiar at his concert",
+        "url": "https://www.thehindu.com/entertainment/music/sanjay-subrahmanyan-makes-room-for-the-new-and-the-familiar-at-his-concert/article71845436.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "clue": "Carnatic vocalist who performed at Brahma Gana Sabha's R.R. Sabha Hall."
+    },
+    {
+      "answer": "META",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why are Indian and U.K. regulators taking on Meta over WhatsApp’s AI restrictions?",
+        "url": "https://www.thehindu.com/sci-tech/technology/why-are-indian-and-uk-regulators-taking-on-meta-over-whatsapps-ai-restrictions/article71867335.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "clue": "Firm whose own AI assistant allegedly gets an unfair advantage on WhatsApp."
+    },
+    {
+      "answer": "SENSEX",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Stock markets rebound after falling in early trade",
+        "url": "https://www.thehindu.com/business/stock-markets-rebound-after-falling-in-early-trade/article71867514.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "clue": "30-share benchmark index of the Bombay Stock Exchange."
+    },
+    {
+      "answer": "JAWAN",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘King’ co-editor Ruben on film runtimes, cutting Shah Rukh Khan’s trailer and his directorial plans",
+        "url": "https://www.thehindu.com/entertainment/movies/king-co-editor-ruben-on-film-runtimes-cutting-shah-rukh-khans-trailer-and-his-directorial-plans/article71867764.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "clue": "Shah Rukh Khan action film edited by Ruben before King."
+    },
+    {
+      "answer": "TATA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Trusts given time till January 15 to resolve disputes ‘amicably’ by Charity Commissioner",
+        "url": "https://www.thehindu.com/business/Industry/tata-trusts-given-time-till-january-15-to-resolve-disputes-amicably-by-charity-commissioner/article71867375.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "clue": "Group whose trusts were given till January 15 to resolve disputes amicably."
+    },
+    {
+      "answer": "YORKER",
+      "topic": "sports",
+      "source": {
+        "title": "Manvanth Kumar adds more weapons to his repertoire",
+        "url": "https://www.thehindu.com/sport/cricket/manvanth-kumar-adds-more-weapons-to-his-repertoire/article71870032.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "clue": "Full-length ball Manvanth Kumar now finds easier to control than before."
+    },
+    {
+      "answer": "LUCKNOW",
+      "topic": "sports",
+      "source": {
+        "title": "Hazare Trophy: Maharashtra’s Arshin Kulkarni turns to LSG coach Justin Langer’s words of wisdom whenever he is in a spot of bother",
+        "url": "https://www.thehindu.com/sport/cricket/hazare-trophy-maharashtras-arshin-kulkarni-turns-to-lsg-coach-justin-langers-words-of-wisdom-whenever-he-is-in-a-spot-of-bother/article71869338.ece",
+        "published_date": "2026-12-29"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "clue": "Home of the Super Giants franchise where Arshin Kulkarni works with Langer."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "BENGALURU"
+        },
+        {
+          "word": "8A",
+          "guess": "LUCKNOW"
+        },
+        {
+          "word": "4D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "TATA"
+        },
+        {
+          "word": "2D",
+          "guess": "MANNAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "MANNAR"
+        },
+        {
+          "word": "5A",
+          "guess": "JAWAN"
+        },
+        {
+          "word": "3A",
+          "guess": "WHAT"
+        },
+        {
+          "word": "1D",
+          "guess": "BANGALORE"
+        },
+        {
+          "word": "4D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "6A",
+          "guess": "TATA"
+        },
+        {
+          "word": "7A",
+          "guess": "BALLER"
+        },
+        {
+          "word": "8A",
+          "guess": "CHENNAI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "META"
+        },
+        {
+          "word": "6A",
+          "guess": "TATA"
+        },
+        {
+          "word": "4D",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "CHENNAI"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "FULLER"
+        },
+        {
+          "word": "2D",
+          "guess": "MANNAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

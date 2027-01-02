@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "hard_clue_share": 0.5,
-  "max_headline_answers": 4,
+  "hard_clue_share": 0.25,
+  "max_headline_answers": 5,
   "topic_limits": {
     "sports": 3,
     "entertainment": 3,
@@ -9,46 +9,44 @@
     "other": 0
   },
   "clue_rules": [
-    "Prefer answers that appear in headlines or are widely known general knowledge rather than article-specific details.",
-    "Write clues using broad categories and common facts so readers outside the topic can solve them.",
-    "Avoid proper nouns, names, and places that require niche domain knowledge unless they are universally recognizable.",
-    "Ensure each clue points to exactly one answer by including a distinctive, non-ambiguous descriptor.",
-    "Keep clues under 12 words and independent of the full article context.",
-    "Test that at least six of eight answers are solvable by each reader profile before publishing."
+    "Keep each clue under 12 words.",
+    "Name the event or person so the clue makes sense on its own.",
+    "Write clues solvable using only information in the clue itself.",
+    "Avoid clues that require outside knowledge beyond the clue itself."
   ],
   "solve_counts": {
-    "own/hard/body": [
-      4,
-      5
+    "own/easy/body": [
+      7,
+      7
     ],
     "own/hard/headline": [
       3,
-      3
-    ],
-    "other/easy/headline": [
-      8,
-      10
-    ],
-    "other/hard/body": [
-      2,
-      10
-    ],
-    "other/easy/body": [
-      3,
-      6
-    ],
-    "own/easy/headline": [
-      4,
-      5
-    ],
-    "own/easy/body": [
-      3,
-      3
+      4
     ],
     "other/hard/headline": [
-      4,
+      3,
+      8
+    ],
+    "other/easy/headline": [
+      0,
       6
+    ],
+    "own/hard/body": [
+      2,
+      2
+    ],
+    "other/easy/body": [
+      9,
+      14
+    ],
+    "own/easy/headline": [
+      3,
+      3
+    ],
+    "other/hard/body": [
+      3,
+      4
     ]
   },
-  "reason": "Average solved 5.3. The current affairs fan solved only four answers, missing article-specific proper nouns and niche places such as SMRITI, SIKKIM, and VENICE, while general knowledge items like INCEPTION and INDIA were solved by all profiles."
+  "reason": "Solved {'sports_fan': 5, 'entertainment_fan': 5, 'current_affairs_fan': 5}. 0 below target, 0 above; overall difficulty kept the same. Rule changed because: Readers missed words tied to specific domains they did not follow, showing clues relied on external context rather than self-contained information."
 }

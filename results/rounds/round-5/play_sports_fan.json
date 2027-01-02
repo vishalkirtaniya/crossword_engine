@@ -2,38 +2,38 @@
   "persona": "sports_fan",
   "attempts": [
     {
-      "word": "1D",
-      "guess": "MANPREET"
-    },
-    {
-      "word": "7A",
-      "guess": "LIVERPOOL"
-    },
-    {
-      "word": "3A",
-      "guess": "RBI"
+      "word": "2A",
+      "guess": "CHENNAI"
     },
     {
       "word": "4A",
-      "guess": "INDIA"
-    },
-    {
-      "word": "5D",
       "guess": ""
     },
     {
-      "word": "2D",
+      "word": "7D",
+      "guess": "ABU"
+    },
+    {
+      "word": "3D",
       "guess": ""
     },
     {
-      "word": "6D",
-      "guess": "FILM"
+      "word": "1D",
+      "guess": "BIANNUAL"
     },
     {
       "word": "8A",
       "guess": "META"
+    },
+    {
+      "word": "5D",
+      "guess": "RAGA"
+    },
+    {
+      "word": "6A",
+      "guess": ""
     }
   ],
   "gave_up": false,
-  "words_solved": 6
+  "words_solved": 4
 }

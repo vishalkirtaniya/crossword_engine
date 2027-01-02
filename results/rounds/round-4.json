@@ -2,72 +2,30 @@
   "puzzle_id": "round-4",
   "news_date": "2026-12-04",
   "grid": [
-    "#####PANT",
-    "#W######I",
-    "#H######R",
-    "TAMASHA#U",
-    "#T##H#N#P",
-    "#SHRADDHA",
-    "#A##R#H#T",
-    "#P##K#RBI",
-    "#P####A##"
+    "SARANGI##",
+    "H##H#H###",
+    "A##M#A##T",
+    "R##E#Z##I",
+    "K##DRI##R",
+    "#R#A#P##K",
+    "MELBOURNE",
+    "#P#A#R##Y",
+    "#O#D#####"
   ],
   "words": [
     {
-      "answer": "PANT",
-      "topic": "sports",
+      "answer": "SARANGI",
+      "topic": "current_affairs",
       "source": {
-        "title": "How Rajasthan Royals think-tank’s advice to move to the middle-order changed Hebbar’s fortunes",
-        "url": "https://www.thehindu.com/sport/how-rajasthan-royals-think-tanks-advice-to-move-to-the-middle-order-changed-hebbars-fortunes/article71777589.ece",
+        "title": "Senior-most IPS officer appointed DGP, apex court order complied with: Odisha Govt to Supreme Court",
+        "url": "https://www.thehindu.com/news/national/senior-most-ips-officer-appointed-dgp-apex-court-order-complied-with-odisha-govt-to-supreme-court/article71776202.ece",
         "published_date": "2026-12-04"
       },
       "id": "1A",
       "direction": "across",
       "row": 1,
-      "col": 6,
-      "clue": "India wicketkeeper-batter known for aggressive batting"
-    },
-    {
-      "answer": "TIRUPATI",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Thousands of women welcome PM Modi at ‘Nari Shakti-Harathi’ roadshow in Tirupati",
-        "url": "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-holds-roadshow-in-tirupati/article71776894.ece",
-        "published_date": "2026-12-04"
-      },
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 9,
-      "clue": "Andhra Pradesh city where PM Modi led a roadshow."
-    },
-    {
-      "answer": "WHATSAPP",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Big Tech races to protect encryption from AI and quantum computers",
-        "url": "https://www.thehindu.com/sci-tech/technology/big-tech-races-to-protect-encryption-from-ai-and-quantum-computers/article71775703.ece",
-        "published_date": "2026-12-04"
-      },
-      "id": "3D",
-      "direction": "down",
-      "row": 2,
-      "col": 2,
-      "clue": "Messaging app protected by encryption against quantum computers."
-    },
-    {
-      "answer": "TAMASHA",
-      "topic": "entertainment",
-      "source": {
-        "title": "Eetha movie review: Shraddha Kapoor falters in overlong, tight-lipped biopic of tamasha legend",
-        "url": "https://www.thehindu.com/entertainment/movies/eetha-shraddha-kapoor-vithabhai-narayangaonkar-laxmna-utekar-randeep-hooda/article71776268.ece",
-        "published_date": "2026-12-04"
-      },
-      "id": "4A",
-      "direction": "across",
-      "row": 4,
       "col": 1,
-      "clue": "Folk art form featured in Eetha"
+      "clue": "Senior-most IPS officer appointed Odisha DGP after Supreme Court order"
     },
     {
       "answer": "SHARK",
@@ -77,53 +35,95 @@
         "url": "https://www.thehindu.com/entertainment/movies/above-the-below-movie-review-idris-elba-taut-survival-thriller-martin-owen/article71777104.ece",
         "published_date": "2026-12-04"
       },
-      "id": "5D",
+      "id": "1D",
       "direction": "down",
-      "row": 4,
-      "col": 5,
-      "clue": "Sea creature appearing in Above the Below"
+      "row": 1,
+      "col": 1,
+      "clue": "Ocean predator that appears in the astronauts' escape pod."
     },
     {
-      "answer": "ANDHRA",
+      "answer": "AHMEDABAD",
       "topic": "sports",
       "source": {
-        "title": "Rasheed, Hebbar put Andhra in the final; Baroda awaits",
-        "url": "https://www.thehindu.com/sport/cricket/rasheed-hebbar-put-andhra-in-the-final-baroda-awaits/article71777487.ece",
+        "title": "Gagan Narang’s unopposed rise to Indian Olympic Association chief, and P.T. Usha’s exit | Explained",
+        "url": "https://www.thehindu.com/sport/gagan-narangs-unopposed-rise-to-indian-olympic-association-chief-and-the-exit-of-pt-usha-explained/article71776344.ece",
+        "published_date": "2026-12-04"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "clue": "Gujarat city set to host the 2030 Commonwealth Games"
+    },
+    {
+      "answer": "GHAZIPUR",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rahi Masoom Reza at 100: the pen that refused to yield",
+        "url": "https://www.thehindu.com/entertainment/rahi-masoom-reza-at-100-the-pen-that-refused-to-yield/article71773111.ece",
+        "published_date": "2026-12-04"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "clue": "Uttar Pradesh district where Rahi's village Gangauli is located."
+    },
+    {
+      "answer": "TIRKEY",
+      "topic": "sports",
+      "source": {
+        "title": "Hockey India Elections: R.P. Singh, Bhola Nath front-runners for president and secretary's posts",
+        "url": "https://www.thehindu.com/sport/hockey/hockey-india-elections-rp-singh-bhola-nath-front-runners-for-president-and-secretarys-posts/article71775970.ece",
+        "published_date": "2026-12-04"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "clue": "Former India hockey captain who withdrew from the Hockey India presidential race"
+    },
+    {
+      "answer": "DRI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Illegal gold rush: seizures of smuggled gold jump after duty hike",
+        "url": "https://www.thehindu.com/business/illegal-gold-rush-seizures-of-smuggled-gold-jump-after-duty-hike/article71777072.ece",
+        "published_date": "2026-12-04"
+      },
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "clue": "India’s anti-smuggling body that reported a gold seizure jump"
+    },
+    {
+      "answer": "REPO",
+      "topic": "current_affairs",
+      "source": {
+        "title": "RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor",
+        "url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
         "published_date": "2026-12-04"
       },
       "id": "6D",
       "direction": "down",
-      "row": 4,
-      "col": 7,
-      "clue": "Indian state that reached the Syed Mushtaq Ali Trophy final."
+      "row": 6,
+      "col": 2,
+      "clue": "Benchmark interest rate raised by RBI to 6 percent"
     },
     {
-      "answer": "SHRADDHA",
-      "topic": "entertainment",
+      "answer": "MELBOURNE",
+      "topic": "sports",
       "source": {
-        "title": "Eetha movie review: Shraddha Kapoor falters in overlong, tight-lipped biopic of tamasha legend",
-        "url": "https://www.thehindu.com/entertainment/movies/eetha-shraddha-kapoor-vithabhai-narayangaonkar-laxmna-utekar-randeep-hooda/article71776268.ece",
+        "title": "BBL season-opener brings a red-and-orange hue to Chepauk",
+        "url": "https://www.thehindu.com/sport/cricket/bbl-season-opener-brings-a-red-and-orange-hue-to-chepauk/article71778054.ece",
         "published_date": "2026-12-04"
       },
       "id": "7A",
       "direction": "across",
-      "row": 6,
-      "col": 2,
-      "clue": "Actress starring in the overlong biopic of tamasha legend Vithabai Bhau Gaonkar."
-    },
-    {
-      "answer": "RBI",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Markets end 3-day losing run as bank stocks lead rally after RBI rate hike",
-        "url": "https://www.thehindu.com/business/markets/markets-end-3-day-losing-run-as-bank-stocks-lead-rally-after-rbi-rate-hike/article71776773.ece",
-        "published_date": "2026-12-04"
-      },
-      "id": "8A",
-      "direction": "across",
-      "row": 8,
-      "col": 7,
-      "clue": "Mumbai-based monetary authority whose rate hike led a market rally."
+      "row": 7,
+      "col": 1,
+      "clue": "Australian city whose Big Bash League team is the Renegades"
     }
   ],
   "plays": [
@@ -132,97 +132,117 @@
       "attempts": [
         {
           "word": "1A",
-          "guess": "IYER"
-        },
-        {
-          "word": "6D",
-          "guess": "KERALA"
-        },
-        {
-          "word": "3D",
-          "guess": ""
-        }
-      ],
-      "gave_up": true,
-      "words_solved": 0
-    },
-    {
-      "persona": "entertainment_fan",
-      "attempts": [
-        {
-          "word": "1A",
-          "guess": ""
-        },
-        {
-          "word": "3D",
-          "guess": "TELEGRAM"
-        },
-        {
-          "word": "8A",
-          "guess": "RBI"
-        },
-        {
-          "word": "7A",
-          "guess": "SHRADDHA"
-        },
-        {
-          "word": "5D",
           "guess": ""
         },
         {
           "word": "2D",
+          "guess": "AHMEDABAD"
+        },
+        {
+          "word": "7A",
+          "guess": "MELBOURNE"
+        },
+        {
+          "word": "4D",
           "guess": ""
         },
         {
-          "word": "4A",
-          "guess": "TAMASHA"
+          "word": "3D",
+          "guess": ""
         },
         {
           "word": "6D",
-          "guess": "ANDHRA"
+          "guess": "REPO"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "SHARK"
         }
       ],
       "gave_up": false,
       "words_solved": 4
     },
     {
-      "persona": "current_affairs_fan",
+      "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "8A",
-          "guess": "RBI"
-        },
-        {
-          "word": "2D",
-          "guess": "TIRUPATI"
+          "word": "1D",
+          "guess": "SHARK"
         },
         {
           "word": "3D",
-          "guess": ""
+          "guess": "GHAZIPUR"
         },
         {
           "word": "1A",
           "guess": ""
         },
         {
+          "word": "4D",
+          "guess": "AMBETH"
+        },
+        {
+          "word": "5A",
+          "guess": "EDI"
+        },
+        {
+          "word": "2D",
+          "guess": "AHMEDABAD"
+        },
+        {
+          "word": "7A",
+          "guess": "MELBOURNE"
+        },
+        {
           "word": "6D",
+          "guess": "REPO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "REPO"
+        },
+        {
+          "word": "1A",
           "guess": ""
         },
         {
-          "word": "5D",
+          "word": "5A",
+          "guess": "DRI"
+        },
+        {
+          "word": "3D",
           "guess": ""
         },
         {
           "word": "7A",
-          "guess": ""
+          "guess": "MELBOURNE"
         },
         {
-          "word": "4A",
-          "guess": "BHARATA"
+          "word": "2D",
+          "guess": "AHMEDABAD"
+        },
+        {
+          "word": "1D",
+          "guess": "SHARK"
+        },
+        {
+          "word": "4D",
+          "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 2
+      "gave_up": false,
+      "words_solved": 5
     }
   ]
 }
