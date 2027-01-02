@@ -77,6 +77,22 @@ class PlayerTests(unittest.TestCase):
         self.assertEqual([a["guess"] for a in result["attempts"]], ["", "", ""])
         self.assertEqual(len(calls), 6)  # one extra try for each of the three clues
 
+    def test_first_guess_that_fits_is_used(self):
+        answers = self.answers
+
+        class SecondTry:
+            def invoke(self, messages):
+                word = re.search(
+                    r"^(\d+[AD]) \(", messages[1].content, re.MULTILINE
+                ).group(1)
+                return (
+                    f'{{"word": "{word}", "guess": "ABCDEFGHIJKL", '
+                    f'"others": ["{answers[word]}"]}}'
+                )
+
+        result = solver.play(self.puzzle, POOL, PERSONAS[0], SecondTry())
+        self.assertEqual(result["words_solved"], 8)
+
     def test_unreadable_replies_stop_the_run(self):
         class Silent:
             def invoke(self, messages):

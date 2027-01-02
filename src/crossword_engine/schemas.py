@@ -23,6 +23,9 @@ class FrozenModel(DraftModel):
 class MoveDraft(DraftModel):
     word: str = Field(min_length=2, description="The clue id, for example 3A")
     guess: str = Field(default="", description="The answer, or empty if unknown")
+    others: list[str] = Field(
+        default_factory=list, description="Other possible answers"
+    )
 
     @field_validator("word")
     @classmethod
@@ -34,6 +37,11 @@ class MoveDraft(DraftModel):
     def _letters_only(cls, value: object) -> str:
         # WHY clean rather than reject: "new delhi" is a right answer badly typed.
         return re.sub(r"[^A-Z]", "", str(value or "").upper())
+
+    @field_validator("others", mode="before")
+    @classmethod
+    def _clean_others(cls, value: object) -> list[str]:
+        return [cls._letters_only(v) for v in (value or [])][:4]
 
 
 class Attempt(FrozenModel):

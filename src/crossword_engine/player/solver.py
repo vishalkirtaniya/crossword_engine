@@ -30,20 +30,23 @@ def fits(guess, word, revealed):
     )
 
 
+def best_guess(move, word, revealed):
+    """The first of the model's guesses that can be written into the boxes."""
+    return next((g for g in (move.guess, *move.others) if fits(g, word, revealed)), "")
+
+
 def move_problems(move, open_words, revealed, warned):
     if move.word not in open_words:
         return [f"word must be one of: {', '.join(open_words)}"]
+    tried = [g for g in (move.guess, *move.others) if g]
     # WHY only one warning: a person notices an answer does not fit and rethinks,
     # but if they still cannot fit one, that is a miss and not a crash.
-    if (
-        move.guess
-        and not warned
-        and not fits(move.guess, open_words[move.word], revealed)
-    ):
+    if tried and not warned and not best_guess(move, open_words[move.word], revealed):
         warned.append(move.word)
         return [
-            f"your guess {move.guess} does not fit. {clue_line(open_words[move.word], revealed)}. "
-            "Give an answer that fits, or an empty guess"
+            f"none of your guesses ({', '.join(tried)}) fits. "
+            f"{clue_line(open_words[move.word], revealed)}. "
+            "Give answers of that length, or an empty guess"
         ]
     return []
 
@@ -104,7 +107,7 @@ def play(puzzle: dict, pool: list[dict], persona: tuple, model, on_event=None) -
         )
         word = open_words.pop(move.word)  # WHY: one attempt per word.
         # WHY blank it: an answer that cannot be written down is no answer.
-        guess = move.guess if fits(move.guess, word, revealed) else ""
+        guess = best_guess(move, word, revealed)
         attempts.append(Attempt(word=move.word, guess=guess))
         if on_event:
             on_event(

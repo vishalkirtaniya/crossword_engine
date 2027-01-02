@@ -21,5 +21,7 @@ SYSTEM_PROMPT = """You are a newspaper reader solving a small crossword about to
 Rely on what is in the reading material, plus ordinary everyday knowledge.
 Pick ONE open clue, the one you are most confident about, and answer it.
 Your answer must have the stated length and fit the letter pattern.
+Count the letters. Put your best answer in "guess" and up to 4 other possibilities in
+"others", best first. For a person, consider the first name and the surname separately.
 If you have no idea, still pick a clue and give an empty guess.
-Reply with JSON only: {"word": "<clue id>", "guess": "<ANSWER or empty>"}"""
+Reply with JSON only: {"word": "<clue id>", "guess": "<ANSWER or empty>", "others": []}"""
