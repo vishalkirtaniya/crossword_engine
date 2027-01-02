@@ -3,94 +3,114 @@
     "persona": "sports_fan",
     "attempts": [
       {
-        "word": "4D",
+        "word": "7A",
         "guess": ""
+      },
+      {
+        "word": "8A",
+        "guess": "LUCKNOW"
+      },
+      {
+        "word": "3A",
+        "guess": ""
+      },
+      {
+        "word": "1D",
+        "guess": "BENGALURU"
+      },
+      {
+        "word": "4D",
+        "guess": "SENSEX"
+      },
+      {
+        "word": "5A",
+        "guess": "RAVEN"
+      },
+      {
+        "word": "6A",
+        "guess": "TATA"
       },
       {
         "word": "2D",
-        "guess": "KOLKATA"
-      },
-      {
-        "word": "5D",
         "guess": ""
       }
     ],
-    "gave_up": true,
-    "words_solved": 0
+    "gave_up": false,
+    "words_solved": 4
   },
   {
     "persona": "entertainment_fan",
     "attempts": [
       {
-        "word": "3A",
-        "guess": "TOKYO"
+        "word": "2D",
+        "guess": "MANNAR"
       },
       {
-        "word": "2D",
-        "guess": "CHENNAI"
+        "word": "5A",
+        "guess": "JAWAN"
+      },
+      {
+        "word": "3A",
+        "guess": "WHAT"
       },
       {
         "word": "1D",
-        "guess": "HYDERABAD"
+        "guess": "BANGALORE"
+      },
+      {
+        "word": "4D",
+        "guess": "SENSEX"
+      },
+      {
+        "word": "6A",
+        "guess": "TATA"
       },
       {
         "word": "7A",
         "guess": ""
       },
       {
-        "word": "4A",
-        "guess": ""
-      },
-      {
-        "word": "5D",
-        "guess": "INDIA"
-      },
-      {
-        "word": "6A",
-        "guess": "NVIDIA"
-      },
-      {
-        "word": "4D",
-        "guess": "KAPT"
+        "word": "8A",
+        "guess": "CHENNAI"
       }
     ],
     "gave_up": false,
-    "words_solved": 5
+    "words_solved": 3
   },
   {
     "persona": "current_affairs_fan",
     "attempts": [
       {
-        "word": "4A",
-        "guess": "TTKPREST"
+        "word": "3A",
+        "guess": "META"
       },
       {
         "word": "6A",
-        "guess": "NVIDIA"
+        "guess": "TATA"
       },
       {
-        "word": "2D",
-        "guess": "CHENNAI"
+        "word": "4D",
+        "guess": "SENSEX"
       },
       {
-        "word": "3A",
-        "guess": "TOKYO"
+        "word": "1D",
+        "guess": "BENGALURU"
+      },
+      {
+        "word": "5A",
+        "guess": "RAVEN"
       },
       {
         "word": "7A",
         "guess": ""
       },
       {
-        "word": "5D",
-        "guess": "INDIA"
-      },
-      {
-        "word": "4D",
+        "word": "8A",
         "guess": ""
       },
       {
-        "word": "1D",
-        "guess": ""
+        "word": "2D",
+        "guess": "MANNAA"
       }
     ],
     "gave_up": false,

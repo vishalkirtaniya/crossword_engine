@@ -2,27 +2,15 @@
   "persona": "entertainment_fan",
   "attempts": [
     {
-      "word": "1D",
-      "guess": "HYDERABAD"
-    },
-    {
-      "word": "7A",
-      "guess": ""
-    },
-    {
-      "word": "8A",
-      "guess": ""
-    },
-    {
-      "word": "5D",
-      "guess": "NVIDIA"
-    },
-    {
       "word": "6A",
-      "guess": ""
+      "guess": "NAVORIA"
     },
     {
-      "word": "3D",
+      "word": "3A",
+      "guess": "JAILER"
+    },
+    {
+      "word": "1D",
       "guess": ""
     },
     {
@@ -31,7 +19,19 @@
     },
     {
       "word": "4A",
-      "guess": "INDIA"
+      "guess": "TAMILN"
+    },
+    {
+      "word": "7A",
+      "guess": "TATA"
+    },
+    {
+      "word": "8A",
+      "guess": "FACE"
+    },
+    {
+      "word": "5D",
+      "guess": ""
     }
   ],
   "gave_up": false,

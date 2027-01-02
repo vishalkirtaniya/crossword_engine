@@ -3,117 +3,117 @@
     "persona": "sports_fan",
     "attempts": [
       {
-        "word": "8A",
-        "guess": "BAYERN"
-      },
-      {
-        "word": "3A",
-        "guess": "GUKESH"
-      },
-      {
-        "word": "7A",
-        "guess": "IFFK"
-      },
-      {
-        "word": "5D",
-        "guess": "NIFTY"
-      },
-      {
-        "word": "4A",
-        "guess": "GANGA"
+        "word": "1A",
+        "guess": "ACT"
       },
       {
         "word": "1D",
-        "guess": ""
+        "guess": "ANTHROPIC"
       },
       {
-        "word": "6D",
+        "word": "2A",
         "guess": ""
       },
       {
         "word": "2D",
+        "guess": "TRUMP"
+      },
+      {
+        "word": "3D",
+        "guess": "KOLKATA"
+      },
+      {
+        "word": "6A",
+        "guess": "PANIC"
+      },
+      {
+        "word": "5A",
+        "guess": "PIANO"
+      },
+      {
+        "word": "4A",
         "guess": ""
       }
     ],
-    "gave_up": true,
+    "gave_up": false,
     "words_solved": 5
   },
   {
     "persona": "entertainment_fan",
     "attempts": [
       {
-        "word": "3A",
-        "guess": "GUKESH"
+        "word": "2A",
+        "guess": "TAKEN"
       },
       {
-        "word": "7A",
-        "guess": "IFFK"
-      },
-      {
-        "word": "6D",
-        "guess": "AAKHRI"
-      },
-      {
-        "word": "2D",
-        "guess": ""
+        "word": "6A",
+        "guess": "MIRAN"
       },
       {
         "word": "4A",
-        "guess": "GANGA"
+        "guess": "TIGER"
       },
       {
-        "word": "8A",
-        "guess": "BAVARI"
+        "word": "5A",
+        "guess": "PIANO"
       },
       {
-        "word": "5D",
-        "guess": "NIFTY"
+        "word": "1A",
+        "guess": "ACT"
+      },
+      {
+        "word": "2D",
+        "guess": "TRUMP"
       },
       {
         "word": "1D",
+        "guess": "ANTHROPIC"
+      },
+      {
+        "word": "3D",
         "guess": ""
       }
     ],
     "gave_up": false,
-    "words_solved": 5
+    "words_solved": 6
   },
   {
     "persona": "current_affairs_fan",
     "attempts": [
       {
+        "word": "1D",
+        "guess": "ANTHROPIC"
+      },
+      {
+        "word": "6A",
+        "guess": "DARIO"
+      },
+      {
+        "word": "2A",
+        "guess": "TAKEN"
+      },
+      {
         "word": "2D",
-        "guess": "USHA"
+        "guess": "TRUMP"
+      },
+      {
+        "word": "1A",
+        "guess": "ACT"
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      },
+      {
+        "word": "5A",
+        "guess": "PIANO"
       },
       {
         "word": "4A",
-        "guess": ""
-      },
-      {
-        "word": "5D",
-        "guess": "NIFTY"
-      },
-      {
-        "word": "3A",
-        "guess": "GUKESH"
-      },
-      {
-        "word": "8A",
-        "guess": "BAYERN"
-      },
-      {
-        "word": "7A",
-        "guess": ""
-      },
-      {
-        "word": "1D",
-        "guess": ""
-      },
-      {
-        "word": "6D",
-        "guess": ""
+        "guess": "TIGER"
       }
     ],
     "gave_up": false,
-    "words_solved": 4
+    "words_solved": 7
   }
 ]

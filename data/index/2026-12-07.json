@@ -1,0 +1,376 @@
+{
+  "news_date": "2026-12-07",
+  "articles": [
+    {
+      "id": "009408a21142",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Gukesh strikes back, cuts Sindarov's lead to 6-5 in World Championship | Highlights",
+      "url": "https://www.thehindu.com/sport/world-chess-championship-live-gukesh-vs-sindarov-game-11-underway/article71787648.ece"
+    },
+    {
+      "id": "009a6d372b46",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Ensuring an income for the mentally challenged in BUDS institutions",
+      "url": "https://www.thehindu.com/news/national/kerala/ensuring-an-income-for-the-mentally-challenged-in-buds-institutions/article71787392.ece"
+    },
+    {
+      "id": "01f0163f9ced",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Need for global investors meet, faster completion of projects taken up during discussion on NK in Council",
+      "url": "https://www.thehindu.com/news/national/karnataka/need-for-global-investors-meet-faster-completion-of-projects-taken-up-during-discussion-on-nk-in-council/article71787748.ece"
+    },
+    {
+      "id": "023306a9b19b",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "TG SAFE suspends food licences of Blue Sea Hotel over hygiene violations",
+      "url": "https://www.thehindu.com/news/national/telangana/tg-safe-suspends-food-licences-of-blue-sea-hotel-over-hygiene-violations/article71788072.ece"
+    },
+    {
+      "id": "0518e4c55008",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Adani Enterprises to tap corporate bond market with NCD issue of ₹1,000 crore",
+      "url": "https://www.thehindu.com/business/Industry/adani-enterprises-to-tap-corporate-bond-market-with-ncd-issue-of-1000-crore/article71785765.ece"
+    },
+    {
+      "id": "054d710d5ee7",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Rupee rises 31 paise to 92.72 against U.S. dollar amid stocks rally",
+      "url": "https://www.thehindu.com/business/Industry/rupee-rises-31-paise-to-9272-against-us-dollar-amid-stocks-rally/article71786692.ece"
+    },
+    {
+      "id": "06ff871397e6",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Track Work",
+      "url": "https://www.thehindu.com/sport/races/horse-racing/article71787047.ece"
+    },
+    {
+      "id": "076da00dffc3",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Race Results",
+      "url": "https://www.thehindu.com/sport/races/horse-racing/article71787450.ece"
+    },
+    {
+      "id": "0a6443d9c7ab",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Writers must bear social responsibility: Rajyotsava award winner D. S. Chougale",
+      "url": "https://www.thehindu.com/news/national/karnataka/writers-must-bear-social-responsibility-says-d-s-chougale/article71785713.ece"
+    },
+    {
+      "id": "0aa910d4ee1a",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Sharmila accuses BJP of using women’s quota to push delimitation",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/sharmila-accuses-bjp-of-using-womens-quota-to-push-delimitation/article71788183.ece"
+    },
+    {
+      "id": "0b98f9a57760",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Andhra Deputy CM Pawan Kalyan asks Telangana to put Telugu interests above party on delimitation Bill",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-deputy-cm-pawan-kalyan-asks-telangana-to-put-telugu-interests-above-party-on-delimitation-bill/article71786087.ece"
+    },
+    {
+      "id": "0baf6ae3034a",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Health camp, mass feeding organised to mark Kamala Harris’s mother’s birthday",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/health-camp-mass-feeding-organised-to-mark-kamala-hariss-mothers-birthday/article71787022.ece"
+    },
+    {
+      "id": "0cefc94abf31",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Invest Telangana Global Summit: State picks 18 startups to solve Government Departments’ problems",
+      "url": "https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-state-picks-18-startups-to-solve-government-departments-problems/article71786477.ece"
+    },
+    {
+      "id": "0cfd29eeeb00",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Mahua Moitra questions voting on Delimitation by MPs facing disqualification, contrasts it with SIR",
+      "url": "https://www.thehindu.com/news/national/mahua-moitra-questions-voting-on-delimitation-by-mps-facing-disqualification-contrasts-it-with-sir/article71785702.ece"
+    },
+    {
+      "id": "0dc3d6bcf675",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "MLA seeks ₹6 crore initial grant to establish Jayadeva Hospital in Mandya",
+      "url": "https://www.thehindu.com/news/national/karnataka/mla-seeks-6-crore-initial-grant-to-establish-jayadeva-hospital-in-mandya/article71787181.ece"
+    },
+    {
+      "id": "0e4340964848",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Kartik and Lili lead Indian challenge at Tata Steel World 25K Kolkata",
+      "url": "https://www.thehindu.com/sport/kartik-and-lili-lead-indian-challenge-at-tata-steel-world-25k-kolkata/article71787014.ece"
+    },
+    {
+      "id": "0e65c5799285",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Invest Telangana Global Summit begins with investment proposals worth ₹1.35 lakh crore",
+      "url": "https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-begins-with-investment-proposals-worth-135-lakh-crore/article71786585.ece"
+    },
+    {
+      "id": "0fd97051b439",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Six youths from Macherla killed in car crash near Nagarjunasagar in Andhra Pradesh",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/six-youths-from-macherla-killed-in-car-crash-near-nagarjunasagar-in-andhra-pradesh/article71785796.ece"
+    },
+    {
+      "id": "10df989ec5b0",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Dalai Lama arrives at Bylakuppe for two-month winter stay",
+      "url": "https://www.thehindu.com/news/national/karnataka/dalai-lama-arrives-at-bylakuppe-for-two-month-winter-stay/article71787986.ece"
+    },
+    {
+      "id": "115e974fd0bf",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Five NDA-ruled States ratify delimitation Bill",
+      "url": "https://www.thehindu.com/news/national/five-nda-ruled-states-ratify-delimitation-bill/article71788250.ece"
+    },
+    {
+      "id": "12603d419856",
+      "topic": "current_affairs",
+      "section": "national",
+      "title": "Excise department maps suspected drug activity zones across Ernakulam",
+      "url": "https://www.thehindu.com/news/national/kerala/excise-identifies-around-160-drug-hotspots-in-ernakulam/article71783444.ece"
+    },
+    {
+      "id": "1e6f19530315",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Is the Manchester United machine beyond repair?",
+      "url": "https://www.thehindu.com/sport/football/is-the-manchester-united-machine-beyond-repair/article71784841.ece"
+    },
+    {
+      "id": "3d8f077cebc2",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+      "url": "https://www.thehindu.com/sci-tech/technology/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year/article71785661.ece"
+    },
+    {
+      "id": "4b55bb292222",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Markets climb in early trade on buying in IT stocks",
+      "url": "https://www.thehindu.com/business/markets/markets-climb-in-early-trade-on-buying-in-it-stocks/article71785806.ece"
+    },
+    {
+      "id": "4bbf1e4d9f0d",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Rupee rises 14 paise to 92.89 against U.S. dollar in early trade",
+      "url": "https://www.thehindu.com/business/markets/rupee-rises-14-paise-to-9289-against-us-dollar-in-early-trade/article71785838.ece"
+    },
+    {
+      "id": "54d1ce4f0602",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Razorpay reports a loss of ₹58 crore due to cybersecurity breaches",
+      "url": "https://www.thehindu.com/business/razorpay-reports-a-loss-of-58-crore-due-to-cybersecurity-breaches/article71788015.ece"
+    },
+    {
+      "id": "5641921e19fb",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Circulate Capital to invest $31 million in equity in Sree Sumangala Metals and Industries",
+      "url": "https://www.thehindu.com/business/circulate-capital-to-invest-31-million-in-equity-in-sree-sumangala-metals-and-industries/article71788739.ece"
+    },
+    {
+      "id": "5d10d39733b6",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Key Man City leadership figures implicated in scandal as Premier League releases 958-page ruling",
+      "url": "https://www.thehindu.com/sport/football/key-man-city-leadership-figures-implicated-in-scandal-as-premier-league-releases-958-page-ruling/article71785976.ece"
+    },
+    {
+      "id": "5d5e82f66e71",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Seven mines auctioned on first day of Round 16 of Commercial Coal Mine auctions",
+      "url": "https://www.thehindu.com/business/Industry/seven-mines-auctioned-on-first-day-of-round-16-of-commercial-coal-mine-auctions/article71788501.ece"
+    },
+    {
+      "id": "6a1de062ed33",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "HP OmniBook 5 Review: Sensible budget-premium laptop for professionals",
+      "url": "https://www.thehindu.com/sci-tech/technology/gadgets/hp-omnibook-5-review-sensible-budget-premium-laptop-for-professionals/article71786145.ece"
+    },
+    {
+      "id": "6b0472d4bace",
+      "topic": "sports",
+      "section": "sport",
+      "title": "HIL mini auction: Manpreet and Jansen the costliest buys amidst a tumultuous build-up",
+      "url": "https://www.thehindu.com/sport/hockey/hil-mini-auction-manpreet-jansen-buy/article71787680.ece"
+    },
+    {
+      "id": "6b4e903baa8e",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "India, Canada set to finalise ambitious trade deal during Modi-Carney talks this week",
+      "url": "https://www.thehindu.com/business/Economy/india-canada-set-to-finalise-ambitious-trade-deal-during-modi-carney-talks-this-week/article71786419.ece"
+    },
+    {
+      "id": "72b77fb9bd3a",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "SpiceJet auditors resign citing delays and lack of audit information",
+      "url": "https://www.thehindu.com/business/spicejet-auditors-resign-citing-delays-and-lack-of-audit-information/article71787576.ece"
+    },
+    {
+      "id": "73af4fd5df05",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Tradition rewired: Five young musicians explore new creative frontiers",
+      "url": "https://www.thehindu.com/entertainment/music/five-young-carnatic-musicians-on-finding-their-voice/article71750682.ece"
+    },
+    {
+      "id": "764b854510f0",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Gukesh happy to play sharp chess again",
+      "url": "https://www.thehindu.com/sport/gukesh-happy-to-play-sharp-chess-again/article71787605.ece"
+    },
+    {
+      "id": "81ae5f3e0b1f",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Jeff Bezos consortium given green light over purchase of Liverpool stake",
+      "url": "https://www.thehindu.com/sport/jeff-bezos-consortium-given-green-light-over-purchase-of-liverpool-stake/article71787570.ece"
+    },
+    {
+      "id": "81ca8cbe1ba9",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Market investments: Stay your course",
+      "url": "https://www.thehindu.com/business/markets/market-investments-stay-your-course/article71782978.ece"
+    },
+    {
+      "id": "86955c76171b",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "Krafton brings BGMI Air for memory-constraint smartphone users in India",
+      "url": "https://www.thehindu.com/sci-tech/technology/gadgets/krafton-brings-bgmi-air-for-memory-constraint-smartphone-users-in-india/article71787340.ece"
+    },
+    {
+      "id": "8adcc49d91d3",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "Art biennales: India’s new obsession",
+      "url": "https://www.thehindu.com/entertainment/art/india-art-biennales-obsession-india-biennale-bengal-biennale-banaras-biennale-kochi-muziris-biennale-baoli-biennale-ladakh-biennale/article71786661.ece"
+    },
+    {
+      "id": "8dba2f43d314",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "‘Makkal Kaavalan’ row: Controversy erupts over censoring Ambedkar’s name in Manikandan’s film",
+      "url": "https://www.thehindu.com/entertainment/movies/makkal-kaavalan-controversy-ambedkar-manikandan-censor-board-cbfc-pa-ranjith/article71786133.ece"
+    },
+    {
+      "id": "950f714cbc40",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "November auto retails surge 21%, electric vehicles cross 10% of retail, volumes up 50%",
+      "url": "https://www.thehindu.com/business/Industry/november-auto-retails-surge-21-electric-vehicles-cross-10-of-retail-volumes-up-50/article71786016.ece"
+    },
+    {
+      "id": "964e55f6b307",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "‘The Odyssey’ leads Golden Globe nominations with nine",
+      "url": "https://www.thehindu.com/entertainment/golden-globe-awards-film-nominations-for-january-10/article71787589.ece"
+    },
+    {
+      "id": "9ac9b5467134",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "‘Violent Night 2’ movie review: Less mean, still messy",
+      "url": "https://www.thehindu.com/entertainment/movies/violent-night-2-movie-review-santa-returns-less-mean-still-messy-david-harbour-jared-harris-and-kristen-bell/article71786448.ece"
+    },
+    {
+      "id": "9fd821483b6c",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points",
+      "url": "https://www.thehindu.com/business/markets/markets-rally-for-2nd-day-on-buying-in-it-stocks-sensex-jumps-681-points/article71786718.ece"
+    },
+    {
+      "id": "a07ac27fef95",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Sunil Kumar assumes charge as new ONGC Chairman",
+      "url": "https://www.thehindu.com/business/Industry/sunil-kumar-assumes-charge-as-new-ongc-chairman/article71786305.ece"
+    },
+    {
+      "id": "a75994f53f9b",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Arsenal held 1-1 at Tottenham in tense north London derby; Sunderland beats Newcastle",
+      "url": "https://www.thehindu.com/sport/football/arsenal-held-1-1-at-tottenham-to-end-run-of-wins-in-north-london-derby-sunderland-beats-newcastle/article71785651.ece"
+    },
+    {
+      "id": "a95d9b6e8b44",
+      "topic": "current_affairs",
+      "section": "technology",
+      "title": "U.S. NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece"
+    },
+    {
+      "id": "aa959f585a26",
+      "topic": "sports",
+      "section": "sport",
+      "title": "Nitish Kumar and his World Cup dream",
+      "url": "https://www.thehindu.com/sport/cricket/nitish-kumar-and-his-world-cup-dream/article71788562.ece"
+    },
+    {
+      "id": "ace235f7c03f",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "AI compute voucher model has met with limited success, says MeitY Secretary",
+      "url": "https://www.thehindu.com/business/ai-compute-voucher-model-has-met-with-limited-success-says-meity-secretary/article71786636.ece"
+    },
+    {
+      "id": "bd96f9e7cfbd",
+      "topic": "current_affairs",
+      "section": "business",
+      "title": "Chemplast Sanmar to exit commodity chemicals, acquire control of fumed silica maker",
+      "url": "https://www.thehindu.com/business/chemplast-sanmar-to-exit-commodity-chemicals-acquire-control-of-fumed-silica-maker/article71787865.ece"
+    },
+    {
+      "id": "c6531994fe4c",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "‘14th’ movie review: Ava DuVernay delivers a simple, timely message on citizenship rights",
+      "url": "https://www.thehindu.com/entertainment/movies/14th-movie-review-ava-duvernay-documentary-netflix-donald-trump-usa-politics/article71783512.ece"
+    },
+    {
+      "id": "e14974d030b1",
+      "topic": "entertainment",
+      "section": "entertainment",
+      "title": "‘Call Me Bae’ season 2 trailer: Ananya Panday returns to glam with newer battles to fight",
+      "url": "https://www.thehindu.com/entertainment/movies/call-me-bae-season-2-trailer-ananya-panday-shruti-haasan-prime-video-vihaan-samat/article71786590.ece"
+    },
+    {
+      "id": "f112a4c2eb5c",
+      "topic": "sports",
+      "section": "sport",
+      "title": "IND vs SA ODI: Leg-spinner Rawat replaces injured left-arm spinner Vaishnavi",
+      "url": "https://www.thehindu.com/sport/cricket/ind-vs-sa-odi-leg-spinner-rawat-replaces-injured-left-arm-spinner-vaishnavi/article71785875.ece"
+    }
+  ]
+}

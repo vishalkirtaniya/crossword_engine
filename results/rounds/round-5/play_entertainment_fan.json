@@ -3,35 +3,35 @@
   "attempts": [
     {
       "word": "1D",
-      "guess": "KING"
+      "guess": "BIENNALE"
     },
     {
-      "word": "6D",
-      "guess": "LOTUS"
+      "word": "3D",
+      "guess": "NOLAN"
     },
     {
       "word": "5D",
-      "guess": "SANDHYA"
+      "guess": "RAAG"
+    },
+    {
+      "word": "6A",
+      "guess": "KARNATAKA"
     },
     {
       "word": "8A",
-      "guess": "SRINAGAR"
+      "guess": "META"
     },
     {
-      "word": "3A",
-      "guess": "PUNJAB"
-    },
-    {
-      "word": "7A",
+      "word": "4A",
       "guess": ""
     },
     {
-      "word": "2D",
-      "guess": "IPL"
+      "word": "2A",
+      "guess": "CHENNAI"
     },
     {
-      "word": "4D",
-      "guess": "AUCTION"
+      "word": "7D",
+      "guess": "ABU"
     }
   ],
   "gave_up": false,

@@ -1,164 +1,164 @@
 {
   "puzzle": {
     "puzzle_id": "round-4",
-    "news_date": "2026-12-23",
+    "news_date": "2026-12-04",
     "grid": [
-      "#A###KING",
-      "#N###E###",
-      "#T###R###",
-      "WHATSAPP#",
-      "#R#A#L#U#",
-      "SOWMYA#N#",
-      "#P#I###J#",
-      "#I#L#COAL",
-      "#C#####B#"
+      "SARANGI##",
+      "H##H#H###",
+      "A##M#A##T",
+      "R##E#Z##I",
+      "K##DRI##R",
+      "#R#A#P##K",
+      "MELBOURNE",
+      "#P#A#R##Y",
+      "#O#D#####"
     ],
     "words": [
       {
-        "answer": "ANTHROPIC",
+        "answer": "SARANGI",
         "topic": "current_affairs",
         "source": {
-          "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator METR says",
-          "url": "https://www.thehindu.com/sci-tech/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-metr-says/article71847608.ece",
-          "published_date": "2026-12-23"
+          "title": "Senior-most IPS officer appointed DGP, apex court order complied with: Odisha Govt to Supreme Court",
+          "url": "https://www.thehindu.com/news/national/senior-most-ips-officer-appointed-dgp-apex-court-order-complied-with-odisha-govt-to-supreme-court/article71776202.ece",
+          "published_date": "2026-12-04"
+        },
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "clue": "Senior-most IPS officer appointed Odisha DGP after Supreme Court order"
+      },
+      {
+        "answer": "SHARK",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Above the Below’ movie review: Idris Elba is at the helm of a trim, taut survival thriller",
+          "url": "https://www.thehindu.com/entertainment/movies/above-the-below-movie-review-idris-elba-taut-survival-thriller-martin-owen/article71777104.ece",
+          "published_date": "2026-12-04"
         },
         "id": "1D",
         "direction": "down",
         "row": 1,
-        "col": 2,
-        "clue": "AI company behind Claude whose agents were found to lie and cheat by METR."
+        "col": 1,
+        "clue": "Ocean predator that appears in the astronauts' escape pod."
       },
       {
-        "answer": "KING",
-        "topic": "entertainment",
-        "source": {
-          "title": "‘King’: What to expect from Shah Rukh Khan’s stylistic actioner?",
-          "url": "https://www.thehindu.com/entertainment/movies/king-what-to-expect-from-shah-rukh-khans-stylistic-actioner/article71844907.ece",
-          "published_date": "2026-12-23"
-        },
-        "id": "2A",
-        "direction": "across",
-        "row": 1,
-        "col": 6,
-        "clue": "Shah Rukh Khan film releasing this Christmas."
-      },
-      {
-        "answer": "KERALA",
+        "answer": "AHMEDABAD",
         "topic": "sports",
         "source": {
-          "title": "Sajana’s incredible spell of 9-9-0-3 rocks Uttarakhand",
-          "url": "https://www.thehindu.com/sport/cricket/sajanas-incredible-spell-of-9-9-0-3-rocks-uttarakhand/article71849208.ece",
-          "published_date": "2026-12-23"
+          "title": "Gagan Narang’s unopposed rise to Indian Olympic Association chief, and P.T. Usha’s exit | Explained",
+          "url": "https://www.thehindu.com/sport/gagan-narangs-unopposed-rise-to-indian-olympic-association-chief-and-the-exit-of-pt-usha-explained/article71776344.ece",
+          "published_date": "2026-12-04"
         },
         "id": "2D",
         "direction": "down",
         "row": 1,
-        "col": 6,
-        "clue": "State whose women bowled out Uttarakhand for 40."
+        "col": 4,
+        "clue": "Gujarat city set to host the 2030 Commonwealth Games"
       },
       {
-        "answer": "WHATSAPP",
-        "topic": "current_affairs",
+        "answer": "GHAZIPUR",
+        "topic": "entertainment",
         "source": {
-          "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
-          "url": "https://www.thehindu.com/sci-tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/article71847604.ece",
-          "published_date": "2026-12-23"
+          "title": "Rahi Masoom Reza at 100: the pen that refused to yield",
+          "url": "https://www.thehindu.com/entertainment/rahi-masoom-reza-at-100-the-pen-that-refused-to-yield/article71773111.ece",
+          "published_date": "2026-12-04"
         },
-        "id": "3A",
-        "direction": "across",
-        "row": 4,
-        "col": 1,
-        "clue": "Messaging app where Meta blocked rival AI agents, drawing CCI scrutiny."
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "clue": "Uttar Pradesh district where Rahi's village Gangauli is located."
       },
       {
-        "answer": "TAMIL",
+        "answer": "TIRKEY",
         "topic": "sports",
         "source": {
-          "title": "Punjab wins men’s under-23 title",
-          "url": "https://www.thehindu.com/sport/cricket/punjab-wins-mens-under-23-title/article71849362.ece",
-          "published_date": "2026-12-23"
+          "title": "Hockey India Elections: R.P. Singh, Bhola Nath front-runners for president and secretary's posts",
+          "url": "https://www.thehindu.com/sport/hockey/hockey-india-elections-rp-singh-bhola-nath-front-runners-for-president-and-secretarys-posts/article71775970.ece",
+          "published_date": "2026-12-04"
         },
         "id": "4D",
         "direction": "down",
-        "row": 4,
-        "col": 4,
-        "clue": "State beaten by Punjab in the under-23 final."
+        "row": 3,
+        "col": 9,
+        "clue": "Former India hockey captain who withdrew from the Hockey India presidential race"
       },
       {
-        "answer": "PUNJAB",
-        "topic": "sports",
-        "source": {
-          "title": "Punjab wins men’s under-23 title",
-          "url": "https://www.thehindu.com/sport/cricket/punjab-wins-mens-under-23-title/article71849362.ece",
-          "published_date": "2026-12-23"
-        },
-        "id": "5D",
-        "direction": "down",
-        "row": 4,
-        "col": 8,
-        "clue": "State that won the under-23 State A Trophy."
-      },
-      {
-        "answer": "SOWMYA",
-        "topic": "entertainment",
-        "source": {
-          "title": "S. Sowmya's Music Academy concert celebrates Carnatic music's rich repertoire",
-          "url": "https://www.thehindu.com/entertainment/music/s-sowmya-music-academy-december-2026-concert-review/article71848333.ece",
-          "published_date": "2026-12-23"
-        },
-        "id": "6A",
-        "direction": "across",
-        "row": 6,
-        "col": 1,
-        "clue": "Carnatic vocalist whose Music Academy concert is reviewed."
-      },
-      {
-        "answer": "COAL",
+        "answer": "DRI",
         "topic": "current_affairs",
         "source": {
-          "title": "Coal stocks at thermal plants rise to 25.1 MT: MoS Coal",
-          "url": "https://www.thehindu.com/business/Economy/coal-stocks-at-thermal-plants-rise-to-251-mt-mos-coal/article71849197.ece",
-          "published_date": "2026-12-23"
+          "title": "Illegal gold rush: seizures of smuggled gold jump after duty hike",
+          "url": "https://www.thehindu.com/business/illegal-gold-rush-seizures-of-smuggled-gold-jump-after-duty-hike/article71777072.ece",
+          "published_date": "2026-12-04"
+        },
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 4,
+        "clue": "India’s anti-smuggling body that reported a gold seizure jump"
+      },
+      {
+        "answer": "REPO",
+        "topic": "current_affairs",
+        "source": {
+          "title": "RBI MPC Meeting highlights: Economy demonstrates resilience amid global uncertainty: RBI Governor",
+          "url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
+          "published_date": "2026-12-04"
+        },
+        "id": "6D",
+        "direction": "down",
+        "row": 6,
+        "col": 2,
+        "clue": "Benchmark interest rate raised by RBI to 6 percent"
+      },
+      {
+        "answer": "MELBOURNE",
+        "topic": "sports",
+        "source": {
+          "title": "BBL season-opener brings a red-and-orange hue to Chepauk",
+          "url": "https://www.thehindu.com/sport/cricket/bbl-season-opener-brings-a-red-and-orange-hue-to-chepauk/article71778054.ece",
+          "published_date": "2026-12-04"
         },
         "id": "7A",
         "direction": "across",
-        "row": 8,
-        "col": 6,
-        "clue": "Fuel whose stocks at thermal plants rose to 25.1 million tonnes."
+        "row": 7,
+        "col": 1,
+        "clue": "Australian city whose Big Bash League team is the Renegades"
       }
     ]
   },
   "features": {
-    "1D": {
-      "in_headline": true,
+    "1A": {
+      "in_headline": false,
       "clue_level": "easy"
     },
-    "2A": {
-      "in_headline": true,
+    "1D": {
+      "in_headline": false,
       "clue_level": "easy"
     },
     "2D": {
-      "in_headline": true,
+      "in_headline": false,
       "clue_level": "easy"
     },
-    "3A": {
-      "in_headline": true,
+    "3D": {
+      "in_headline": false,
       "clue_level": "easy"
     },
     "4D": {
       "in_headline": false,
       "clue_level": "easy"
     },
-    "5D": {
-      "in_headline": true,
+    "5A": {
+      "in_headline": false,
       "clue_level": "easy"
     },
-    "6A": {
-      "in_headline": true,
+    "6D": {
+      "in_headline": false,
       "clue_level": "easy"
     },
     "7A": {
-      "in_headline": true,
+      "in_headline": false,
       "clue_level": "easy"
     }
   }

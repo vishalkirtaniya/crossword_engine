@@ -2,38 +2,38 @@
   "persona": "entertainment_fan",
   "attempts": [
     {
-      "word": "6A",
-      "guess": "KOVALAM"
+      "word": "5A",
+      "guess": "TANTARA"
+    },
+    {
+      "word": "4A",
+      "guess": "COIR"
+    },
+    {
+      "word": "3D",
+      "guess": "TESLA"
+    },
+    {
+      "word": "6D",
+      "guess": "ANIME"
+    },
+    {
+      "word": "1A",
+      "guess": ""
     },
     {
       "word": "2D",
-      "guess": "RAMAYANA"
-    },
-    {
-      "word": "8A",
       "guess": ""
     },
     {
       "word": "7A",
-      "guess": "AMAZON"
-    },
-    {
-      "word": "5D",
       "guess": ""
     },
     {
-      "word": "4A",
-      "guess": ""
-    },
-    {
-      "word": "1D",
-      "guess": "GODAVARI"
-    },
-    {
-      "word": "3D",
-      "guess": "SLAVAN"
+      "word": "8A",
+      "guess": "BENGALURU"
     }
   ],
   "gave_up": false,
-  "words_solved": 4
+  "words_solved": 5
 }

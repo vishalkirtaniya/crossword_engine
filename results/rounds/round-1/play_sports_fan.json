@@ -2,30 +2,38 @@
   "persona": "sports_fan",
   "attempts": [
     {
-      "word": "4D",
-      "guess": "ARSENAL"
-    },
-    {
-      "word": "3A",
-      "guess": "AHMEDABAD"
+      "word": "2D",
+      "guess": "PERTH"
     },
     {
       "word": "6A",
-      "guess": "GEMINI"
+      "guess": "SMITH"
     },
     {
-      "word": "7A",
-      "guess": ""
+      "word": "5D",
+      "guess": "MUSIC"
     },
     {
       "word": "3D",
       "guess": ""
     },
     {
-      "word": "2D",
-      "guess": ""
+      "word": "4A",
+      "guess": "ANDHRA"
+    },
+    {
+      "word": "7A",
+      "guess": "NIFTY"
+    },
+    {
+      "word": "1D",
+      "guess": "LADAKH"
+    },
+    {
+      "word": "5A",
+      "guess": "MANO"
     }
   ],
-  "gave_up": true,
-  "words_solved": 3
+  "gave_up": false,
+  "words_solved": 6
 }

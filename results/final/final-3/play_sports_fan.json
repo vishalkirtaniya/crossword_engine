@@ -3,33 +3,37 @@
   "attempts": [
     {
       "word": "2D",
-      "guess": "RBI"
+      "guess": "ISTANBUL"
     },
     {
-      "word": "5D",
-      "guess": "JANSEN"
+      "word": "7A",
+      "guess": ""
     },
     {
       "word": "3A",
-      "guess": "INDIA"
+      "guess": "SENSEX"
     },
     {
-      "word": "7D",
-      "guess": "FBI"
+      "word": "6D",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": ""
     },
     {
       "word": "8A",
-      "guess": ""
+      "guess": "STAR"
     },
     {
-      "word": "6A",
-      "guess": ""
+      "word": "5D",
+      "guess": "HORROR"
     },
     {
-      "word": "1A",
+      "word": "4A",
       "guess": ""
     }
   ],
-  "gave_up": true,
-  "words_solved": 4
+  "gave_up": false,
+  "words_solved": 3
 }

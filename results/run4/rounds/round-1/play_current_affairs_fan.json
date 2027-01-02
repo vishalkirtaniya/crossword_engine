@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "5D",
+      "guess": "RUPEE"
+    },
+    {
+      "word": "7A",
+      "guess": "SENSEX"
+    },
+    {
+      "word": "3A",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": "RAHUL"
+    },
+    {
+      "word": "4D",
+      "guess": "NETFLIX"
+    },
+    {
+      "word": "2D",
+      "guess": "ARENA"
+    },
+    {
+      "word": "5A",
+      "guess": "ROHIT"
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+}

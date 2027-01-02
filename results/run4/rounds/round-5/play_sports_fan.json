@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "1D",
+      "guess": "MANPREET"
+    },
+    {
+      "word": "7A",
+      "guess": "LIVERPOOL"
+    },
+    {
+      "word": "3A",
+      "guess": "RBI"
+    },
+    {
+      "word": "4A",
+      "guess": "INDIA"
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "6D",
+      "guess": "FILM"
+    },
+    {
+      "word": "8A",
+      "guess": "META"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+}

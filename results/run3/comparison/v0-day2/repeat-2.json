@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "3D",
+        "guess": "BUNDES"
+      },
+      {
+        "word": "5D",
+        "guess": "DOHA"
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "4A",
+        "guess": ""
+      },
+      {
+        "word": "7A",
+        "guess": "AMAZON"
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      },
+      {
+        "word": "8A",
+        "guess": "IITDEL"
+      },
+      {
+        "word": "6A",
+        "guess": ""
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 2
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "6A",
+        "guess": "KOVALAM"
+      },
+      {
+        "word": "2D",
+        "guess": "RAMAYANA"
+      },
+      {
+        "word": "8A",
+        "guess": ""
+      },
+      {
+        "word": "7A",
+        "guess": "AMAZON"
+      },
+      {
+        "word": "5D",
+        "guess": ""
+      },
+      {
+        "word": "4A",
+        "guess": ""
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "3D",
+        "guess": "SLAVAN"
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 3
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "7A",
+        "guess": "AMAZON"
+      },
+      {
+        "word": "1D",
+        "guess": "GODAVARI"
+      },
+      {
+        "word": "3D",
+        "guess": ""
+      },
+      {
+        "word": "8A",
+        "guess": "IITDEL"
+      },
+      {
+        "word": "6A",
+        "guess": ""
+      },
+      {
+        "word": "4A",
+        "guess": ""
+      },
+      {
+        "word": "5D",
+        "guess": "STAD"
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 2
+  }
+]

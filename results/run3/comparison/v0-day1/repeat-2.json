@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "4D",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": "CHENNAI"
+      },
+      {
+        "word": "5D",
+        "guess": ""
+      },
+      {
+        "word": "4A",
+        "guess": ""
+      },
+      {
+        "word": "1D",
+        "guess": "HYDERABAD"
+      },
+      {
+        "word": "7A",
+        "guess": ""
+      },
+      {
+        "word": "6A",
+        "guess": "NVIDIA"
+      },
+      {
+        "word": "3A",
+        "guess": "TOKYO"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 4
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "3A",
+        "guess": "TOKYO"
+      },
+      {
+        "word": "2D",
+        "guess": "CHENNAI"
+      },
+      {
+        "word": "1D",
+        "guess": "HYDERABAD"
+      },
+      {
+        "word": "7A",
+        "guess": ""
+      },
+      {
+        "word": "6A",
+        "guess": "NVIDIA"
+      },
+      {
+        "word": "4A",
+        "guess": ""
+      },
+      {
+        "word": "5D",
+        "guess": "INDIA"
+      },
+      {
+        "word": "4D",
+        "guess": "KAPT"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "4A",
+        "guess": "TTKPREST"
+      },
+      {
+        "word": "4D",
+        "guess": "KAPO"
+      },
+      {
+        "word": "6A",
+        "guess": "NVIDIA"
+      },
+      {
+        "word": "3A",
+        "guess": "TOKYO"
+      },
+      {
+        "word": "2D",
+        "guess": "CHENNAI"
+      },
+      {
+        "word": "1D",
+        "guess": "HYDERABAD"
+      },
+      {
+        "word": "7A",
+        "guess": ""
+      },
+      {
+        "word": "5D",
+        "guess": "INDIA"
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+  }
+]

@@ -2,36 +2,36 @@
   "persona": "entertainment_fan",
   "attempts": [
     {
-      "word": "6A",
-      "guess": ""
-    },
-    {
-      "word": "2A",
-      "guess": "KING"
-    },
-    {
       "word": "1D",
-      "guess": "ANTHROPIC"
+      "guess": "SHARK"
     },
     {
-      "word": "7A",
+      "word": "3D",
+      "guess": "GHAZIPUR"
+    },
+    {
+      "word": "1A",
       "guess": ""
-    },
-    {
-      "word": "2D",
-      "guess": "KERALA"
-    },
-    {
-      "word": "3A",
-      "guess": "WHATSAPP"
     },
     {
       "word": "4D",
-      "guess": "TAMIL"
+      "guess": "AMBETH"
     },
     {
-      "word": "5D",
-      "guess": ""
+      "word": "5A",
+      "guess": "EDI"
+    },
+    {
+      "word": "2D",
+      "guess": "AHMEDABAD"
+    },
+    {
+      "word": "7A",
+      "guess": "MELBOURNE"
+    },
+    {
+      "word": "6D",
+      "guess": "REPO"
     }
   ],
   "gave_up": false,

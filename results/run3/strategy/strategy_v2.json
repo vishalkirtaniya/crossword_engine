@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "hard_clue_share": 0.0,
+  "max_headline_answers": 6,
+  "topic_limits": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 3,
+    "other": 0
+  },
+  "clue_rules": [
+    "Prefer widely known answers over niche names, regional terms, or article-only trivia.",
+    "Write clues using general knowledge rather than details found only in the article.",
+    "Keep each clue under 12 words.",
+    "Name the event or person so the clue makes sense on its own.",
+    "Avoid clues that require domain-specific expertise unless the answer is universally familiar.",
+    "Ensure at least six of eight answers are solvable by each reader profile."
+  ],
+  "solve_counts": {
+    "own/easy/headline": [
+      4,
+      5
+    ],
+    "own/hard/body": [
+      2,
+      2
+    ],
+    "other/hard/headline": [
+      3,
+      6
+    ],
+    "other/easy/body": [
+      0,
+      10
+    ],
+    "own/hard/headline": [
+      3,
+      4
+    ],
+    "own/easy/body": [
+      3,
+      5
+    ],
+    "other/hard/body": [
+      0,
+      4
+    ],
+    "other/easy/headline": [
+      5,
+      9
+    ]
+  },
+  "reason": "Average solved 3.7. Readers solved only 3 to 4 of 8 words, missing article-specific answers such as niche titles and regional terms, so the minimum solvable threshold must rise from five to six."
+}

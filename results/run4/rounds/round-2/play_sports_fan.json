@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "4A",
+      "guess": "SMRITI"
+    },
+    {
+      "word": "2A",
+      "guess": "GENEVA"
+    },
+    {
+      "word": "6A",
+      "guess": "KINDLE"
+    },
+    {
+      "word": "3D",
+      "guess": "VENICE"
+    },
+    {
+      "word": "1D",
+      "guess": "INCEPTION"
+    },
+    {
+      "word": "4D",
+      "guess": "SIKKIM"
+    },
+    {
+      "word": "7A",
+      "guess": "ORISSA"
+    },
+    {
+      "word": "5D",
+      "guess": "INDIA"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 7
+}

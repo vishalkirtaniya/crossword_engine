@@ -1,0 +1,165 @@
+{
+  "puzzle": {
+    "puzzle_id": "round-4",
+    "news_date": "2026-12-23",
+    "grid": [
+      "#A###KING",
+      "#N###E###",
+      "#T###R###",
+      "WHATSAPP#",
+      "#R#A#L#U#",
+      "SOWMYA#N#",
+      "#P#I###J#",
+      "#I#L#COAL",
+      "#C#####B#"
+    ],
+    "words": [
+      {
+        "answer": "ANTHROPIC",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator METR says",
+          "url": "https://www.thehindu.com/sci-tech/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-metr-says/article71847608.ece",
+          "published_date": "2026-12-23"
+        },
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "clue": "AI company behind Claude whose agents were found to lie and cheat by METR."
+      },
+      {
+        "answer": "KING",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘King’: What to expect from Shah Rukh Khan’s stylistic actioner?",
+          "url": "https://www.thehindu.com/entertainment/movies/king-what-to-expect-from-shah-rukh-khans-stylistic-actioner/article71844907.ece",
+          "published_date": "2026-12-23"
+        },
+        "id": "2A",
+        "direction": "across",
+        "row": 1,
+        "col": 6,
+        "clue": "Shah Rukh Khan film releasing this Christmas."
+      },
+      {
+        "answer": "KERALA",
+        "topic": "sports",
+        "source": {
+          "title": "Sajana’s incredible spell of 9-9-0-3 rocks Uttarakhand",
+          "url": "https://www.thehindu.com/sport/cricket/sajanas-incredible-spell-of-9-9-0-3-rocks-uttarakhand/article71849208.ece",
+          "published_date": "2026-12-23"
+        },
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "clue": "State whose women bowled out Uttarakhand for 40."
+      },
+      {
+        "answer": "WHATSAPP",
+        "topic": "current_affairs",
+        "source": {
+          "title": "WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+          "url": "https://www.thehindu.com/sci-tech/technology/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/article71847604.ece",
+          "published_date": "2026-12-23"
+        },
+        "id": "3A",
+        "direction": "across",
+        "row": 4,
+        "col": 1,
+        "clue": "Messaging app where Meta blocked rival AI agents, drawing CCI scrutiny."
+      },
+      {
+        "answer": "TAMIL",
+        "topic": "sports",
+        "source": {
+          "title": "Punjab wins men’s under-23 title",
+          "url": "https://www.thehindu.com/sport/cricket/punjab-wins-mens-under-23-title/article71849362.ece",
+          "published_date": "2026-12-23"
+        },
+        "id": "4D",
+        "direction": "down",
+        "row": 4,
+        "col": 4,
+        "clue": "State beaten by Punjab in the under-23 final."
+      },
+      {
+        "answer": "PUNJAB",
+        "topic": "sports",
+        "source": {
+          "title": "Punjab wins men’s under-23 title",
+          "url": "https://www.thehindu.com/sport/cricket/punjab-wins-mens-under-23-title/article71849362.ece",
+          "published_date": "2026-12-23"
+        },
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 8,
+        "clue": "State that won the under-23 State A Trophy."
+      },
+      {
+        "answer": "SOWMYA",
+        "topic": "entertainment",
+        "source": {
+          "title": "S. Sowmya's Music Academy concert celebrates Carnatic music's rich repertoire",
+          "url": "https://www.thehindu.com/entertainment/music/s-sowmya-music-academy-december-2026-concert-review/article71848333.ece",
+          "published_date": "2026-12-23"
+        },
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "clue": "Carnatic vocalist whose Music Academy concert is reviewed."
+      },
+      {
+        "answer": "COAL",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Coal stocks at thermal plants rise to 25.1 MT: MoS Coal",
+          "url": "https://www.thehindu.com/business/Economy/coal-stocks-at-thermal-plants-rise-to-251-mt-mos-coal/article71849197.ece",
+          "published_date": "2026-12-23"
+        },
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 6,
+        "clue": "Fuel whose stocks at thermal plants rose to 25.1 million tonnes."
+      }
+    ]
+  },
+  "features": {
+    "1D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "2A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "2D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "3A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "4D": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "5D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "6A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "7A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    }
+  }
+}

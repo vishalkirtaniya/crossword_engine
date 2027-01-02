@@ -9,46 +9,46 @@
     "other": 0
   },
   "clue_rules": [
-    "Prefer widely known answers over niche names, regional terms, or article-only trivia.",
-    "Write clues using general knowledge rather than details found only in the article.",
     "Keep each clue under 12 words.",
     "Name the event or person so the clue makes sense on its own.",
-    "Avoid clues that require domain-specific expertise unless the answer is universally familiar.",
-    "Ensure at least six of eight answers are solvable by each reader profile, and never use answers known by only one profile."
+    "Write clues solvable using only information in the clue itself.",
+    "Avoid clues that require outside knowledge beyond the clue itself.",
+    "Use answer words that are directly named or strongly implied in the clue itself.",
+    "Use full, widely recognized names rather than abbreviations in answers."
   ],
   "solve_counts": {
-    "own/easy/headline": [
-      18,
-      26
-    ],
-    "own/hard/body": [
-      2,
-      2
-    ],
-    "other/hard/headline": [
-      3,
-      6
-    ],
-    "other/easy/body": [
-      1,
-      16
+    "own/easy/body": [
+      21,
+      28
     ],
     "own/hard/headline": [
       3,
       4
     ],
-    "own/easy/body": [
-      4,
+    "other/hard/headline": [
+      3,
       8
     ],
-    "other/hard/body": [
-      0,
+    "other/easy/headline": [
+      2,
+      8
+    ],
+    "own/hard/body": [
+      3,
       4
     ],
-    "other/easy/headline": [
-      27,
-      51
+    "other/easy/body": [
+      24,
+      56
+    ],
+    "own/easy/headline": [
+      4,
+      4
+    ],
+    "other/hard/body": [
+      3,
+      8
     ]
   },
-  "reason": "Average solved 5.0. The current affairs fan missed four answers tied to article-only trivia, while general-knowledge answers were solved by all profiles."
+  "reason": "Solved {'sports_fan': 4, 'entertainment_fan': 6, 'current_affairs_fan': 3}. 2 below target, 0 above; overall difficulty made easier. Rule changed because: Readers missed or misguessed short abbreviated answers while longer full-name answers were solved consistently."
 }

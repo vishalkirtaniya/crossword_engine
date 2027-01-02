@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "8A",
+      "guess": "BAYERN"
+    },
+    {
+      "word": "3A",
+      "guess": "GUKESH"
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": "IFFK"
+    },
+    {
+      "word": "6D",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": "NIFTY"
+    },
+    {
+      "word": "4A",
+      "guess": "GANGA"
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

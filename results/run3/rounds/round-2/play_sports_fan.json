@@ -1,0 +1,35 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": "MANDHANA"
+    },
+    {
+      "word": "7A",
+      "guess": "WADA"
+    },
+    {
+      "word": "3A",
+      "guess": "RAJAA"
+    },
+    {
+      "word": "5A",
+      "guess": "INDIA"
+    },
+    {
+      "word": "6A",
+      "guess": "ICIC"
+    },
+    {
+      "word": "8A",
+      "guess": "RAJAS"
+    },
+    {
+      "word": "4D",
+      "guess": ""
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 3
+}

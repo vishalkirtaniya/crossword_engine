@@ -1,0 +1,165 @@
+{
+  "puzzle": {
+    "puzzle_id": "final-2",
+    "news_date": "2026-12-09",
+    "grid": [
+      "#M##U####",
+      "GUKESH###",
+      "#M##H####",
+      "#B#GANGA#",
+      "#A###I#A#",
+      "#I##IFFK#",
+      "#####T#H#",
+      "###BAYERN",
+      "#######I#"
+    ],
+    "words": [
+      {
+        "answer": "MUMBAI",
+        "topic": "sports",
+        "source": {
+          "title": "Sarfaraz set to lead Mumbai in Vijay Hazare Trophy",
+          "url": "https://www.thehindu.com/sport/cricket/sarfaraz-set-to-lead-mumbai-in-vijay-hazare-trophy/article71796485.ece",
+          "published_date": "2026-12-09"
+        },
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "clue": "Indian city Sarfaraz Khan may lead in Vijay Hazare Trophy."
+      },
+      {
+        "answer": "USHA",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Usha Air Fryer smart ichef 4.5 L | Satisfactory for the first-time buyer",
+          "url": "https://www.thehindu.com/sci-tech/technology/usha-air-fryer-smart-ichef-45-l-satisfactory-for-the-first-time-buyer/article71790785.ece",
+          "published_date": "2026-12-09"
+        },
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 5,
+        "clue": "Indian brand whose smart ichef air fryer was reviewed."
+      },
+      {
+        "answer": "GUKESH",
+        "topic": "sports",
+        "source": {
+          "title": "World chess championship: Spanish commentator apologises for imitating Indian accent",
+          "url": "https://www.thehindu.com/sport/world-chess-championship-spanish-commentator-apologisesfor-imitating-indian-accent/article71794167.ece",
+          "published_date": "2026-12-09"
+        },
+        "id": "3A",
+        "direction": "across",
+        "row": 2,
+        "col": 1,
+        "clue": "Indian world chess champion."
+      },
+      {
+        "answer": "GANGA",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda",
+          "url": "https://www.thehindu.com/news/national/ganga-water-treaty-should-not-become-a-casualty-of-india-bangladesh-political-differences-deve-gowda/article71796885.ece",
+          "published_date": "2026-12-09"
+        },
+        "id": "4A",
+        "direction": "across",
+        "row": 4,
+        "col": 4,
+        "clue": "Indian river whose water treaty with Bangladesh may lapse."
+      },
+      {
+        "answer": "NIFTY",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision",
+          "url": "https://www.thehindu.com/business/markets/sensex-gains-105-points-nifty-ends-above-25950-amid-caution-ahead-of-us-fed-decision/article71795542.ece",
+          "published_date": "2026-12-09"
+        },
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 6,
+        "clue": "Indian stock index that ended above 25,950 ahead of the U.S. Fed decision."
+      },
+      {
+        "answer": "AAKHRI",
+        "topic": "entertainment",
+        "source": {
+          "title": "Sagar Verma charts the many stages of love in his debut solo EP ‘AAkhri Tohfa‘",
+          "url": "https://www.thehindu.com/entertainment/music/sagar-verma-charts-the-many-stages-of-love-in-his-debut-solo-ep-aakhri-tohfa/article71749963.ece",
+          "published_date": "2026-12-09"
+        },
+        "id": "6D",
+        "direction": "down",
+        "row": 4,
+        "col": 8,
+        "clue": "Sagar Verma's debut solo EP about the aftermath of love."
+      },
+      {
+        "answer": "IFFK",
+        "topic": "entertainment",
+        "source": {
+          "title": "IFFK 2026 | What does this year’s festival logo mean?",
+          "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-what-does-this-iffk-logo-mean-suku-yesudasan/article71794260.ece",
+          "published_date": "2026-12-09"
+        },
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 5,
+        "clue": "Kerala film festival whose 31st edition logo was redesigned."
+      },
+      {
+        "answer": "BAYERN",
+        "topic": "sports",
+        "source": {
+          "title": "Champions League: Bayern stunned by Slavia, PSG rescued by late goal",
+          "url": "https://www.thehindu.com/sport/football/champions-league-bayern-stunned-by-slavia-psg-rescued-by-late-goal/article71794536.ece",
+          "published_date": "2026-12-09"
+        },
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 4,
+        "clue": "German football club whose long home unbeaten run ended in Champions League."
+      }
+    ]
+  },
+  "features": {
+    "1D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "2D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "3A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "4A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "5D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "6D": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "7A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    },
+    "8A": {
+      "in_headline": true,
+      "clue_level": "easy"
+    }
+  }
+}

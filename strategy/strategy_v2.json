@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "hard_clue_share": 0.0,
-  "max_headline_answers": 6,
+  "hard_clue_share": 0.25,
+  "max_headline_answers": 5,
   "topic_limits": {
     "sports": 3,
     "entertainment": 3,
@@ -9,46 +9,44 @@
     "other": 0
   },
   "clue_rules": [
-    "Prefer widely known answers over niche names, regional terms, or article-only trivia.",
-    "Write clues using general knowledge rather than details found only in the article.",
     "Keep each clue under 12 words.",
     "Name the event or person so the clue makes sense on its own.",
-    "Avoid clues that require domain-specific expertise unless the answer is universally familiar.",
-    "Ensure at least six of eight answers are solvable by each reader profile."
+    "Write clues solvable using only information in the clue itself.",
+    "Avoid clues that require outside knowledge beyond the clue itself."
   ],
   "solve_counts": {
-    "own/easy/headline": [
-      4,
-      5
-    ],
-    "own/hard/body": [
-      2,
-      2
-    ],
-    "other/hard/headline": [
-      3,
-      6
-    ],
-    "other/easy/body": [
-      0,
-      10
+    "own/easy/body": [
+      7,
+      7
     ],
     "own/hard/headline": [
       3,
       4
     ],
-    "own/easy/body": [
+    "other/hard/headline": [
       3,
-      5
-    ],
-    "other/hard/body": [
-      0,
-      4
+      8
     ],
     "other/easy/headline": [
-      5,
-      9
+      0,
+      6
+    ],
+    "own/hard/body": [
+      2,
+      2
+    ],
+    "other/easy/body": [
+      9,
+      14
+    ],
+    "own/easy/headline": [
+      3,
+      3
+    ],
+    "other/hard/body": [
+      3,
+      4
     ]
   },
-  "reason": "Average solved 3.7. Readers solved only 3 to 4 of 8 words, missing article-specific answers such as niche titles and regional terms, so the minimum solvable threshold must rise from five to six."
+  "reason": "Solved {'sports_fan': 5, 'entertainment_fan': 5, 'current_affairs_fan': 5}. 0 below target, 0 above; overall difficulty kept the same. Rule changed because: Readers missed words tied to specific domains they did not follow, showing clues relied on external context rather than self-contained information."
 }

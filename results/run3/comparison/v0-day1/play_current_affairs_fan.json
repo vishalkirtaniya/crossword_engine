@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "4A",
+      "guess": "TTKPREST"
+    },
+    {
+      "word": "6A",
+      "guess": "NVIDIA"
+    },
+    {
+      "word": "2D",
+      "guess": "CHENNAI"
+    },
+    {
+      "word": "3A",
+      "guess": "TOKYO"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": "INDIA"
+    },
+    {
+      "word": "4D",
+      "guess": "KAPT"
+    },
+    {
+      "word": "1D",
+      "guess": "HYDERABAD"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

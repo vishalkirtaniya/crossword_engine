@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "3D",
+      "guess": "VOLTRON"
+    },
+    {
+      "word": "1D",
+      "guess": "TATA"
+    },
+    {
+      "word": "4D",
+      "guess": "TELUGU"
+    },
+    {
+      "word": "8A",
+      "guess": "MAYAN"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "2A",
+      "guess": ""
+    },
+    {
+      "word": "5A",
+      "guess": "APPLE"
+    },
+    {
+      "word": "6D",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

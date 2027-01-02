@@ -1,0 +1,35 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "2D",
+      "guess": "RBI"
+    },
+    {
+      "word": "5D",
+      "guess": "JANSEN"
+    },
+    {
+      "word": "3A",
+      "guess": "INDIA"
+    },
+    {
+      "word": "7D",
+      "guess": "FBI"
+    },
+    {
+      "word": "8A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "1A",
+      "guess": ""
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 4
+}

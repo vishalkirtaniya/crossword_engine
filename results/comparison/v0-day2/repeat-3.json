@@ -3,117 +3,117 @@
     "persona": "sports_fan",
     "attempts": [
       {
-        "word": "3D",
-        "guess": "BAYERN"
-      },
-      {
-        "word": "5D",
-        "guess": "DOHA"
-      },
-      {
-        "word": "8A",
-        "guess": ""
+        "word": "1A",
+        "guess": "KOLKATA"
       },
       {
         "word": "7A",
-        "guess": "AMAZON"
+        "guess": "ZIMBABWE"
       },
       {
-        "word": "6A",
+        "word": "3D",
+        "guess": "TESLA"
+      },
+      {
+        "word": "8A",
+        "guess": "BENGALURU"
+      },
+      {
+        "word": "2D",
+        "guess": "KARNATAKA"
+      },
+      {
+        "word": "6D",
+        "guess": "ANIME"
+      },
+      {
+        "word": "5A",
         "guess": ""
       },
       {
         "word": "4A",
-        "guess": ""
-      },
-      {
-        "word": "1D",
-        "guess": "GODAVARI"
-      },
-      {
-        "word": "2D",
-        "guess": ""
+        "guess": "COIR"
       }
     ],
     "gave_up": false,
-    "words_solved": 4
+    "words_solved": 7
   },
   {
     "persona": "entertainment_fan",
     "attempts": [
       {
-        "word": "6A",
-        "guess": "KOVALAM"
+        "word": "5A",
+        "guess": "TANTARA"
+      },
+      {
+        "word": "6D",
+        "guess": "ANIME"
+      },
+      {
+        "word": "4A",
+        "guess": "COIR"
       },
       {
         "word": "2D",
-        "guess": "RAMAYANA"
+        "guess": "KARNATAKA"
+      },
+      {
+        "word": "3D",
+        "guess": "TESLA"
       },
       {
         "word": "8A",
         "guess": ""
       },
       {
+        "word": "1A",
+        "guess": ""
+      },
+      {
         "word": "7A",
-        "guess": "AMAZON"
-      },
-      {
-        "word": "5D",
-        "guess": ""
-      },
-      {
-        "word": "3D",
-        "guess": ""
-      },
-      {
-        "word": "1D",
-        "guess": ""
-      },
-      {
-        "word": "4A",
         "guess": ""
       }
     ],
-    "gave_up": true,
-    "words_solved": 3
+    "gave_up": false,
+    "words_solved": 5
   },
   {
     "persona": "current_affairs_fan",
     "attempts": [
       {
-        "word": "7A",
-        "guess": "AMAZON"
-      },
-      {
-        "word": "1D",
-        "guess": "GODAVARI"
+        "word": "8A",
+        "guess": "BENGALURU"
       },
       {
         "word": "3D",
+        "guess": "TESLA"
+      },
+      {
+        "word": "2D",
+        "guess": "KARNATAKA"
+      },
+      {
+        "word": "7A",
         "guess": ""
       },
       {
-        "word": "8A",
-        "guess": "IITKGP"
+        "word": "1A",
+        "guess": ""
       },
       {
-        "word": "6A",
+        "word": "6D",
+        "guess": "ANIME"
+      },
+      {
+        "word": "5A",
         "guess": ""
       },
       {
         "word": "4A",
-        "guess": ""
-      },
-      {
-        "word": "2D",
-        "guess": ""
-      },
-      {
-        "word": "5D",
-        "guess": ""
+        "guess": "COIR"
       }
     ],
-    "gave_up": true,
-    "words_solved": 2
+    "gave_up": false,
+    "words_solved": 5
   }
 ]

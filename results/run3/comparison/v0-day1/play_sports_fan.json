@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "4D",
+      "guess": "PANT"
+    },
+    {
+      "word": "2D",
+      "guess": "CHENNAI"
+    },
+    {
+      "word": "3A",
+      "guess": "TOKYO"
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": "NVIDIA"
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+}

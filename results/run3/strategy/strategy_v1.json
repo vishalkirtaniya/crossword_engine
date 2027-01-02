@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "hard_clue_share": 0.25,
+  "max_headline_answers": 5,
+  "topic_limits": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 3,
+    "other": 0
+  },
+  "clue_rules": [
+    "Prefer widely known answers over niche names, regional terms, or article-only trivia.",
+    "Write clues using general knowledge rather than details found only in the article.",
+    "Keep each clue under 12 words.",
+    "Name the event or person so the clue makes sense on its own.",
+    "Avoid clues that require domain-specific expertise unless the answer is universally familiar.",
+    "Ensure at least five of eight answers are solvable by each reader profile."
+  ],
+  "solve_counts": {
+    "own/easy/headline": [
+      1,
+      1
+    ],
+    "own/hard/body": [
+      1,
+      1
+    ],
+    "other/hard/headline": [
+      2,
+      4
+    ],
+    "other/easy/body": [
+      0,
+      6
+    ],
+    "own/hard/headline": [
+      2,
+      3
+    ],
+    "own/easy/body": [
+      1,
+      3
+    ],
+    "other/hard/body": [
+      0,
+      2
+    ],
+    "other/easy/headline": [
+      2,
+      2
+    ]
+  },
+  "reason": "Average solved 3.0. Readers missed obscure or article-specific answers such as HOMBALE, ARABHI, AKKA, and DELL, while general knowledge entries like ARSENAL, AXIS, and GEMINI were solved across profiles."
+}

@@ -2,38 +2,38 @@
   "persona": "entertainment_fan",
   "attempts": [
     {
-      "word": "3A",
-      "guess": "GUKESH"
-    },
-    {
-      "word": "7A",
-      "guess": "IFFK"
-    },
-    {
-      "word": "6D",
-      "guess": ""
-    },
-    {
-      "word": "2D",
-      "guess": ""
+      "word": "2A",
+      "guess": "TAKEN"
     },
     {
       "word": "4A",
-      "guess": "GANGA"
+      "guess": "TIGER"
     },
     {
-      "word": "8A",
-      "guess": "BAYERN"
-    },
-    {
-      "word": "5D",
-      "guess": "NIFTY"
+      "word": "5A",
+      "guess": "PIANO"
     },
     {
       "word": "1D",
+      "guess": "ANTHROPIC"
+    },
+    {
+      "word": "1A",
+      "guess": "ACT"
+    },
+    {
+      "word": "2D",
+      "guess": "TRUMP"
+    },
+    {
+      "word": "6A",
+      "guess": "MATIS"
+    },
+    {
+      "word": "3D",
       "guess": ""
     }
   ],
   "gave_up": false,
-  "words_solved": 5
+  "words_solved": 6
 }

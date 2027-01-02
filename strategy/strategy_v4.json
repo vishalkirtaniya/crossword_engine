@@ -1,7 +1,7 @@
 {
   "version": 4,
   "hard_clue_share": 0.0,
-  "max_headline_answers": 8,
+  "max_headline_answers": 7,
   "topic_limits": {
     "sports": 3,
     "entertainment": 3,
@@ -9,46 +9,45 @@
     "other": 0
   },
   "clue_rules": [
-    "Prefer widely known answers over niche names, regional terms, or article-only trivia.",
-    "Write clues using general knowledge rather than details found only in the article.",
     "Keep each clue under 12 words.",
     "Name the event or person so the clue makes sense on its own.",
-    "Avoid clues that require domain-specific expertise unless the answer is universally familiar.",
-    "Ensure at least six of eight answers are solvable by each reader profile, and never use answers known by only one profile."
+    "Write clues solvable using only information in the clue itself.",
+    "Avoid clues that require outside knowledge beyond the clue itself.",
+    "Use answer words that are directly named or strongly implied in the clue itself."
   ],
   "solve_counts": {
-    "own/easy/headline": [
-      12,
-      18
-    ],
-    "own/hard/body": [
-      2,
-      2
-    ],
-    "other/hard/headline": [
-      3,
-      6
-    ],
-    "other/easy/body": [
-      1,
-      16
+    "own/easy/body": [
+      16,
+      21
     ],
     "own/hard/headline": [
       3,
       4
     ],
-    "own/easy/body": [
-      4,
+    "other/hard/headline": [
+      3,
       8
     ],
-    "other/hard/body": [
+    "other/easy/headline": [
       0,
+      6
+    ],
+    "own/hard/body": [
+      3,
       4
     ],
-    "other/easy/headline": [
-      18,
-      35
+    "other/easy/body": [
+      19,
+      42
+    ],
+    "own/easy/headline": [
+      3,
+      3
+    ],
+    "other/hard/body": [
+      3,
+      8
     ]
   },
-  "reason": "Average solved 4.0. Sports and entertainment readers missed several article-specific answers, so answers must be solvable across all profiles rather than relying on niche or single-profile knowledge."
+  "reason": "Solved {'sports_fan': 4, 'entertainment_fan': 5, 'current_affairs_fan': 5}. 1 below target, 0 above; overall difficulty made easier."
 }

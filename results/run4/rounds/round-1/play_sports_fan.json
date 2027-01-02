@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "1D",
+      "guess": "SIRAJ"
+    },
+    {
+      "word": "5A",
+      "guess": "ROHIT"
+    },
+    {
+      "word": "2D",
+      "guess": "PERTH"
+    },
+    {
+      "word": "5D",
+      "guess": "RUPEE"
+    },
+    {
+      "word": "7A",
+      "guess": "SENSEX"
+    },
+    {
+      "word": "3A",
+      "guess": "FINANCE"
+    },
+    {
+      "word": "4D",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 6
+}

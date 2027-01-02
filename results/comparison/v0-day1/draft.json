@@ -1,147 +1,143 @@
 {
   "puzzle": {
     "puzzle_id": "v0-day1",
-    "news_date": "2026-12-08",
+    "news_date": "2026-12-29",
     "grid": [
-      "#######H#",
-      "##C#TOKYO",
-      "##H####D#",
-      "PRESTIGE#",
-      "A#N##N#R#",
-      "N#NVIDIA#",
-      "T#A##I#B#",
-      "#NIRVANA#",
-      "#######D#"
+      "#B#S#####",
+      "META###S#",
+      "#N#N###E#",
+      "#G#JAWAN#",
+      "TATA###S#",
+      "#L#YORKER",
+      "#U#####X#",
+      "#R#######",
+      "LUCKNOW##"
     ],
     "words": [
       {
-        "answer": "HYDERABAD",
-        "topic": "entertainment",
+        "answer": "BENGALURU",
+        "topic": "sports",
         "source": {
-          "title": "A new Hyderabad musical draws on mythology to question social norms",
-          "url": "https://www.thehindu.com/entertainment/theatre/a-new-hyderabad-musical-draws-on-mythology-to-question-social-norms/article71772214.ece",
-          "published_date": "2026-12-08"
+          "title": "Manvanth Kumar adds more weapons to his repertoire",
+          "url": "https://www.thehindu.com/sport/cricket/manvanth-kumar-adds-more-weapons-to-his-repertoire/article71870032.ece",
+          "published_date": "2026-12-29"
         },
         "id": "1D",
         "direction": "down",
         "row": 1,
-        "col": 8,
-        "clue": "Indian city where the new musical is based."
+        "col": 2,
+        "clue": "City whose IPL side counts Virat Kohli among its stars."
       },
       {
-        "answer": "CHENNAI",
-        "topic": "sports",
+        "answer": "SANJAY",
+        "topic": "entertainment",
         "source": {
-          "title": "India likely to host women’s World chess championship: CEO of FIDE Enterprises Emil Sutovsky",
-          "url": "https://www.thehindu.com/sport/india-likely-to-host-womens-world-chess-championship-ceo-of-fide-enterprises-emil-sutovsky/article71788798.ece",
-          "published_date": "2026-12-08"
+          "title": "Sanjay Subrahmanyan makes room for the new and the familiar at his concert",
+          "url": "https://www.thehindu.com/entertainment/music/sanjay-subrahmanyan-makes-room-for-the-new-and-the-familiar-at-his-concert/article71845436.ece",
+          "published_date": "2026-12-29"
         },
         "id": "2D",
         "direction": "down",
-        "row": 2,
-        "col": 3,
-        "clue": "Indian city named as a past World chess championship host"
+        "row": 1,
+        "col": 4,
+        "clue": "Carnatic vocalist who performed at Brahma Gana Sabha's R.R. Sabha Hall."
       },
       {
-        "answer": "TOKYO",
-        "topic": "entertainment",
+        "answer": "META",
+        "topic": "current_affairs",
         "source": {
-          "title": "‘Hirayasumi’ trailer: Netflix unveils first look at anime adaptation of Keigo Shinzo’s award-winning manga",
-          "url": "https://www.thehindu.com/entertainment/movies/hirayasumi-trailer-netflix-unveils-first-look-at-anime-adaptation-of-keigo-shinzos-award-winning-manga/article71790668.ece",
-          "published_date": "2026-12-08"
+          "title": "Why are Indian and U.K. regulators taking on Meta over WhatsApp’s AI restrictions?",
+          "url": "https://www.thehindu.com/sci-tech/technology/why-are-indian-and-uk-regulators-taking-on-meta-over-whatsapps-ai-restrictions/article71867335.ece",
+          "published_date": "2026-12-29"
         },
         "id": "3A",
         "direction": "across",
         "row": 2,
-        "col": 5,
-        "clue": "Japanese capital where the anime cousins share a home."
+        "col": 1,
+        "clue": "Firm whose own AI assistant allegedly gets an unfair advantage on WhatsApp."
       },
       {
-        "answer": "PRESTIGE",
+        "answer": "SENSEX",
         "topic": "current_affairs",
         "source": {
-          "title": "TTK Prestige bets ₹500 crore on expansion",
-          "url": "https://www.thehindu.com/business/Industry/ttk-prestige-bets-500-crore-on-expansion-targets-179-operating-margin/article71791955.ece",
-          "published_date": "2026-12-08"
-        },
-        "id": "4A",
-        "direction": "across",
-        "row": 4,
-        "col": 1,
-        "clue": "TTK company betting ₹500 crore on capacity growth."
-      },
-      {
-        "answer": "PANT",
-        "topic": "sports",
-        "source": {
-          "title": "Vijay Hazare Trophy: Aaryavir earns maiden senior Delhi call-up",
-          "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-aaryavir-earns-maiden-senior-delhi-call-up/article71791324.ece",
-          "published_date": "2026-12-08"
+          "title": "Stock markets rebound after falling in early trade",
+          "url": "https://www.thehindu.com/business/stock-markets-rebound-after-falling-in-early-trade/article71867514.ece",
+          "published_date": "2026-12-29"
         },
         "id": "4D",
         "direction": "down",
-        "row": 4,
-        "col": 1,
-        "clue": "India wicketkeeper who captains Delhi in the Vijay Hazare Trophy."
+        "row": 2,
+        "col": 8,
+        "clue": "30-share benchmark index of the Bombay Stock Exchange."
       },
       {
-        "answer": "INDIA",
-        "topic": "sports",
+        "answer": "JAWAN",
+        "topic": "entertainment",
         "source": {
-          "title": "Shame current players don’t play in front of big crowds: Waugh",
-          "url": "https://www.thehindu.com/sport/cricket/shame-current-players-dont-play-in-front-of-big-crowds-waugh/article71792379.ece",
-          "published_date": "2026-12-08"
+          "title": "‘King’ co-editor Ruben on film runtimes, cutting Shah Rukh Khan’s trailer and his directorial plans",
+          "url": "https://www.thehindu.com/entertainment/movies/king-co-editor-ruben-on-film-runtimes-cutting-shah-rukh-khans-trailer-and-his-directorial-plans/article71867764.ece",
+          "published_date": "2026-12-29"
         },
-        "id": "5D",
-        "direction": "down",
+        "id": "5A",
+        "direction": "across",
         "row": 4,
-        "col": 6,
-        "clue": "Country whose iconic venues once packed crowds for Test cricket."
+        "col": 4,
+        "clue": "Shah Rukh Khan action film edited by Ruben before King."
       },
       {
-        "answer": "NVIDIA",
+        "answer": "TATA",
         "topic": "current_affairs",
         "source": {
-          "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
-          "url": "https://www.thehindu.com/sci-tech/technology/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows/article71789897.ece",
-          "published_date": "2026-12-08"
+          "title": "Tata Trusts given time till January 15 to resolve disputes ‘amicably’ by Charity Commissioner",
+          "url": "https://www.thehindu.com/business/Industry/tata-trusts-given-time-till-january-15-to-resolve-disputes-amicably-by-charity-commissioner/article71867375.ece",
+          "published_date": "2026-12-29"
         },
         "id": "6A",
         "direction": "across",
-        "row": 6,
-        "col": 3,
-        "clue": "Company whose CEO Jensen Huang faces Congress over China dealings."
+        "row": 5,
+        "col": 1,
+        "clue": "Group whose trusts were given till January 15 to resolve disputes amicably."
       },
       {
-        "answer": "NIRVANA",
-        "topic": "entertainment",
+        "answer": "YORKER",
+        "topic": "sports",
         "source": {
-          "title": "‘The Guy She Was Interested In Wasn’t a Guy at All’ trailer: Anime adaptation of Sumiko Arai’s “green yuri” manga sets January 2027 premiere",
-          "url": "https://www.thehindu.com/entertainment/movies/the-guy-she-was-interested-in-wasnt-a-guy-at-all-trailer-anime-adaptation-of-sumiko-arais-green-yuri-manga-sets-january-2027-premiere/article71790635.ece",
-          "published_date": "2026-12-08"
+          "title": "Manvanth Kumar adds more weapons to his repertoire",
+          "url": "https://www.thehindu.com/sport/cricket/manvanth-kumar-adds-more-weapons-to-his-repertoire/article71870032.ece",
+          "published_date": "2026-12-29"
         },
         "id": "7A",
         "direction": "across",
-        "row": 8,
-        "col": 2,
-        "clue": "Band named in the first paragraph of the anime trailer article."
+        "row": 6,
+        "col": 4,
+        "clue": "Full-length ball Manvanth Kumar now finds easier to control than before."
+      },
+      {
+        "answer": "LUCKNOW",
+        "topic": "sports",
+        "source": {
+          "title": "Hazare Trophy: Maharashtra’s Arshin Kulkarni turns to LSG coach Justin Langer’s words of wisdom whenever he is in a spot of bother",
+          "url": "https://www.thehindu.com/sport/cricket/hazare-trophy-maharashtras-arshin-kulkarni-turns-to-lsg-coach-justin-langers-words-of-wisdom-whenever-he-is-in-a-spot-of-bother/article71869338.ece",
+          "published_date": "2026-12-29"
+        },
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "clue": "Home of the Super Giants franchise where Arshin Kulkarni works with Langer."
       }
     ]
   },
   "features": {
     "1D": {
       "in_headline": true,
-      "clue_level": "easy"
-    },
-    "2D": {
-      "in_headline": false,
       "clue_level": "hard"
     },
-    "3A": {
-      "in_headline": false,
+    "2D": {
+      "in_headline": true,
       "clue_level": "easy"
     },
-    "4A": {
+    "3A": {
       "in_headline": true,
       "clue_level": "hard"
     },
@@ -149,15 +145,19 @@
       "in_headline": false,
       "clue_level": "easy"
     },
-    "5D": {
-      "in_headline": true,
+    "5A": {
+      "in_headline": false,
       "clue_level": "easy"
     },
     "6A": {
       "in_headline": true,
-      "clue_level": "hard"
+      "clue_level": "easy"
     },
     "7A": {
+      "in_headline": false,
+      "clue_level": "hard"
+    },
+    "8A": {
       "in_headline": false,
       "clue_level": "hard"
     }

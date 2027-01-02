@@ -2,38 +2,38 @@
   "persona": "sports_fan",
   "attempts": [
     {
-      "word": "1D",
+      "word": "3D",
       "guess": ""
     },
     {
-      "word": "4D",
-      "guess": "RUPEE"
+      "word": "5D",
+      "guess": "GENEVA"
     },
     {
       "word": "8A",
       "guess": ""
     },
     {
-      "word": "3A",
-      "guess": "BANGALORE"
+      "word": "1D",
+      "guess": "SOCIET"
     },
     {
-      "word": "5A",
-      "guess": "PIANO"
+      "word": "4A",
+      "guess": "BARODA"
     },
     {
-      "word": "6A",
-      "guess": "TIGER"
+      "word": "7A",
+      "guess": ""
     },
     {
       "word": "2D",
       "guess": ""
     },
     {
-      "word": "7A",
+      "word": "6A",
       "guess": ""
     }
   ],
-  "gave_up": false,
-  "words_solved": 3
+  "gave_up": true,
+  "words_solved": 2
 }

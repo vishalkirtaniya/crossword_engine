@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "7A",
+      "guess": "AMAZON"
+    },
+    {
+      "word": "1D",
+      "guess": "GODAVARI"
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "8A",
+      "guess": "IITAMM"
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    }
+  ],
+  "gave_up": true,
+  "words_solved": 2
+}

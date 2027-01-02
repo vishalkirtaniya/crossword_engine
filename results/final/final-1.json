@@ -1,129 +1,129 @@
 {
   "puzzle_id": "final-1",
-  "news_date": "2026-12-08",
+  "news_date": "2026-12-29",
   "grid": [
-    "##H#####S",
-    "##Y#J###P",
-    "INDIA#N#I",
-    "##E#I#V#C",
-    "#PRESTIGE",
-    "##A#W#D#J",
-    "##B#ANIME",
-    "GOA#L#A#T",
-    "##D######"
+    "###K##M##",
+    "##JAILER#",
+    "###R##L##",
+    "#PUNJAB#K",
+    "###A##O#E",
+    "###T##U#R",
+    "##NAVORIA",
+    "###K##N#L",
+    "TATA#META"
   ],
   "words": [
     {
-      "answer": "HYDERABAD",
-      "topic": "entertainment",
+      "answer": "KARNATAKA",
+      "topic": "current_affairs",
       "source": {
-        "title": "A new Hyderabad musical draws on mythology to question social norms",
-        "url": "https://www.thehindu.com/entertainment/theatre/a-new-hyderabad-musical-draws-on-mythology-to-question-social-norms/article71772214.ece",
-        "published_date": "2026-12-08"
+        "title": "How is drought declared in India",
+        "url": "https://www.thehindu.com/sci-tech/energy-and-environment/drought-declaration-2026-tamil-nadu-gujarat-karnataka-explained/article71868234.ece",
+        "published_date": "2026-12-29"
       },
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "clue": "Indian city where the new musical Katyayani & Co is based."
+      "col": 4,
+      "clue": "State that declared 217 of 240 taluks drought-hit"
     },
     {
-      "answer": "SPICEJET",
-      "topic": "current_affairs",
+      "answer": "MELBOURNE",
+      "topic": "sports",
       "source": {
-        "title": "SpiceJet given ‘some time’ to reorganise operations amid cash crunch: Union Minister Naidu",
-        "url": "https://www.thehindu.com/business/spicejet-given-some-time-to-reorganise-operations-amid-cash-crunch-union-minister-naidu/article71792785.ece",
-        "published_date": "2026-12-08"
+        "title": "Australia stages a 2nd-innings comeback vs New Zealand in the 3rd Test at the MCG",
+        "url": "https://www.thehindu.com/sport/cricket/australia-stages-a-2nd-innings-comeback-vs-new-zealand-in-the-3rd-test-at-the-mcg/article71867945.ece",
+        "published_date": "2026-12-29"
       },
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 9,
-      "clue": "Budget airline grounded for four days amid cash crunch."
+      "col": 7,
+      "clue": "Australian city hosting this Test match."
     },
     {
-      "answer": "JAISWAL",
-      "topic": "sports",
+      "answer": "JAILER",
+      "topic": "entertainment",
       "source": {
-        "title": "I want to enjoy myself, fight hard and find a way to come through: Jaiswal",
-        "url": "https://www.thehindu.com/sport/cricket/i-want-to-enjoy-myself-fight-hard-and-find-a-way-to-come-through-jaiswal/article71792121.ece",
-        "published_date": "2026-12-08"
+        "title": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu Vaanam’ and more",
+        "url": "https://www.thehindu.com/entertainment/movies/top-10-best-tamil-films-2026-dorothy-baththa-irandu-vaanam-makkal-kaavalan/article71864573.ece",
+        "published_date": "2026-12-29"
       },
-      "id": "3D",
-      "direction": "down",
+      "id": "3A",
+      "direction": "across",
       "row": 2,
-      "col": 5,
-      "clue": "India opener who equalled Sanjay Manjrekar’s consecutive Test venues record."
+      "col": 3,
+      "clue": "Rajinikanth film whose 2026 sequel became the highest-grossing Tamil film of all time."
     },
     {
-      "answer": "INDIA",
+      "answer": "PUNJAB",
       "topic": "sports",
       "source": {
-        "title": "India likely to host women’s World chess championship: CEO of FIDE Enterprises Emil Sutovsky",
-        "url": "https://www.thehindu.com/sport/india-likely-to-host-womens-world-chess-championship-ceo-of-fide-enterprises-emil-sutovsky/article71788798.ece",
-        "published_date": "2026-12-08"
+        "title": "Vijay Hazare Trophy: Punjab, Chhattisgarh advance; Delhi loses",
+        "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-punjab-chhattisgarh-advance-delhi-loses/article71868980.ece",
+        "published_date": "2026-12-29"
       },
       "id": "4A",
       "direction": "across",
-      "row": 3,
-      "col": 1,
-      "clue": "Country likely to host the women’s World chess championship in April."
+      "row": 4,
+      "col": 2,
+      "clue": "Indian state that topped Elite Group C in the Vijay Hazare Trophy."
     },
     {
-      "answer": "NVIDIA",
-      "topic": "current_affairs",
+      "answer": "KERALA",
+      "topic": "sports",
       "source": {
-        "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
-        "url": "https://www.thehindu.com/sci-tech/technology/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows/article71789897.ece",
-        "published_date": "2026-12-08"
+        "title": "Vijay Hazare Trophy: Gallant Pondicherry falls short; U.P. makes the last eight",
+        "url": "https://www.thehindu.com/sport/cricket/vijay-hazare-trophy-gallant-pondicherry-falls-short-up-makes-the-last-eight/article71870030.ece",
+        "published_date": "2026-12-29"
       },
       "id": "5D",
       "direction": "down",
-      "row": 3,
-      "col": 7,
-      "clue": "Chipmaker whose CEO Jensen Huang faces Congress questions."
+      "row": 4,
+      "col": 9,
+      "clue": "Indian state whose captain scored 107 in the Vijay Hazare Trophy."
     },
     {
-      "answer": "PRESTIGE",
-      "topic": "current_affairs",
+      "answer": "NAVORIA",
+      "topic": "entertainment",
       "source": {
-        "title": "TTK Prestige bets ₹500 crore on expansion",
-        "url": "https://www.thehindu.com/business/Industry/ttk-prestige-bets-500-crore-on-expansion-targets-179-operating-margin/article71791955.ece",
-        "published_date": "2026-12-08"
+        "title": "The many worlds of Chimbudeven: On ‘Navoria’ and reviving forgotten genres",
+        "url": "https://www.thehindu.com/entertainment/movies/chimbudeven-interview-navoria-vemal-clint-eastwood-irumbukkottai-murattu-singam-imsai-arasan-24am-pulikesi/article71866312.ece",
+        "published_date": "2026-12-29"
       },
       "id": "6A",
       "direction": "across",
-      "row": 5,
-      "col": 2,
-      "clue": "Kitchenware brand investing ₹500 crore in expansion."
+      "row": 7,
+      "col": 3,
+      "clue": "Chimbudeven’s upcoming fantasy action-comedy releasing on January 1, 2027."
     },
     {
-      "answer": "ANIME",
-      "topic": "entertainment",
+      "answer": "TATA",
+      "topic": "current_affairs",
       "source": {
-        "title": "‘The Guy She Was Interested In Wasn’t a Guy at All’ trailer: Anime adaptation of Sumiko Arai’s “green yuri” manga sets January 2027 premiere",
-        "url": "https://www.thehindu.com/entertainment/movies/the-guy-she-was-interested-in-wasnt-a-guy-at-all-trailer-anime-adaptation-of-sumiko-arais-green-yuri-manga-sets-january-2027-premiere/article71790635.ece",
-        "published_date": "2026-12-08"
+        "title": "Tata Trusts given time till January 15 to resolve disputes ‘amicably’ by Charity Commissioner",
+        "url": "https://www.thehindu.com/business/Industry/tata-trusts-given-time-till-january-15-to-resolve-disputes-amicably-by-charity-commissioner/article71867375.ece",
+        "published_date": "2026-12-29"
       },
       "id": "7A",
       "direction": "across",
-      "row": 7,
-      "col": 5,
-      "clue": "Japanese animated series premiering in January 2027."
+      "row": 9,
+      "col": 1,
+      "clue": "Indian conglomerate whose trusts face Charity Commissioner deadline"
     },
     {
-      "answer": "GOA",
-      "topic": "entertainment",
+      "answer": "META",
+      "topic": "current_affairs",
       "source": {
-        "title": "‘Why, Vani?’: How a Telugu indie film sold out at IFFI Goa",
-        "url": "https://www.thehindu.com/entertainment/movies/why-vani-how-a-telugu-indie-film-sold-out-at-iffi-goa/article71790599.ece",
-        "published_date": "2026-12-08"
+        "title": "Why are Indian and U.K. regulators taking on Meta over WhatsApp’s AI restrictions?",
+        "url": "https://www.thehindu.com/sci-tech/technology/why-are-indian-and-uk-regulators-taking-on-meta-over-whatsapps-ai-restrictions/article71867335.ece",
+        "published_date": "2026-12-29"
       },
       "id": "8A",
       "direction": "across",
-      "row": 8,
-      "col": 1,
-      "clue": "Indian state hosting IFFI where Why, Vani? premiered."
+      "row": 9,
+      "col": 6,
+      "clue": "Company owning WhatsApp facing AI chatbot restrictions scrutiny"
     }
   ],
   "plays": [
@@ -131,66 +131,38 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "3D",
+          "word": "2D",
+          "guess": "MELBOURNE"
+        },
+        {
+          "word": "3A",
           "guess": ""
         },
         {
           "word": "4A",
-          "guess": "INDIA"
-        },
-        {
-          "word": "1D",
-          "guess": ""
-        },
-        {
-          "word": "2D",
           "guess": ""
         },
         {
           "word": "5D",
-          "guess": "NVIDIA"
-        },
-        {
-          "word": "7A",
-          "guess": "ANIME"
-        },
-        {
-          "word": "6A",
           "guess": ""
-        },
-        {
-          "word": "8A",
-          "guess": "TAM"
         }
       ],
-      "gave_up": false,
-      "words_solved": 3
+      "gave_up": true,
+      "words_solved": 1
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "HYDERABAD"
-        },
-        {
-          "word": "7A",
-          "guess": ""
-        },
-        {
-          "word": "8A",
-          "guess": ""
-        },
-        {
-          "word": "5D",
-          "guess": "NVIDIA"
-        },
-        {
           "word": "6A",
-          "guess": ""
+          "guess": "NAVORIA"
         },
         {
-          "word": "3D",
+          "word": "3A",
+          "guess": "JAILER"
+        },
+        {
+          "word": "1D",
           "guess": ""
         },
         {
@@ -199,7 +171,19 @@
         },
         {
           "word": "4A",
-          "guess": "INDIA"
+          "guess": "TAMILN"
+        },
+        {
+          "word": "7A",
+          "guess": "TATA"
+        },
+        {
+          "word": "8A",
+          "guess": "FACE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
         }
       ],
       "gave_up": false,
@@ -209,19 +193,23 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
+          "word": "1D",
+          "guess": "KARNATAKA"
+        },
+        {
+          "word": "7A",
+          "guess": "TATA"
+        },
+        {
+          "word": "8A",
+          "guess": "META"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
           "word": "6A",
-          "guess": "TTKPREST"
-        },
-        {
-          "word": "2D",
-          "guess": "SPICEJET"
-        },
-        {
-          "word": "5D",
-          "guess": "NVIDIA"
-        },
-        {
-          "word": "3D",
           "guess": ""
         },
         {
@@ -229,15 +217,11 @@
           "guess": ""
         },
         {
-          "word": "1D",
-          "guess": "HYDERABAD"
+          "word": "5D",
+          "guess": ""
         },
         {
-          "word": "8A",
-          "guess": "APA"
-        },
-        {
-          "word": "7A",
+          "word": "2D",
           "guess": ""
         }
       ],

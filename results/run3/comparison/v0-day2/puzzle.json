@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "v0-day2",
+  "news_date": "2026-12-09",
+  "grid": [
+    "###G#R##B",
+    "##BOPANNA",
+    "#D#D#M##Y",
+    "KOVALAM#E",
+    "#H#V#Y##R",
+    "#A#AMAZON",
+    "###R#N###",
+    "##PILANI#",
+    "#########"
+  ],
+  "words": [
+    {
+      "answer": "GODAVARI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Polavaram Project Authority shifts to permanent headquarters at Dowleswaram",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/polavaram-project-authority-shifts-to-permanent-building-in-dowleswaram/article71795950.ece",
+        "published_date": "2026-12-09"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "clue": "Waterway whose project authority moved to Dowleswaram."
+    },
+    {
+      "answer": "RAMAYANA",
+      "topic": "entertainment",
+      "source": {
+        "title": "'Itihasa: Ramayana Beyond Borders': Shashi Tharoor on why the 'Ramayana' belongs to everyone",
+        "url": "https://www.thehindu.com/entertainment/movies/let-everything-survive-shashi-tharoor-on-why-the-ramayana-belongs-to-everyone/article71794317.ece",
+        "published_date": "2026-12-09"
+      },
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "clue": "Ancient epic explored in Discovery's Itihasa: Beyond Borders."
+    },
+    {
+      "answer": "BAYERN",
+      "topic": "sports",
+      "source": {
+        "title": "Champions League: Bayern stunned by Slavia, PSG rescued by late goal",
+        "url": "https://www.thehindu.com/sport/football/champions-league-bayern-stunned-by-slavia-psg-rescued-by-late-goal/article71794536.ece",
+        "published_date": "2026-12-09"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "clue": "German champion stunned 5-3 at home by Slavia Prague."
+    },
+    {
+      "answer": "BOPANNA",
+      "topic": "sports",
+      "source": {
+        "title": "Rohan Bopanna appointed India's Davis Cup captain, replaces Rohit Rajpal",
+        "url": "https://www.thehindu.com/sport/tennis/rohan-bopanna-appointed-indias-davis-cup-captain-replaces-rohit-rajpal/article71795908.ece",
+        "published_date": "2026-12-09"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "clue": "Indian tennis star named Davis Cup captain."
+    },
+    {
+      "answer": "DOHA",
+      "topic": "sports",
+      "source": {
+        "title": "Weightlifting: Gyaneshwari has raised the bar in her breakthrough year",
+        "url": "https://www.thehindu.com/sport/weightlifting-gyaneshwari-has-raised-the-bar-in-her-breakthrough-year/article71795925.ece",
+        "published_date": "2026-12-09"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "clue": "Venue where Gyaneshwari set a 203kg personal best."
+    },
+    {
+      "answer": "KOVALAM",
+      "topic": "entertainment",
+      "source": {
+        "title": "IFFK 2026 | What does this year’s festival logo mean?",
+        "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-what-does-this-iffk-logo-mean-suku-yesudasan/article71794260.ece",
+        "published_date": "2026-12-09"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "clue": "Beach venue for open-air screenings at IFFK 2026."
+    },
+    {
+      "answer": "AMAZON",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Amazon Kindle ebook readers set to get behind-the-scenes notes from authors",
+        "url": "https://www.thehindu.com/sci-tech/technology/amazon-kindle-ebook-readers-set-to-get-behind-the-scenes-notes-from-authors/article71794195.ece",
+        "published_date": "2026-12-09"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "clue": "E-commerce giant rolling out Author Notes for Kindle ebooks."
+    },
+    {
+      "answer": "PILANI",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sagar Verma charts the many stages of love in his debut solo EP ‘AAkhri Tohfa‘",
+        "url": "https://www.thehindu.com/entertainment/music/sagar-verma-charts-the-many-stages-of-love-in-his-debut-solo-ep-aakhri-tohfa/article71749963.ece",
+        "published_date": "2026-12-09"
+      },
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "clue": "Engineering college where singer-songwriter Sagar Verma studied."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BUNDES"
+        },
+        {
+          "word": "5D",
+          "guess": "DOHA"
+        },
+        {
+          "word": "8A",
+          "guess": "VERIMA"
+        },
+        {
+          "word": "7A",
+          "guess": "AMAZON"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "KOVALAM"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "AMAZON"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "GODAVARI"
+        },
+        {
+          "word": "3D",
+          "guess": "SLAVAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "AMAZON"
+        },
+        {
+          "word": "1D",
+          "guess": "GODAVARI"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "IITAMM"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    }
+  ]
+}

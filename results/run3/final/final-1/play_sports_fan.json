@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": "INDIA"
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "5D",
+      "guess": "NVIDIA"
+    },
+    {
+      "word": "7A",
+      "guess": "ANIME"
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "8A",
+      "guess": "TAM"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

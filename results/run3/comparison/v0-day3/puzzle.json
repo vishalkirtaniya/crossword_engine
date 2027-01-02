@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "v0-day3",
+  "news_date": "2026-12-11",
+  "grid": [
+    "########N",
+    "MELBOURNE",
+    "###H####E",
+    "#MIAMI##R",
+    "#C#N####A",
+    "#L#S##R#J",
+    "VEDANTA##",
+    "#A#L##M##",
+    "INDIA####"
+  ],
+  "words": [
+    {
+      "answer": "NEERAJ",
+      "topic": "sports",
+      "source": {
+        "title": "More competitions, increased prize money as AFI announces 2027 calendar",
+        "url": "https://www.thehindu.com/sport/athletics/more-competitions-increased-prize-money-as-afi-announces-2027-calendar/article71804228.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "clue": "Athlete whose 2026 season was cut short by an ankle injury."
+    },
+    {
+      "answer": "MELBOURNE",
+      "topic": "sports",
+      "source": {
+        "title": "Big Bash League in Chennai: Mitchell Marsh on BBL’s historic Chepauk debut",
+        "url": "https://www.thehindu.com/sport/cricket/big-bash-league-in-chennai-mitchell-marsh-on-bbls-historic-chepauk-debut/article71802816.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "clue": "Australian city whose Big Bash League team Renegades plays in Chennai."
+    },
+    {
+      "answer": "BHANSALI",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Love & War’ trailer: Ranbir Kapoor, Alia Bhatt and Vicky Kaushal show promise in Bhansali’s epic saga",
+        "url": "https://www.thehindu.com/entertainment/movies/love-amp-war-trailer-ranbir-kapoor-alia-bhatt-and-vicky-kaushal-show-promise-in-bhansalis-epic-saga/article71799063.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "clue": "Director of Love & War and Gangubai Kathiawadi"
+    },
+    {
+      "answer": "MIAMI",
+      "topic": "entertainment",
+      "source": {
+        "title": "Matt Zingler on five Indian rap artists you shouldn’t miss at Rolling Loud 2026",
+        "url": "https://www.thehindu.com/entertainment/matt-zingler-on-five-indian-rap-artists-you-shouldnt-miss-at-rolling-loud-2026/article71802814.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "clue": "City that hosted the first Rolling Loud festival in 2015"
+    },
+    {
+      "answer": "MCLEAN",
+      "topic": "entertainment",
+      "source": {
+        "title": "Don McLean, who wrote the masterpiece eulogy ’American Pie,’ dies at 81",
+        "url": "https://www.thehindu.com/entertainment/music/don-mclean-who-wrote-the-masterpiece-eulogy-american-pie-dies-at-81/article71802788.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "clue": "Artist who died at 81, known for Day the Music Died"
+    },
+    {
+      "answer": "RAM",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How Android’s newest OS update can change your smartphone",
+        "url": "https://www.thehindu.com/sci-tech/technology/how-androids-newest-os-update-can-change-your-smartphone/article71803103.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "clue": "Short-term memory managed in Android 18 Beta 1."
+    },
+    {
+      "answer": "VEDANTA",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vedanta Iron and Steel board approves amalgamation of ESL, Sesa Resources, Sesa Mining Corp",
+        "url": "https://www.thehindu.com/business/vedanta-iron-and-steel-board-approves-amalgamation-of-esl-sesa-resources-sesa-mining-corp/article71805524.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "clue": "Anil Agarwal's firm merging its steel subsidiaries"
+    },
+    {
+      "answer": "INDIA",
+      "topic": "sports",
+      "source": {
+        "title": "Nitish bides his time in search of right opportunity",
+        "url": "https://www.thehindu.com/sport/cricket/nitish-bides-his-time-in-search-of-right-opportunity/article71804823.ece",
+        "published_date": "2026-12-11"
+      },
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "clue": "Country whose ODI squad includes all-rounder Nitish Kumar from Visakhapatnam."
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "1D",
+          "guess": "NEEJAR"
+        },
+        {
+          "word": "2A",
+          "guess": "MELBOURNE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 2
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "MCLEAN"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "BHANSALI"
+        },
+        {
+          "word": "4A",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "7A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "RUNNER"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RAM"
+        },
+        {
+          "word": "6A",
+          "guess": "VEDANTA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "2A",
+          "guess": "MELBOURNE"
+        },
+        {
+          "word": "4A",
+          "guess": "LASVE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

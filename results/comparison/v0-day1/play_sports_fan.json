@@ -2,36 +2,36 @@
   "persona": "sports_fan",
   "attempts": [
     {
-      "word": "4D",
-      "guess": "PANT"
-    },
-    {
-      "word": "2D",
-      "guess": "CHENNAI"
-    },
-    {
-      "word": "3A",
-      "guess": "TOKYO"
-    },
-    {
-      "word": "5D",
-      "guess": ""
-    },
-    {
       "word": "7A",
       "guess": ""
     },
     {
-      "word": "6A",
-      "guess": "NVIDIA"
+      "word": "3A",
+      "guess": ""
     },
     {
       "word": "1D",
+      "guess": "BENGALURU"
+    },
+    {
+      "word": "8A",
+      "guess": "LUCKNOW"
+    },
+    {
+      "word": "4D",
+      "guess": "SENSEX"
+    },
+    {
+      "word": "5A",
       "guess": ""
     },
     {
-      "word": "4A",
-      "guess": ""
+      "word": "6A",
+      "guess": "TATA"
+    },
+    {
+      "word": "2D",
+      "guess": "MANNAR"
     }
   ],
   "gave_up": false,

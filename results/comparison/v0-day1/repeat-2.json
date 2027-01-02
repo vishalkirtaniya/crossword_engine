@@ -3,117 +3,117 @@
     "persona": "sports_fan",
     "attempts": [
       {
-        "word": "4D",
-        "guess": ""
-      },
-      {
-        "word": "2D",
-        "guess": "CHENNAI"
-      },
-      {
-        "word": "5D",
-        "guess": ""
-      },
-      {
-        "word": "4A",
-        "guess": ""
-      },
-      {
-        "word": "1D",
-        "guess": "HYDERABAD"
-      },
-      {
         "word": "7A",
         "guess": ""
       },
       {
-        "word": "6A",
-        "guess": "NVIDIA"
+        "word": "8A",
+        "guess": "LUCKNOW"
       },
       {
         "word": "3A",
-        "guess": "TOKYO"
+        "guess": ""
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "4D",
+        "guess": "SENSEX"
+      },
+      {
+        "word": "5A",
+        "guess": "RAVEN"
+      },
+      {
+        "word": "6A",
+        "guess": "TATA"
+      },
+      {
+        "word": "2D",
+        "guess": ""
       }
     ],
     "gave_up": false,
-    "words_solved": 4
+    "words_solved": 3
   },
   {
     "persona": "entertainment_fan",
     "attempts": [
       {
-        "word": "3A",
-        "guess": "TOKYO"
+        "word": "2D",
+        "guess": "MANNAR"
       },
       {
-        "word": "2D",
-        "guess": "CHENNAI"
+        "word": "5A",
+        "guess": "JAWAN"
+      },
+      {
+        "word": "3A",
+        "guess": "WHAT"
       },
       {
         "word": "1D",
-        "guess": "HYDERABAD"
-      },
-      {
-        "word": "7A",
-        "guess": ""
-      },
-      {
-        "word": "6A",
-        "guess": "NVIDIA"
-      },
-      {
-        "word": "4A",
-        "guess": ""
-      },
-      {
-        "word": "5D",
-        "guess": "INDIA"
+        "guess": "BANGALORE"
       },
       {
         "word": "4D",
-        "guess": "KAPT"
+        "guess": "SENSEX"
+      },
+      {
+        "word": "6A",
+        "guess": "TATA"
+      },
+      {
+        "word": "7A",
+        "guess": "BALLER"
+      },
+      {
+        "word": "8A",
+        "guess": "CHENNAI"
       }
     ],
     "gave_up": false,
-    "words_solved": 5
+    "words_solved": 3
   },
   {
     "persona": "current_affairs_fan",
     "attempts": [
       {
-        "word": "4A",
-        "guess": "TTKPREST"
-      },
-      {
-        "word": "4D",
-        "guess": "KAPO"
+        "word": "3A",
+        "guess": "META"
       },
       {
         "word": "6A",
-        "guess": "NVIDIA"
-      },
-      {
-        "word": "3A",
-        "guess": "TOKYO"
-      },
-      {
-        "word": "2D",
-        "guess": "CHENNAI"
+        "guess": "TATA"
       },
       {
         "word": "1D",
-        "guess": "HYDERABAD"
-      },
-      {
-        "word": "7A",
         "guess": ""
       },
       {
-        "word": "5D",
-        "guess": "INDIA"
+        "word": "4D",
+        "guess": "SENSEX"
+      },
+      {
+        "word": "7A",
+        "guess": "BALLER"
+      },
+      {
+        "word": "5A",
+        "guess": ""
+      },
+      {
+        "word": "8A",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": "MANNAA"
       }
     ],
     "gave_up": false,
-    "words_solved": 5
+    "words_solved": 3
   }
 ]

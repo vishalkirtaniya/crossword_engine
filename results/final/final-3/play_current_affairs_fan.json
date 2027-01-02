@@ -2,38 +2,38 @@
   "persona": "current_affairs_fan",
   "attempts": [
     {
-      "word": "2D",
-      "guess": "RBI"
-    },
-    {
-      "word": "6A",
-      "guess": "VEDANTA"
-    },
-    {
-      "word": "7D",
-      "guess": "FBI"
-    },
-    {
-      "word": "8A",
+      "word": "1D",
       "guess": ""
     },
     {
       "word": "3A",
-      "guess": "INDIA"
+      "guess": "SENSEX"
+    },
+    {
+      "word": "6D",
+      "guess": "TEXAS"
+    },
+    {
+      "word": "2D",
+      "guess": "ISTANBUL"
+    },
+    {
+      "word": "4A",
+      "guess": "AMAZON"
+    },
+    {
+      "word": "8A",
+      "guess": "STAR"
+    },
+    {
+      "word": "7A",
+      "guess": "GABRIEL"
     },
     {
       "word": "5D",
       "guess": ""
-    },
-    {
-      "word": "1A",
-      "guess": ""
-    },
-    {
-      "word": "4D",
-      "guess": "DRAGON"
     }
   ],
   "gave_up": false,
-  "words_solved": 5
+  "words_solved": 6
 }

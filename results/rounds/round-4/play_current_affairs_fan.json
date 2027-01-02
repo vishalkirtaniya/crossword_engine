@@ -2,38 +2,38 @@
   "persona": "current_affairs_fan",
   "attempts": [
     {
-      "word": "1D",
-      "guess": "ANTHROPIC"
+      "word": "6D",
+      "guess": "REPO"
+    },
+    {
+      "word": "1A",
+      "guess": ""
+    },
+    {
+      "word": "5A",
+      "guess": "DRI"
+    },
+    {
+      "word": "3D",
+      "guess": ""
     },
     {
       "word": "7A",
-      "guess": "COAL"
-    },
-    {
-      "word": "3A",
-      "guess": "WHATSAPP"
-    },
-    {
-      "word": "2A",
-      "guess": "RAJI"
+      "guess": "MELBOURNE"
     },
     {
       "word": "2D",
-      "guess": ""
+      "guess": "AHMEDABAD"
+    },
+    {
+      "word": "1D",
+      "guess": "SHARK"
     },
     {
       "word": "4D",
       "guess": ""
-    },
-    {
-      "word": "5D",
-      "guess": ""
-    },
-    {
-      "word": "6A",
-      "guess": ""
     }
   ],
   "gave_up": false,
-  "words_solved": 3
+  "words_solved": 5
 }

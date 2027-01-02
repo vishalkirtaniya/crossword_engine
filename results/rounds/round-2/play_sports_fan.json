@@ -2,34 +2,38 @@
   "persona": "sports_fan",
   "attempts": [
     {
-      "word": "2D",
-      "guess": "MANDHANA"
+      "word": "3D",
+      "guess": "ASHWIN"
     },
     {
       "word": "7A",
-      "guess": "WADA"
+      "guess": "GENEVA"
     },
     {
-      "word": "3A",
-      "guess": "RAJAA"
+      "word": "1A",
+      "guess": "BATMAN"
     },
     {
-      "word": "5A",
-      "guess": "INDIA"
+      "word": "1D",
+      "guess": "BRABOURNE"
+    },
+    {
+      "word": "5D",
+      "guess": ""
     },
     {
       "word": "6A",
-      "guess": "ICIC"
+      "guess": "RSA"
     },
     {
-      "word": "8A",
-      "guess": "RAJAS"
+      "word": "2D",
+      "guess": "TYAGIRAJA"
     },
     {
-      "word": "4D",
+      "word": "4A",
       "guess": ""
     }
   ],
-  "gave_up": true,
-  "words_solved": 3
+  "gave_up": false,
+  "words_solved": 5
 }

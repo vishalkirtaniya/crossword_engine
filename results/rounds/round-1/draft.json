@@ -1,155 +1,155 @@
 {
   "puzzle": {
     "puzzle_id": "round-1",
-    "news_date": "2026-12-28",
+    "news_date": "2026-12-01",
     "grid": [
-      "##H####A#",
-      "##O####R#",
-      "AHMEDABAD",
-      "K#B##R#B#",
-      "K#AXIS#H#",
-      "A#L##E#I#",
-      "#GEMINI##",
-      "#####A###",
-      "###DELL##"
+      "#####L#P#",
+      "###P#A#E#",
+      "###ANDHRA",
+      "###K#A#T#",
+      "MODI#K#H#",
+      "U##S#H###",
+      "SMITH####",
+      "I##A#####",
+      "C##NIFTY#"
     ],
     "words": [
       {
-        "answer": "HOMBALE",
+        "answer": "LADAKH",
         "topic": "entertainment",
         "source": {
-          "title": "Hombale Films announces new Kannada film with Ganesh",
-          "url": "https://www.thehindu.com/entertainment/movies/hombale-films-announces-new-kannada-film-with-ganesh/article71865033.ece",
-          "published_date": "2026-12-28"
+          "title": "Salman Khan on ‘Maatrubhumi’: The film should have been called Battle of Salman",
+          "url": "https://www.thehindu.com/entertainment/movies/salman-khan-on-maatrubhumi-battle-of-galwan-india-china-2020-chitrangada-singh-apoorva-lakhia/article71761188.ece",
+          "published_date": "2026-12-01"
         },
         "id": "1D",
         "direction": "down",
         "row": 1,
-        "col": 3,
-        "clue": "Banner announcing a new Kannada film with Ganesh."
+        "col": 6,
+        "clue": "High-altitude Indian region where Salman Khan shot his film Maatrubhumi."
       },
       {
-        "answer": "ARABHI",
-        "topic": "entertainment",
+        "answer": "PERTH",
+        "topic": "sports",
         "source": {
-          "title": "Nisha Rajagopalan highlighted the importance of proportion in a classical concert",
-          "url": "https://www.thehindu.com/entertainment/music/nisha-rajagopalan-highlighted-the-importance-of-proportion-in-a-classical-concert/article71858766.ece",
-          "published_date": "2026-12-28"
+          "title": "New Zealand wary sandpaper scandal could fire up Australia for Test series",
+          "url": "https://www.thehindu.com/sport/cricket/new-zealand-wary-sandpaper-scandal-could-fire-up-australia-for-test-series/article71764004.ece",
+          "published_date": "2026-12-01"
         },
         "id": "2D",
         "direction": "down",
         "row": 1,
         "col": 8,
-        "clue": "Carnatic raga of Swati Tirunal’s ‘Pahi parvatha’."
+        "clue": "City where the New Zealand-Australia Test series begins"
       },
       {
-        "answer": "AHMEDABAD",
-        "topic": "sports",
-        "source": {
-          "title": "PVL: Senior pro Akhin back with a bang",
-          "url": "https://www.thehindu.com/sport/pvl-senior-pro-akhin-back-with-a-bang/article71865518.ece",
-          "published_date": "2026-12-28"
-        },
-        "id": "3A",
-        "direction": "across",
-        "row": 3,
-        "col": 1,
-        "clue": "Home of the volleyball blocker G.S. Akhin."
-      },
-      {
-        "answer": "AKKA",
+        "answer": "PAKISTAN",
         "topic": "entertainment",
         "source": {
-          "title": "Srekala Bharath reimagines the margam through a spiritual narrative",
-          "url": "https://www.thehindu.com/entertainment/dance/srekala-bharath-moksha-margam-bharatanatyam-review/article71864726.ece",
-          "published_date": "2026-12-28"
+          "title": "Pakistan asks Netflix to block Indian content, citing curbs on Pakistani shows in India",
+          "url": "https://www.thehindu.com/entertainment/movies/pakistan-asks-netflix-to-block-indian-content-citing-curbs-on-pakistani-shows-in-india/article71764042.ece",
+          "published_date": "2026-12-01"
         },
         "id": "3D",
         "direction": "down",
-        "row": 3,
-        "col": 1,
-        "clue": "12th-century saint devoted to Chenna Mallikarjuna."
+        "row": 2,
+        "col": 4,
+        "clue": "Country whose regulator asked Netflix to block Indian content"
       },
       {
-        "answer": "ARSENAL",
+        "answer": "ANDHRA",
         "topic": "sports",
         "source": {
-          "title": "Arteta fumes at sloppy Arsenal after Palace draw",
-          "url": "https://www.thehindu.com/sport/football/arteta-fumes-at-sloppy-arsenal-after-palace-draw/article71866391.ece",
-          "published_date": "2026-12-28"
+          "title": "SMAT: How a finger injury ‘swelled’ leggie Yeswanth’s pace and potential",
+          "url": "https://www.thehindu.com/sport/cricket/smat-how-a-finger-injury-swelled-leggie-yeswanths-pace-and-potential/article71765297.ece",
+          "published_date": "2026-12-01"
         },
-        "id": "4D",
-        "direction": "down",
+        "id": "4A",
+        "direction": "across",
         "row": 3,
-        "col": 6,
-        "clue": "Premier League club managed by Mikel Arteta."
+        "col": 4,
+        "clue": "State whose leg-spinner Yeswanth turned a swollen finger into a faster bowling grip."
       },
       {
-        "answer": "AXIS",
+        "answer": "MODI",
         "topic": "current_affairs",
         "source": {
-          "title": "Axis Bank detects cybersecurity incident, shares slip 1%",
-          "url": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
-          "published_date": "2026-12-28"
+          "title": "Digital Science Park project delay owing to LDF: Minister tells Keralam Assembly",
+          "url": "https://www.thehindu.com/news/national/kerala/digital-science-park-project-delay-owing-to-ldf-minister-tells-keralam-assembly/article71764738.ece",
+          "published_date": "2026-12-01"
         },
         "id": "5A",
         "direction": "across",
         "row": 5,
-        "col": 3,
-        "clue": "Third-largest private bank in India."
+        "col": 1,
+        "clue": "Indian leader linked to the delayed Digital Science Park project."
       },
       {
-        "answer": "GEMINI",
-        "topic": "current_affairs",
+        "answer": "MUSIC",
+        "topic": "entertainment",
         "source": {
-          "title": "Google rolls out Gemini safeguards to curb cryptography risks",
-          "url": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece",
-          "published_date": "2026-12-28"
+          "title": "A century of scholarship: Tracing the history of The Music Academy’s academic conference",
+          "url": "https://www.thehindu.com/entertainment/music/music-academy-chennai-centenary-history/article71750421.ece",
+          "published_date": "2026-12-01"
+        },
+        "id": "5D",
+        "direction": "down",
+        "row": 5,
+        "col": 1,
+        "clue": "Subject of the academic conference turning 100 in December 2026"
+      },
+      {
+        "answer": "SMITH",
+        "topic": "sports",
+        "source": {
+          "title": "Graeme Smith and Dale Steyn weigh in on Marco Jansen’s IPL retirement",
+          "url": "https://www.thehindu.com/sport/cricket/graeme-smith-and-dale-steyn-weigh-in-on-marco-jansens-ipl-retirement/article71765448.ece",
+          "published_date": "2026-12-01"
         },
         "id": "6A",
         "direction": "across",
         "row": 7,
-        "col": 2,
-        "clue": "Google's AI brand whose models are being restricted from breaking encryption."
+        "col": 1,
+        "clue": "SA20 commissioner Graeme ___"
       },
       {
-        "answer": "DELL",
+        "answer": "NIFTY",
         "topic": "current_affairs",
         "source": {
-          "title": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia",
-          "url": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece",
-          "published_date": "2026-12-28"
+          "title": "Stock markets decline amid profit-taking after November rally, Sensex falls 538 points",
+          "url": "https://www.thehindu.com/business/markets/stock-markets-decline-amid-profit-taking-after-november-rally-sensex-falls-538-points/article71764942.ece",
+          "published_date": "2026-12-01"
         },
         "id": "7A",
         "direction": "across",
         "row": 9,
         "col": 4,
-        "clue": "Computer brand whose H800 servers were allegedly smuggled to China."
+        "clue": "50-share NSE index that ended at 25,893.25."
       }
     ]
   },
   "features": {
     "1D": {
-      "in_headline": true,
-      "clue_level": "hard"
+      "in_headline": false,
+      "clue_level": "easy"
     },
     "2D": {
       "in_headline": false,
       "clue_level": "easy"
     },
-    "3A": {
-      "in_headline": false,
-      "clue_level": "hard"
-    },
     "3D": {
-      "in_headline": false,
-      "clue_level": "easy"
-    },
-    "4D": {
       "in_headline": true,
       "clue_level": "easy"
     },
+    "4A": {
+      "in_headline": false,
+      "clue_level": "hard"
+    },
     "5A": {
+      "in_headline": true,
+      "clue_level": "hard"
+    },
+    "5D": {
       "in_headline": true,
       "clue_level": "hard"
     },

@@ -4,97 +4,113 @@
     "attempts": [
       {
         "word": "2D",
-        "guess": "RBI"
+        "guess": "ISTANBUL"
+      },
+      {
+        "word": "7A",
+        "guess": ""
       },
       {
         "word": "3A",
-        "guess": "INDIA"
+        "guess": "SENSEX"
       },
       {
-        "word": "5D",
-        "guess": "JANSEN"
+        "word": "6D",
+        "guess": "TEXAS"
       },
       {
-        "word": "7D",
-        "guess": "FBI"
+        "word": "1D",
+        "guess": ""
       },
       {
         "word": "8A",
-        "guess": ""
+        "guess": "STAR"
       },
       {
-        "word": "6A",
-        "guess": ""
+        "word": "5D",
+        "guess": "HORROR"
       },
       {
-        "word": "1A",
+        "word": "4A",
         "guess": ""
       }
     ],
-    "gave_up": true,
+    "gave_up": false,
     "words_solved": 4
   },
   {
     "persona": "entertainment_fan",
     "attempts": [
       {
-        "word": "2D",
-        "guess": "RBI"
+        "word": "4A",
+        "guess": "AMAZON"
+      },
+      {
+        "word": "5D",
+        "guess": "ODIYAN"
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "3A",
+        "guess": "SENSEX"
+      },
+      {
+        "word": "6D",
+        "guess": "TEXAS"
       },
       {
         "word": "8A",
         "guess": ""
       },
       {
-        "word": "1A",
-        "guess": ""
+        "word": "2D",
+        "guess": "ISTANBUL"
       },
       {
-        "word": "6A",
-        "guess": ""
-      },
-      {
-        "word": "3A",
-        "guess": ""
+        "word": "7A",
+        "guess": "GABRIEL"
       }
     ],
-    "gave_up": true,
-    "words_solved": 1
+    "gave_up": false,
+    "words_solved": 6
   },
   {
     "persona": "current_affairs_fan",
     "attempts": [
       {
-        "word": "2D",
-        "guess": "RBI"
+        "word": "1D",
+        "guess": ""
       },
       {
-        "word": "6A",
-        "guess": "VEDANTA"
+        "word": "6D",
+        "guess": "TEXAS"
       },
       {
-        "word": "7D",
-        "guess": "FBI"
+        "word": "3A",
+        "guess": "SENSEX"
       },
       {
         "word": "8A",
         "guess": ""
       },
       {
-        "word": "3A",
-        "guess": "INDIA"
+        "word": "2D",
+        "guess": "ISTANBUL"
+      },
+      {
+        "word": "4A",
+        "guess": "AMAZON"
+      },
+      {
+        "word": "7A",
+        "guess": "GABRIEL"
       },
       {
         "word": "5D",
         "guess": ""
-      },
-      {
-        "word": "1A",
-        "guess": ""
-      },
-      {
-        "word": "4D",
-        "guess": "DRAGON"
       }
     ],
     "gave_up": false,

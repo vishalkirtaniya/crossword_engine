@@ -2,38 +2,38 @@
   "persona": "entertainment_fan",
   "attempts": [
     {
-      "word": "4D",
-      "guess": "MCLEAN"
-    },
-    {
-      "word": "2A",
-      "guess": ""
-    },
-    {
       "word": "3D",
-      "guess": "BHANSALI"
-    },
-    {
-      "word": "4A",
-      "guess": "MIAMI"
-    },
-    {
-      "word": "7A",
-      "guess": "INDIA"
-    },
-    {
-      "word": "5D",
       "guess": ""
     },
     {
-      "word": "1D",
-      "guess": "RUNNER"
+      "word": "1A",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": "TAMILNADU"
     },
     {
       "word": "6A",
+      "guess": "CHENNAI"
+    },
+    {
+      "word": "5A",
+      "guess": "SENSEX"
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    },
+    {
+      "word": "4D",
       "guess": ""
     }
   ],
   "gave_up": false,
-  "words_solved": 4
+  "words_solved": 2
 }

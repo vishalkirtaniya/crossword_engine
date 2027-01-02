@@ -2,38 +2,38 @@
   "persona": "current_affairs_fan",
   "attempts": [
     {
+      "word": "1D",
+      "guess": "ANTHROPIC"
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
       "word": "2D",
-      "guess": "USHA"
+      "guess": "BIDEN"
+    },
+    {
+      "word": "1A",
+      "guess": "ACT"
+    },
+    {
+      "word": "3D",
+      "guess": "KARACHI"
     },
     {
       "word": "4A",
-      "guess": "GANGA"
+      "guess": "TIGER"
     },
     {
-      "word": "5D",
-      "guess": "NIFTY"
-    },
-    {
-      "word": "3A",
-      "guess": "GUKESH"
-    },
-    {
-      "word": "8A",
-      "guess": "BAYERN"
-    },
-    {
-      "word": "7A",
+      "word": "5A",
       "guess": ""
     },
     {
-      "word": "6D",
-      "guess": ""
-    },
-    {
-      "word": "1D",
+      "word": "2A",
       "guess": ""
     }
   ],
   "gave_up": false,
-  "words_solved": 5
+  "words_solved": 3
 }

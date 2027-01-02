@@ -2,38 +2,38 @@
   "persona": "entertainment_fan",
   "attempts": [
     {
-      "word": "1D",
-      "guess": "SWASIKA"
-    },
-    {
-      "word": "3A",
-      "guess": "JAWAN"
-    },
-    {
-      "word": "4D",
-      "guess": "BAAWRI"
-    },
-    {
-      "word": "7A",
-      "guess": ""
+      "word": "1A",
+      "guess": "BATMAN"
     },
     {
       "word": "2D",
+      "guess": "TYAGARAJA"
+    },
+    {
+      "word": "3D",
       "guess": ""
     },
     {
-      "word": "5A",
-      "guess": "INDIA"
+      "word": "5D",
+      "guess": "EBOOKS"
+    },
+    {
+      "word": "4A",
+      "guess": "TAMASHA"
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": "GENEVA"
     },
     {
       "word": "6A",
-      "guess": ""
-    },
-    {
-      "word": "8A",
-      "guess": ""
+      "guess": "RSA"
     }
   ],
   "gave_up": false,
-  "words_solved": 4
+  "words_solved": 5
 }

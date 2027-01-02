@@ -3,37 +3,37 @@
   "attempts": [
     {
       "word": "8A",
-      "guess": "SRINAGAR"
+      "guess": "META"
     },
     {
-      "word": "7A",
-      "guess": ""
-    },
-    {
-      "word": "2D",
-      "guess": "IPL"
-    },
-    {
-      "word": "5D",
-      "guess": ""
-    },
-    {
-      "word": "3A",
-      "guess": ""
-    },
-    {
-      "word": "6D",
-      "guess": "LOTUS"
-    },
-    {
-      "word": "4D",
-      "guess": "AUCTION"
+      "word": "6A",
+      "guess": "KARNATAKA"
     },
     {
       "word": "1D",
-      "guess": "RAID"
+      "guess": ""
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": ""
+    },
+    {
+      "word": "2A",
+      "guess": ""
+    },
+    {
+      "word": "7D",
+      "guess": "AJM"
+    },
+    {
+      "word": "5D",
+      "guess": "RAGA"
     }
   ],
   "gave_up": false,
-  "words_solved": 4
+  "words_solved": 3
 }

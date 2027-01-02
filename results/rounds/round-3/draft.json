@@ -1,157 +1,157 @@
 {
   "puzzle": {
     "puzzle_id": "round-3",
-    "news_date": "2026-12-31",
+    "news_date": "2026-12-03",
     "grid": [
-      "##I#K####",
-      "BENGALURU",
-      "##D#R##U#",
-      "#PIANO#P#",
-      "##A#A##E#",
-      "####TIGER",
-      "##DUA####",
-      "####K####",
-      "WOLVAARDT"
+      "S###B###G",
+      "E###H###O",
+      "N##BARODA",
+      "A#G#R####",
+      "THERANOS#",
+      "E#N#T####",
+      "##EDIFICE",
+      "##V#Y####",
+      "##AMAZON#"
     ],
     "words": [
       {
-        "answer": "INDIA",
-        "topic": "sports",
+        "answer": "SENATE",
+        "topic": "current_affairs",
         "source": {
-          "title": "Ind vs SA T20I: Will regret not converting the start, says Smriti Mandhana",
-          "url": "https://www.thehindu.com/sport/cricket/ind-vs-sa-t20i-will-regret-not-converting-the-start-says-smriti-mandhana/article71874168.ece",
-          "published_date": "2026-12-31"
+          "title": "U.S. lawmaker says Nvidia chief explored job for Alice Huang",
+          "url": "https://www.thehindu.com/sci-tech/technology/us-lawmaker-says-nvidia-chief-explored-job-for-alice-huang/article71771740.ece",
+          "published_date": "2026-12-03"
         },
         "id": "1D",
         "direction": "down",
         "row": 1,
-        "col": 3,
-        "clue": "Country whose women's cricket team lost T20I series to South Africa"
+        "col": 1,
+        "clue": "U.S. chamber holding Jensen Huang's high-stakes hearing"
       },
       {
-        "answer": "KARNATAKA",
-        "topic": "current_affairs",
+        "answer": "BHARATIYA",
+        "topic": "entertainment",
         "source": {
-          "title": "Police-advocate face-off in Bengaluru comes three months after DGP urged to ensure respectful treatment of lawyers",
-          "url": "https://www.thehindu.com/news/national/karnataka/police-advocate-face-off-in-bengaluru-comes-three-months-after-dgp-urged-to-ensure-respectful-treatment-of-lawyers/article71876213.ece",
-          "published_date": "2026-12-31"
+          "title": "Kruthi Vittal’s concert stood out for its musical synergy",
+          "url": "https://www.thehindu.com/entertainment/music/kruthi-vittals-artistry-shines-through/article71764720.ece",
+          "published_date": "2026-12-03"
         },
         "id": "2D",
         "direction": "down",
         "row": 1,
         "col": 5,
-        "clue": "Indian state where police and advocates clashed at K.R. Puram station."
+        "clue": "Chennai venue hosting Kruthi Vittal’s concert."
       },
       {
-        "answer": "BENGALURU",
-        "topic": "current_affairs",
+        "answer": "GOA",
+        "topic": "sports",
         "source": {
-          "title": "Police-advocate face-off in Bengaluru comes three months after DGP urged to ensure respectful treatment of lawyers",
-          "url": "https://www.thehindu.com/news/national/karnataka/police-advocate-face-off-in-bengaluru-comes-three-months-after-dgp-urged-to-ensure-respectful-treatment-of-lawyers/article71876213.ece",
-          "published_date": "2026-12-31"
+          "title": "IPL 2027 auction: Stokes among 282 players in the fray",
+          "url": "https://www.thehindu.com/sport/cricket/ipl-2027-auction-stokes-among-282-players-in-the-fray/article71774415.ece",
+          "published_date": "2026-12-03"
         },
-        "id": "3A",
-        "direction": "across",
-        "row": 2,
-        "col": 1,
-        "clue": "Karnataka capital where advocates clashed with police at a station."
-      },
-      {
-        "answer": "RUPEE",
-        "topic": "current_affairs",
-        "source": {
-          "title": "Rupee ends 2026 at 93.45/U.S. dollar; registers ninth annual drop",
-          "url": "https://www.thehindu.com/business/markets/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop/article71876355.ece",
-          "published_date": "2026-12-31"
-        },
-        "id": "4D",
+        "id": "3D",
         "direction": "down",
-        "row": 2,
-        "col": 8,
-        "clue": "Indian currency that ended 2026 at 93.45 against the U.S. dollar."
+        "row": 1,
+        "col": 9,
+        "clue": "Indian state hosting the IPL 2027 mini auction."
       },
       {
-        "answer": "PIANO",
-        "topic": "entertainment",
+        "answer": "BARODA",
+        "topic": "sports",
         "source": {
-          "title": "Sahil Vasudeva brings an unconventional piano performance to Hyderabad",
-          "url": "https://www.thehindu.com/entertainment/music/sahil-vasudeva-brings-an-unconventional-piano-performance-to-hyderabad/article71867649.ece",
-          "published_date": "2026-12-31"
+          "title": "Jitesh continues to impress at his happy hunting ground",
+          "url": "https://www.thehindu.com/sport/cricket/jitesh-continues-to-impress-at-his-happy-hunting-ground/article71773331.ece",
+          "published_date": "2026-12-03"
         },
-        "id": "5A",
+        "id": "4A",
         "direction": "across",
-        "row": 4,
-        "col": 2,
-        "clue": "Keyboard instrument with black and white keys."
+        "row": 3,
+        "col": 4,
+        "clue": "Indian domestic team whose wicketkeeper-batter Jitesh Sharma impressed."
       },
       {
-        "answer": "TIGER",
+        "answer": "GENEVA",
+        "topic": "sports",
+        "source": {
+          "title": "Gukesh encouraged by fighting display, looks to carry momentum into second half",
+          "url": "https://www.thehindu.com/sport/world-chess-championship-gukesh-vs-sindarov-game-7/article71772342.ece",
+          "published_date": "2026-12-03"
+        },
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 3,
+        "clue": "Venue of the seventh game between Gukesh and Sindarov."
+      },
+      {
+        "answer": "THERANOS",
         "topic": "entertainment",
         "source": {
-          "title": "Tiger cubs, Chimpanzees and more: Vandalur Zoo beckons",
-          "url": "https://www.thehindu.com/entertainment/tiger-cubs-chimpanzees-and-more-vandalur-zoo-beckons/article71858674.ece",
-          "published_date": "2026-12-31"
+          "title": "‘You Can See Everything’: The blue-eyed romance of Nathan Fielder and Elizabeth Holmes",
+          "url": "https://www.thehindu.com/entertainment/movies/you-can-see-everything-nathan-fielder-elizabeth-holmes-lance-oppenheim-a24-theranos-documentary/article71772446.ece",
+          "published_date": "2026-12-03"
         },
         "id": "6A",
         "direction": "across",
-        "row": 6,
-        "col": 5,
-        "clue": "Big cat with orange fur and black stripes."
+        "row": 5,
+        "col": 1,
+        "clue": "Company at the centre of Nathan Fielder’s film."
       },
       {
-        "answer": "DUA",
-        "topic": "entertainment",
+        "answer": "EDIFICE",
+        "topic": "current_affairs",
         "source": {
-          "title": "Singer Anju Joseph on her journey, live shows and being candid about her mental health",
-          "url": "https://www.thehindu.com/entertainment/music/singer-anju-joseph-stage-shows-candid-mental-health-discussions/article71872345.ece",
-          "published_date": "2026-12-31"
+          "title": "Kochi’s Chander Kunj flat owners flag delay in common area takeover ahead of demolition",
+          "url": "https://www.thehindu.com/news/national/kerala/kochis-chander-kunj-flat-owners-flag-delay-in-common-area-takeover-ahead-of-demolition/article71772000.ece",
+          "published_date": "2026-12-03"
         },
         "id": "7A",
         "direction": "across",
         "row": 7,
         "col": 3,
-        "clue": "Pop star inspiring singer Anju Joseph."
+        "clue": "Mumbai contractor handling Chander Kunj tower demolition"
       },
       {
-        "answer": "WOLVAARDT",
-        "topic": "sports",
+        "answer": "AMAZON",
+        "topic": "current_affairs",
         "source": {
-          "title": "South Africa crush India by 7 wickets to take women’s T20I series 2-1",
-          "url": "https://www.thehindu.com/sport/cricket/south-africa-crush-india-by-7-wickets-to-take-womens-t20i-series-2-1/article71874115.ece",
-          "published_date": "2026-12-31"
+          "title": "Anthropic, others support U.S. post-quantum encryption guidance",
+          "url": "https://www.thehindu.com/sci-tech/technology/anthropic-others-support-us-post-quantum-encryption-guidance/article71771892.ece",
+          "published_date": "2026-12-03"
         },
         "id": "8A",
         "direction": "across",
         "row": 9,
-        "col": 1,
-        "clue": "South Africa women's cricket captain who scored 54"
+        "col": 3,
+        "clue": "Tech giant supporting U.S. post-quantum encryption guidance"
       }
     ]
   },
   "features": {
     "1D": {
-      "in_headline": true,
+      "in_headline": false,
       "clue_level": "easy"
     },
     "2D": {
-      "in_headline": true,
+      "in_headline": false,
       "clue_level": "easy"
     },
-    "3A": {
-      "in_headline": true,
+    "3D": {
+      "in_headline": false,
       "clue_level": "easy"
     },
-    "4D": {
-      "in_headline": true,
+    "4A": {
+      "in_headline": false,
       "clue_level": "easy"
     },
-    "5A": {
-      "in_headline": true,
-      "clue_level": "easy"
+    "5D": {
+      "in_headline": false,
+      "clue_level": "hard"
     },
     "6A": {
-      "in_headline": true,
-      "clue_level": "easy"
+      "in_headline": false,
+      "clue_level": "hard"
     },
     "7A": {
       "in_headline": false,

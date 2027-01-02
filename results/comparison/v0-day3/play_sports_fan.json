@@ -2,30 +2,38 @@
   "persona": "sports_fan",
   "attempts": [
     {
-      "word": "7A",
-      "guess": "INDIA"
-    },
-    {
       "word": "1D",
-      "guess": "NEEJAR"
+      "guess": ""
     },
     {
-      "word": "2A",
-      "guess": "MELBOURNE"
+      "word": "2D",
+      "guess": "KARNATAKA"
+    },
+    {
+      "word": "1A",
+      "guess": "COTTON"
+    },
+    {
+      "word": "4D",
+      "guess": "EDEN"
+    },
+    {
+      "word": "7A",
+      "guess": ""
     },
     {
       "word": "3D",
       "guess": ""
     },
     {
-      "word": "4A",
-      "guess": ""
+      "word": "5A",
+      "guess": "SENSEX"
     },
     {
-      "word": "4D",
-      "guess": ""
+      "word": "6A",
+      "guess": "CHENNAI"
     }
   ],
-  "gave_up": true,
-  "words_solved": 2
+  "gave_up": false,
+  "words_solved": 4
 }

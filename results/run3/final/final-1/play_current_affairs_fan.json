@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "6A",
+      "guess": "TTKPREST"
+    },
+    {
+      "word": "2D",
+      "guess": "SPICEJET"
+    },
+    {
+      "word": "5D",
+      "guess": "NVIDIA"
+    },
+    {
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "4A",
+      "guess": ""
+    },
+    {
+      "word": "1D",
+      "guess": "HYDERABAD"
+    },
+    {
+      "word": "8A",
+      "guess": "APA"
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

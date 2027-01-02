@@ -2,38 +2,38 @@
   "persona": "current_affairs_fan",
   "attempts": [
     {
-      "word": "4A",
-      "guess": "TTKPREST"
+      "word": "3A",
+      "guess": "META"
     },
     {
       "word": "6A",
-      "guess": "NVIDIA"
-    },
-    {
-      "word": "2D",
-      "guess": "CHENNAI"
-    },
-    {
-      "word": "3A",
-      "guess": "TOKYO"
-    },
-    {
-      "word": "7A",
-      "guess": ""
-    },
-    {
-      "word": "5D",
-      "guess": "INDIA"
+      "guess": "TATA"
     },
     {
       "word": "4D",
-      "guess": "KAPT"
+      "guess": "SENSEX"
     },
     {
       "word": "1D",
-      "guess": "HYDERABAD"
+      "guess": ""
+    },
+    {
+      "word": "8A",
+      "guess": "CHENNAI"
+    },
+    {
+      "word": "5A",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": "FULLER"
+    },
+    {
+      "word": "2D",
+      "guess": "MANNAR"
     }
   ],
   "gave_up": false,
-  "words_solved": 5
+  "words_solved": 3
 }

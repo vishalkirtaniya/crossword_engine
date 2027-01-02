@@ -145,7 +145,12 @@ def write_log(root: Path) -> None:
         hit = sum(s in (5, 6) for s in scores.values())
         lines += [f"## Round {n}: {puzzle['news_date']}, strategy v{n - 1}", ""]
         lines += [f"- Solved: {scores}; {hit} of 3 on target"]
-        for key in ("hard_clue_share", "max_headline_answers", "clue_rules"):
+        for key in (
+            "hard_clue_share",
+            "max_headline_answers",
+            "topic_limits",
+            "clue_rules",
+        ):
             if old[key] != new[key]:
                 lines.append(f"- Changed {key}: {old[key]} -> {new[key]}")
         lines += [f"- Reason: {new['reason']}", ""]

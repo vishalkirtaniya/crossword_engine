@@ -2,38 +2,38 @@
   "persona": "entertainment_fan",
   "attempts": [
     {
-      "word": "3A",
-      "guess": "TOKYO"
+      "word": "2D",
+      "guess": "MANNAR"
     },
     {
-      "word": "2D",
-      "guess": "CHENNAI"
+      "word": "5A",
+      "guess": "JAWAN"
+    },
+    {
+      "word": "3A",
+      "guess": "WHAT"
     },
     {
       "word": "1D",
-      "guess": "HYDERABAD"
-    },
-    {
-      "word": "7A",
-      "guess": ""
-    },
-    {
-      "word": "4A",
-      "guess": ""
-    },
-    {
-      "word": "6A",
-      "guess": "NVIDIA"
-    },
-    {
-      "word": "5D",
-      "guess": ""
+      "guess": "BANGALORE"
     },
     {
       "word": "4D",
-      "guess": "KAPT"
+      "guess": "SENSEX"
+    },
+    {
+      "word": "6A",
+      "guess": "TATA"
+    },
+    {
+      "word": "7A",
+      "guess": "BALLER"
+    },
+    {
+      "word": "8A",
+      "guess": "CHENNAI"
     }
   ],
   "gave_up": false,
-  "words_solved": 4
+  "words_solved": 3
 }

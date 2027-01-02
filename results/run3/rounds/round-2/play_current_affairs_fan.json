@@ -1,0 +1,39 @@
+{
+  "persona": "current_affairs_fan",
+  "attempts": [
+    {
+      "word": "8A",
+      "guess": ""
+    },
+    {
+      "word": "6A",
+      "guess": "AXIS"
+    },
+    {
+      "word": "5A",
+      "guess": "INDIA"
+    },
+    {
+      "word": "7A",
+      "guess": "SECY"
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "3A",
+      "guess": "RAJAA"
+    },
+    {
+      "word": "4D",
+      "guess": "BAAWRI"
+    },
+    {
+      "word": "1D",
+      "guess": "SWASIKA"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 4
+}

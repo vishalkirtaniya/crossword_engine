@@ -2,36 +2,36 @@
   "persona": "sports_fan",
   "attempts": [
     {
-      "word": "3A",
-      "guess": "WHATSAPP"
-    },
-    {
-      "word": "2A",
+      "word": "1A",
       "guess": ""
-    },
-    {
-      "word": "6A",
-      "guess": "SOWMYA"
-    },
-    {
-      "word": "7A",
-      "guess": "COAL"
     },
     {
       "word": "2D",
-      "guess": ""
+      "guess": "AHMEDABAD"
+    },
+    {
+      "word": "7A",
+      "guess": "MELBOURNE"
     },
     {
       "word": "4D",
-      "guess": "TAMIL"
+      "guess": ""
     },
     {
-      "word": "5D",
+      "word": "3D",
+      "guess": ""
+    },
+    {
+      "word": "6D",
+      "guess": "REPO"
+    },
+    {
+      "word": "5A",
       "guess": ""
     },
     {
       "word": "1D",
-      "guess": ""
+      "guess": "SHARK"
     }
   ],
   "gave_up": false,

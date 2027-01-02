@@ -2,38 +2,38 @@
   "persona": "current_affairs_fan",
   "attempts": [
     {
-      "word": "7A",
-      "guess": "AMAZON"
-    },
-    {
-      "word": "1D",
-      "guess": "GODAVARI"
+      "word": "2D",
+      "guess": "TAMILNADU"
     },
     {
       "word": "3D",
+      "guess": "TESLA"
+    },
+    {
+      "word": "8A",
+      "guess": "BENGALURU"
+    },
+    {
+      "word": "7A",
+      "guess": "TANZANIA"
+    },
+    {
+      "word": "1A",
+      "guess": ""
+    },
+    {
+      "word": "6D",
+      "guess": "ANIME"
+    },
+    {
+      "word": "5A",
       "guess": ""
     },
     {
       "word": "4A",
-      "guess": ""
-    },
-    {
-      "word": "6A",
-      "guess": ""
-    },
-    {
-      "word": "2D",
-      "guess": ""
-    },
-    {
-      "word": "8A",
-      "guess": "IITAMM"
-    },
-    {
-      "word": "5D",
-      "guess": ""
+      "guess": "COIR"
     }
   ],
-  "gave_up": true,
-  "words_solved": 2
+  "gave_up": false,
+  "words_solved": 4
 }

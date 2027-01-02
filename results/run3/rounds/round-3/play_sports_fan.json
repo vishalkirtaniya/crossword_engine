@@ -1,0 +1,39 @@
+{
+  "persona": "sports_fan",
+  "attempts": [
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "4D",
+      "guess": "RUPEE"
+    },
+    {
+      "word": "8A",
+      "guess": ""
+    },
+    {
+      "word": "3A",
+      "guess": "BANGALORE"
+    },
+    {
+      "word": "5A",
+      "guess": "PIANO"
+    },
+    {
+      "word": "6A",
+      "guess": "TIGER"
+    },
+    {
+      "word": "2D",
+      "guess": ""
+    },
+    {
+      "word": "7A",
+      "guess": ""
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 3
+}

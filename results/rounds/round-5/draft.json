@@ -1,160 +1,160 @@
 {
   "puzzle": {
     "puzzle_id": "round-5",
-    "news_date": "2026-12-26",
+    "news_date": "2026-12-07",
     "grid": [
-      "##K##I###",
-      "##I##P###",
-      "BENGAL#S#",
-      "##G#U##A#",
-      "#L##C##N#",
-      "#O##T##D#",
-      "#T#SINGH#",
-      "#U##O##Y#",
-      "#SRINAGAR"
+      "######B##",
+      "CHENNAI##",
+      "###O##E##",
+      "#COLOGNY#",
+      "###A##N#R",
+      "KARNATAKA",
+      "#B####L#G",
+      "#U###META",
+      "#########"
     ],
     "words": [
       {
-        "answer": "KING",
+        "answer": "BIENNALE",
         "topic": "entertainment",
         "source": {
-          "title": "‘King’: Siddharth Anand to remove Durga Puja scene from Shah Rukh Khan starrer",
-          "url": "https://www.thehindu.com/entertainment/movies/king-siddharth-anand-to-remove-durga-puja-scene-from-shah-rukh-khan-starrer/article71858789.ece",
-          "published_date": "2026-12-26"
+          "title": "Art biennales: India’s new obsession",
+          "url": "https://www.thehindu.com/entertainment/art/india-art-biennales-obsession-india-biennale-bengal-biennale-banaras-biennale-kochi-muziris-biennale-baoli-biennale-ladakh-biennale/article71786661.ece",
+          "published_date": "2026-12-07"
         },
         "id": "1D",
         "direction": "down",
         "row": 1,
-        "col": 3,
-        "clue": "Shah Rukh Khan film with a removed Durga Puja scene."
+        "col": 7,
+        "clue": "Large-scale international art exhibition held every two years"
       },
       {
-        "answer": "IPL",
+        "answer": "CHENNAI",
         "topic": "sports",
         "source": {
-          "title": "Bengal’s Karan Lal is confident that his IPL breakthrough is right round the corner",
-          "url": "https://www.thehindu.com/sport/cricket/bengals-karan-lal-is-confident-that-his-ipl-breakthrough-is-right-round-the-corner/article71859526.ece",
-          "published_date": "2026-12-26"
+          "title": "Gukesh happy to play sharp chess again",
+          "url": "https://www.thehindu.com/sport/gukesh-happy-to-play-sharp-chess-again/article71787605.ece",
+          "published_date": "2026-12-07"
         },
-        "id": "2D",
-        "direction": "down",
-        "row": 1,
-        "col": 6,
-        "clue": "Twenty20 cricket league in India."
-      },
-      {
-        "answer": "BENGAL",
-        "topic": "sports",
-        "source": {
-          "title": "Bengal’s Karan Lal is confident that his IPL breakthrough is right round the corner",
-          "url": "https://www.thehindu.com/sport/cricket/bengals-karan-lal-is-confident-that-his-ipl-breakthrough-is-right-round-the-corner/article71859526.ece",
-          "published_date": "2026-12-26"
-        },
-        "id": "3A",
+        "id": "2A",
         "direction": "across",
-        "row": 3,
+        "row": 2,
         "col": 1,
-        "clue": "Indian state whose cricketer Karan Lal hopes for an IPL breakthrough."
+        "clue": "Indian city that is home to chess Grandmaster Gukesh."
       },
       {
-        "answer": "AUCTION",
-        "topic": "sports",
-        "source": {
-          "title": "IPL 2026 Auction: How talent scouting is transforming player selection",
-          "url": "https://www.thehindu.com/sport/cricket/ipl-2026-auction-talent-scouting-player-selection/article71857357.ece",
-          "published_date": "2026-12-26"
-        },
-        "id": "4D",
-        "direction": "down",
-        "row": 3,
-        "col": 5,
-        "clue": "Event where IPL franchises buy players."
-      },
-      {
-        "answer": "SANDHYA",
+        "answer": "NOLAN",
         "topic": "entertainment",
         "source": {
-          "title": "Dancer Sandhya Udupa unveils the unseen face of Kaikeyi",
-          "url": "https://www.thehindu.com/entertainment/dance/sandhya-udupa-unveils-the-unseen-face-of-kaikeyi/article71844771.ece",
-          "published_date": "2026-12-26"
+          "title": "‘The Odyssey’ leads Golden Globe nominations with nine",
+          "url": "https://www.thehindu.com/entertainment/golden-globe-awards-film-nominations-for-january-10/article71787589.ece",
+          "published_date": "2026-12-07"
+        },
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 4,
+        "clue": "Director whose Odyssey leads Golden Globe nominations with nine."
+      },
+      {
+        "answer": "COLOGNY",
+        "topic": "sports",
+        "source": {
+          "title": "Gukesh happy to play sharp chess again",
+          "url": "https://www.thehindu.com/sport/gukesh-happy-to-play-sharp-chess-again/article71787605.ece",
+          "published_date": "2026-12-07"
+        },
+        "id": "4A",
+        "direction": "across",
+        "row": 4,
+        "col": 2,
+        "clue": "Swiss town where Gukesh played Game 10 of the World Chess Championship."
+      },
+      {
+        "answer": "RAGA",
+        "topic": "entertainment",
+        "source": {
+          "title": "Tradition rewired: Five young musicians explore new creative frontiers",
+          "url": "https://www.thehindu.com/entertainment/music/five-young-carnatic-musicians-on-finding-their-voice/article71750682.ece",
+          "published_date": "2026-12-07"
         },
         "id": "5D",
         "direction": "down",
-        "row": 3,
-        "col": 8,
-        "clue": "Dancer who presented Kaikeyi, As I See Her."
-      },
-      {
-        "answer": "LOTUS",
-        "topic": "entertainment",
-        "source": {
-          "title": "Column | A lotus blooms at the V&A",
-          "url": "https://www.thehindu.com/entertainment/art/victoria-and-albert-museum-kochi-ceiling-lotus-vampa-south-asia-gallery-devi-seetharam-ananth-ramaswamy/article71858319.ece",
-          "published_date": "2026-12-26"
-        },
-        "id": "6D",
-        "direction": "down",
         "row": 5,
-        "col": 2,
-        "clue": "Flower symbol featured in the V&A's South Asia Gallery."
+        "col": 9,
+        "clue": "Carnatic music framework explored by Kiran and Nivi"
       },
       {
-        "answer": "SINGH",
+        "answer": "KARNATAKA",
         "topic": "current_affairs",
         "source": {
-          "title": "Manmohan Singh transformed India's economic destiny: Congress hails ex-PM on death anniversary",
-          "url": "https://www.thehindu.com/news/national/manmohan-singh-transformed-indias-economic-destiny-congress-hails-ex-pm-on-death-anniversary/article71858712.ece",
-          "published_date": "2026-12-26"
+          "title": "Need for global investors meet, faster completion of projects taken up during discussion on NK in Council",
+          "url": "https://www.thehindu.com/news/national/karnataka/need-for-global-investors-meet-faster-completion-of-projects-taken-up-during-discussion-on-nk-in-council/article71787748.ece",
+          "published_date": "2026-12-07"
         },
-        "id": "7A",
+        "id": "6A",
         "direction": "across",
-        "row": 7,
-        "col": 4,
-        "clue": "Former Prime Minister whose death anniversary was marked by Congress."
+        "row": 6,
+        "col": 1,
+        "clue": "Indian state whose North region needs a global investors meet."
       },
       {
-        "answer": "SRINAGAR",
+        "answer": "ABU",
+        "topic": "sports",
+        "source": {
+          "title": "Key Man City leadership figures implicated in scandal as Premier League releases 958-page ruling",
+          "url": "https://www.thehindu.com/sport/football/key-man-city-leadership-figures-implicated-in-scandal-as-premier-league-releases-958-page-ruling/article71785976.ece",
+          "published_date": "2026-12-07"
+        },
+        "id": "7D",
+        "direction": "down",
+        "row": 6,
+        "col": 2,
+        "clue": "Emirate whose ruling elite includes Manchester City chairman Khaldoon."
+      },
+      {
+        "answer": "META",
         "topic": "current_affairs",
         "source": {
-          "title": "Snowfall disrupts air traffic at Srinagar airport for second day; 40 flights cancelled",
-          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/snowfall-disrupts-air-traffic-at-srinagar-airport-for-second-day-40-flights-cancelled/article71858403.ece",
-          "published_date": "2026-12-26"
+          "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+          "url": "https://www.thehindu.com/sci-tech/technology/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year/article71785661.ece",
+          "published_date": "2026-12-07"
         },
         "id": "8A",
         "direction": "across",
-        "row": 9,
-        "col": 2,
-        "clue": "City whose international airport saw 40 flight cancellations after snowfall."
+        "row": 8,
+        "col": 6,
+        "clue": "Owner of Facebook and Instagram that removed 1.5 million teen accounts."
       }
     ]
   },
   "features": {
     "1D": {
-      "in_headline": true,
+      "in_headline": false,
       "clue_level": "easy"
     },
-    "2D": {
-      "in_headline": true,
+    "2A": {
+      "in_headline": false,
       "clue_level": "easy"
     },
-    "3A": {
-      "in_headline": true,
+    "3D": {
+      "in_headline": false,
       "clue_level": "easy"
     },
-    "4D": {
-      "in_headline": true,
+    "4A": {
+      "in_headline": false,
       "clue_level": "easy"
     },
     "5D": {
-      "in_headline": true,
+      "in_headline": false,
       "clue_level": "easy"
     },
-    "6D": {
-      "in_headline": true,
+    "6A": {
+      "in_headline": false,
       "clue_level": "easy"
     },
-    "7A": {
-      "in_headline": true,
+    "7D": {
+      "in_headline": false,
       "clue_level": "easy"
     },
     "8A": {

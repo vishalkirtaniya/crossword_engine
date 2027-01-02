@@ -9,7 +9,7 @@ import re
 from crossword_engine.creator.checks import answer_ok, clue_leaks, grounded
 from crossword_engine.logging_utils import log_call
 from crossword_engine.schemas import CandidateList, Strategy, VerdictList
-from crossword_engine.structured import invoke_structured
+from crossword_engine.structured import invoke_structured, StructuredOutputError
 
 logger = logging.getLogger(__name__)
 
@@ -19,6 +19,22 @@ TARGET_PER_TOPIC = 10  # enough choice for the grid builder
 PROPOSE_ROUNDS = 2
 # WHY: these are in every article and make dull answers.
 DULL = {
+    # WHY: correct but no fun to solve.
+    "INDIA",
+    "INDIAN",
+    "FILM",
+    "FILMS",
+    "MOVIE",
+    "CITY",
+    "STATE",
+    "TEAM",
+    "MATCH",
+    "PLAYER",
+    "PEOPLE",
+    "SPORT",
+    "SPORTS",
+    "WORLD",
+    "GOVT",
     "THE",
     "AND",
     "FOR",
@@ -147,7 +163,11 @@ def propose(pool: list[dict], strategy: Strategy, model) -> list[dict]:
         good = []
         for _ in range(PROPOSE_ROUNDS):
             taken = f"\n\nDo not repeat: {', '.join(sorted(used))}" if used else ""
-            reply = invoke_structured(model, system, listing + taken, CandidateList)
+            try:
+                reply = invoke_structured(model, system, listing + taken, CandidateList)
+            except StructuredOutputError as error:
+                logger.warning("%s: unreadable reply, skipping: %s", topic, error)
+                continue
             fresh, rejected = [], {}
             for draft in reply.candidates:
                 why = problem(draft, articles, used)

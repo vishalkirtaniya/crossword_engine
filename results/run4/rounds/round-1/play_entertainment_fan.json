@@ -1,0 +1,39 @@
+{
+  "persona": "entertainment_fan",
+  "attempts": [
+    {
+      "word": "4D",
+      "guess": "NETFLIX"
+    },
+    {
+      "word": "6A",
+      "guess": "UDUPI"
+    },
+    {
+      "word": "7A",
+      "guess": "SENSEX"
+    },
+    {
+      "word": "5D",
+      "guess": "RUPEE"
+    },
+    {
+      "word": "1D",
+      "guess": ""
+    },
+    {
+      "word": "3A",
+      "guess": "REVENUE"
+    },
+    {
+      "word": "2D",
+      "guess": "WELLI"
+    },
+    {
+      "word": "5A",
+      "guess": "ROHIT"
+    }
+  ],
+  "gave_up": false,
+  "words_solved": 5
+}

@@ -1,156 +1,156 @@
 {
   "puzzle": {
     "puzzle_id": "v0-day2",
-    "news_date": "2026-12-09",
+    "news_date": "2026-12-31",
     "grid": [
-      "###G#R##B",
-      "##BOPANNA",
-      "#D#D#M##Y",
-      "KOVALAM#E",
-      "#H#V#Y##R",
-      "#A#AMAZON",
-      "###R#N###",
-      "##PILANI#",
-      "#########"
+      "#KOLKATA#",
+      "####A#E##",
+      "#COIR#S##",
+      "####N#L##",
+      "TANTARA##",
+      "#N##T####",
+      "ZIMBABWE#",
+      "#M##K####",
+      "BENGALURU"
     ],
     "words": [
       {
-        "answer": "GODAVARI",
-        "topic": "current_affairs",
+        "answer": "KOLKATA",
+        "topic": "sports",
         "source": {
-          "title": "Polavaram Project Authority shifts to permanent headquarters at Dowleswaram",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/polavaram-project-authority-shifts-to-permanent-building-in-dowleswaram/article71795950.ece",
-          "published_date": "2026-12-09"
+          "title": "India vs. Zimbabwe ODIs: Final hurrah at home for RoKo?",
+          "url": "https://www.thehindu.com/sport/cricket/final-hurrah-at-home-for-roko/article71874109.ece",
+          "published_date": "2026-12-31"
         },
-        "id": "1D",
-        "direction": "down",
+        "id": "1A",
+        "direction": "across",
         "row": 1,
-        "col": 4,
-        "clue": "Waterway whose project authority moved to Dowleswaram."
+        "col": 2,
+        "clue": "Venue city for Zimbabwe's ODI series against India"
       },
       {
-        "answer": "RAMAYANA",
-        "topic": "entertainment",
+        "answer": "KARNATAKA",
+        "topic": "current_affairs",
         "source": {
-          "title": "'Itihasa: Ramayana Beyond Borders': Shashi Tharoor on why the 'Ramayana' belongs to everyone",
-          "url": "https://www.thehindu.com/entertainment/movies/let-everything-survive-shashi-tharoor-on-why-the-ramayana-belongs-to-everyone/article71794317.ece",
-          "published_date": "2026-12-09"
+          "title": "Karnataka will move Supreme Court again over drought relief: Deputy CM G. Parameshwara",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-will-move-supreme-court-again-over-drought-relief-deputy-cm-g-parameshwara/article71876218.ece",
+          "published_date": "2026-12-31"
         },
         "id": "2D",
         "direction": "down",
         "row": 1,
-        "col": 6,
-        "clue": "Ancient epic explored in Discovery's Itihasa: Beyond Borders."
+        "col": 5,
+        "clue": "Indian state seeking more drought relief from the Centre."
       },
       {
-        "answer": "BAYERN",
-        "topic": "sports",
+        "answer": "TESLA",
+        "topic": "current_affairs",
         "source": {
-          "title": "Champions League: Bayern stunned by Slavia, PSG rescued by late goal",
-          "url": "https://www.thehindu.com/sport/football/champions-league-bayern-stunned-by-slavia-psg-rescued-by-late-goal/article71794536.ece",
-          "published_date": "2026-12-09"
+          "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
+          "url": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece",
+          "published_date": "2026-12-31"
         },
         "id": "3D",
         "direction": "down",
         "row": 1,
-        "col": 9,
-        "clue": "German champion stunned 5-3 at home by Slavia Prague."
+        "col": 7,
+        "clue": "Elon Musk's electric car company."
       },
       {
-        "answer": "BOPANNA",
-        "topic": "sports",
+        "answer": "COIR",
+        "topic": "entertainment",
         "source": {
-          "title": "Rohan Bopanna appointed India's Davis Cup captain, replaces Rohit Rajpal",
-          "url": "https://www.thehindu.com/sport/tennis/rohan-bopanna-appointed-indias-davis-cup-captain-replaces-rohit-rajpal/article71795908.ece",
-          "published_date": "2026-12-09"
+          "title": "A multi-media art exhibition in Thiruvananthapuram, where structures are shelters and cages",
+          "url": "https://www.thehindu.com/entertainment/art/a-art-exhibition-in-thiruvananthapuram-egg-nest-house-country-universe/article71872145.ece",
+          "published_date": "2026-12-31"
         },
         "id": "4A",
         "direction": "across",
-        "row": 2,
-        "col": 3,
-        "clue": "Indian tennis star named Davis Cup captain."
-      },
-      {
-        "answer": "DOHA",
-        "topic": "sports",
-        "source": {
-          "title": "Weightlifting: Gyaneshwari has raised the bar in her breakthrough year",
-          "url": "https://www.thehindu.com/sport/weightlifting-gyaneshwari-has-raised-the-bar-in-her-breakthrough-year/article71795925.ece",
-          "published_date": "2026-12-09"
-        },
-        "id": "5D",
-        "direction": "down",
         "row": 3,
         "col": 2,
-        "clue": "Venue where Gyaneshwari set a 203kg personal best."
+        "clue": "Coconut fibre featured in the Thiruvananthapuram art showcase."
       },
       {
-        "answer": "KOVALAM",
+        "answer": "TANTARA",
         "topic": "entertainment",
         "source": {
-          "title": "IFFK 2026 | What does this year’s festival logo mean?",
-          "url": "https://www.thehindu.com/entertainment/movies/iffk-2026-what-does-this-iffk-logo-mean-suku-yesudasan/article71794260.ece",
-          "published_date": "2026-12-09"
+          "title": "Best K-Dramas of 2026: ‘100 Days Of Deception,’ ‘Teach You A Lesson,’ ‘Make Me Tingle,’ and more",
+          "url": "https://www.thehindu.com/entertainment/movies/best-k-dramas-2026-100-days-of-deception-jinyoung-teach-you-a-lesson-gong-yoo-song-hye-kyo-tantara-kdrama/article71875346.ece",
+          "published_date": "2026-12-31"
         },
-        "id": "6A",
+        "id": "5A",
         "direction": "across",
-        "row": 4,
+        "row": 5,
         "col": 1,
-        "clue": "Beach venue for open-air screenings at IFFK 2026."
+        "clue": "Netflix original about the Korean entertainment and music industry of the 1960s."
       },
       {
-        "answer": "AMAZON",
-        "topic": "current_affairs",
+        "answer": "ANIME",
+        "topic": "entertainment",
         "source": {
-          "title": "Amazon Kindle ebook readers set to get behind-the-scenes notes from authors",
-          "url": "https://www.thehindu.com/sci-tech/technology/amazon-kindle-ebook-readers-set-to-get-behind-the-scenes-notes-from-authors/article71794195.ece",
-          "published_date": "2026-12-09"
+          "title": "The Best Anime of 2026",
+          "url": "https://www.thehindu.com/entertainment/movies/the-best-anime-of-2026-apothecary-diaries-jujutsu-kaisen-witch-hat-atelier-steel-ball-run-nippon-sangoku/article71867648.ece",
+          "published_date": "2026-12-31"
+        },
+        "id": "6D",
+        "direction": "down",
+        "row": 5,
+        "col": 2,
+        "clue": "Japanese animation style covered in The Hindu’s 2026 list."
+      },
+      {
+        "answer": "ZIMBABWE",
+        "topic": "sports",
+        "source": {
+          "title": "India vs. Zimbabwe ODIs: Final hurrah at home for RoKo?",
+          "url": "https://www.thehindu.com/sport/cricket/final-hurrah-at-home-for-roko/article71874109.ece",
+          "published_date": "2026-12-31"
         },
         "id": "7A",
         "direction": "across",
-        "row": 6,
-        "col": 4,
-        "clue": "E-commerce giant rolling out Author Notes for Kindle ebooks."
+        "row": 7,
+        "col": 1,
+        "clue": "African nation playing ODIs in India after 25 years"
       },
       {
-        "answer": "PILANI",
-        "topic": "entertainment",
+        "answer": "BENGALURU",
+        "topic": "current_affairs",
         "source": {
-          "title": "Sagar Verma charts the many stages of love in his debut solo EP ‘AAkhri Tohfa‘",
-          "url": "https://www.thehindu.com/entertainment/music/sagar-verma-charts-the-many-stages-of-love-in-his-debut-solo-ep-aakhri-tohfa/article71749963.ece",
-          "published_date": "2026-12-09"
+          "title": "Police-advocate face-off in Bengaluru comes three months after DGP urged to ensure respectful treatment of lawyers",
+          "url": "https://www.thehindu.com/news/national/karnataka/police-advocate-face-off-in-bengaluru-comes-three-months-after-dgp-urged-to-ensure-respectful-treatment-of-lawyers/article71876213.ece",
+          "published_date": "2026-12-31"
         },
         "id": "8A",
         "direction": "across",
-        "row": 8,
-        "col": 3,
-        "clue": "Engineering college where singer-songwriter Sagar Verma studied."
+        "row": 9,
+        "col": 1,
+        "clue": "City at the centre of the K.R. Puram police station incident."
       }
     ]
   },
   "features": {
-    "1D": {
+    "1A": {
       "in_headline": false,
       "clue_level": "hard"
     },
     "2D": {
       "in_headline": true,
-      "clue_level": "hard"
-    },
-    "3D": {
-      "in_headline": true,
-      "clue_level": "hard"
-    },
-    "4A": {
-      "in_headline": true,
       "clue_level": "easy"
     },
-    "5D": {
+    "3D": {
+      "in_headline": false,
+      "clue_level": "easy"
+    },
+    "4A": {
       "in_headline": false,
       "clue_level": "hard"
     },
-    "6A": {
+    "5A": {
       "in_headline": false,
+      "clue_level": "hard"
+    },
+    "6D": {
+      "in_headline": true,
       "clue_level": "easy"
     },
     "7A": {
@@ -158,8 +158,8 @@
       "clue_level": "easy"
     },
     "8A": {
-      "in_headline": false,
-      "clue_level": "easy"
+      "in_headline": true,
+      "clue_level": "hard"
     }
   }
 }

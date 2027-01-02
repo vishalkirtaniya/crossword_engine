@@ -1,0 +1,119 @@
+[
+  {
+    "persona": "sports_fan",
+    "attempts": [
+      {
+        "word": "8A",
+        "guess": "BAYERN"
+      },
+      {
+        "word": "3A",
+        "guess": "GUKESH"
+      },
+      {
+        "word": "7A",
+        "guess": "IFFK"
+      },
+      {
+        "word": "5D",
+        "guess": "NIFTY"
+      },
+      {
+        "word": "4A",
+        "guess": "GANGA"
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "6D",
+        "guess": ""
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      }
+    ],
+    "gave_up": true,
+    "words_solved": 5
+  },
+  {
+    "persona": "entertainment_fan",
+    "attempts": [
+      {
+        "word": "3A",
+        "guess": "GUKESH"
+      },
+      {
+        "word": "7A",
+        "guess": "IFFK"
+      },
+      {
+        "word": "6D",
+        "guess": "AAKHRI"
+      },
+      {
+        "word": "2D",
+        "guess": ""
+      },
+      {
+        "word": "4A",
+        "guess": "GANGA"
+      },
+      {
+        "word": "8A",
+        "guess": "BAVARI"
+      },
+      {
+        "word": "5D",
+        "guess": "NIFTY"
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 5
+  },
+  {
+    "persona": "current_affairs_fan",
+    "attempts": [
+      {
+        "word": "2D",
+        "guess": "USHA"
+      },
+      {
+        "word": "4A",
+        "guess": ""
+      },
+      {
+        "word": "5D",
+        "guess": "NIFTY"
+      },
+      {
+        "word": "3A",
+        "guess": "GUKESH"
+      },
+      {
+        "word": "8A",
+        "guess": "BAYERN"
+      },
+      {
+        "word": "7A",
+        "guess": ""
+      },
+      {
+        "word": "1D",
+        "guess": ""
+      },
+      {
+        "word": "6D",
+        "guess": ""
+      }
+    ],
+    "gave_up": false,
+    "words_solved": 4
+  }
+]

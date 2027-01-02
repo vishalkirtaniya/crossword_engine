@@ -2,38 +2,38 @@
   "persona": "current_affairs_fan",
   "attempts": [
     {
-      "word": "4D",
-      "guess": "RUPEE"
-    },
-    {
-      "word": "2D",
-      "guess": "TAMILNADU"
-    },
-    {
-      "word": "3A",
-      "guess": "BENGALURU"
+      "word": "8A",
+      "guess": "GOOGLE"
     },
     {
       "word": "1D",
-      "guess": ""
-    },
-    {
-      "word": "5A",
-      "guess": "PIANO"
-    },
-    {
-      "word": "8A",
-      "guess": ""
-    },
-    {
-      "word": "6A",
-      "guess": "TIGER"
+      "guess": "SENATE"
     },
     {
       "word": "7A",
+      "guess": "EDIFICE"
+    },
+    {
+      "word": "3D",
+      "guess": "TAM"
+    },
+    {
+      "word": "6A",
+      "guess": "TATASTAR"
+    },
+    {
+      "word": "4A",
+      "guess": "JITESH"
+    },
+    {
+      "word": "5D",
+      "guess": ""
+    },
+    {
+      "word": "2D",
       "guess": ""
     }
   ],
   "gave_up": false,
-  "words_solved": 4
+  "words_solved": 2
 }

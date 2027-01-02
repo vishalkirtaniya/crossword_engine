@@ -2,35 +2,35 @@
   "persona": "sports_fan",
   "attempts": [
     {
-      "word": "8A",
-      "guess": "BAYERN"
-    },
-    {
-      "word": "3A",
-      "guess": "GUKESH"
-    },
-    {
-      "word": "2D",
-      "guess": ""
-    },
-    {
-      "word": "7A",
-      "guess": "IFFK"
-    },
-    {
-      "word": "6D",
-      "guess": ""
-    },
-    {
-      "word": "5D",
-      "guess": "NIFTY"
-    },
-    {
-      "word": "4A",
-      "guess": "GANGA"
+      "word": "1A",
+      "guess": "ACT"
     },
     {
       "word": "1D",
+      "guess": "ANTHROPIC"
+    },
+    {
+      "word": "2A",
+      "guess": ""
+    },
+    {
+      "word": "2D",
+      "guess": "TRUMP"
+    },
+    {
+      "word": "3D",
+      "guess": "KOLKATA"
+    },
+    {
+      "word": "6A",
+      "guess": ""
+    },
+    {
+      "word": "5A",
+      "guess": "PIANO"
+    },
+    {
+      "word": "4A",
       "guess": ""
     }
   ],
